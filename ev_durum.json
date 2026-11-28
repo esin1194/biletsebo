@@ -2779,7 +2779,13 @@
    "apartamento-t1-charmoso-e-soalheiro-nao-mobilado-ao-metro-dos-anj-ID1jhdc",
    "apartamento-2-quartos-55-m2-varanda-ID9P5lm3",
    "t0-mobilado-com-ar-condicionado-no-areeiro-ID1jhgv",
-   "apartamento-3-quartos-50-m2-garagem-ID9P5lm4"
+   "apartamento-3-quartos-50-m2-garagem-ID9P5lm4",
+   "apartamento-t3-renovado-para-arrendar-em-arroios-ID1i3X9",
+   "apartamento-t3-para-arrendamento-ID1jhmI",
+   "apartamento-t1-para-arrendamento-ID1jhjm",
+   "apartamento-t2-para-arrendamento-ID1jhiz",
+   "apartamento-t2-com-vista-desafogada-avenidas-novas-ID1jhgU",
+   "apartamento-3-quartos-92-m2-luminoso-ID9P5lm5"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -3934,7 +3940,14 @@
    "t2-mobilado-e-equipado-queluz-monte-abrao-IDJJIeV",
    "t0-em-alfragide-arrenda-se-IDJJHDZ",
    "apartamento-t2-junto-ao-metrolinha-azul-negocivel-IDJFQZQ",
-   "apartamento-t2-centro-ericeira-com-garagem-IDJJLuK"
+   "apartamento-t2-centro-ericeira-com-garagem-IDJJLuK",
+   "arrenda-se-t2-no-jardim-da-amoreira-IDJJT4g",
+   "apartamento-t1-em-camarate-IDJJSMM",
+   "aluga-se-apartamento-t2-IDJJSsk",
+   "t1-na-urbanizao-da-anta-pronto-a-morar-tudo-porta-IDJJMEw",
+   "apartamento-para-alugar-na-lourinh-IDJJSbF",
+   "arrendamento-t1-na-reboleira-IDJJRx5",
+   "apartamento-t3-remodelado-para-arrendar-em-alcoito-IDJJQSv"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6006,7 +6019,8 @@
    "157172",
    "907674",
    "907673",
-   "188877"
+   "188877",
+   "748075"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6479,7 +6493,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 11,
+   "bos": 12,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6521,8 +6535,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 4,
-  "tekrar": 2
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -7996,14 +8010,14 @@
   "3e4b39694d812476",
   "c9a006df155d9d45",
   "bc7f4d3439e25ea8",
-  "ecdeb989efe39372"
+  "ecdeb989efe39372",
+  "0047fb4a36b75cb9",
+  "9e4cf9b3d6b8033a",
+  "3728069983e423a7",
+  "518bd59915ea9685",
+  "44ee66f65c77bd1d",
+  "e302ee296fa0a69f"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.150 €\nApartamento T2 Centro Ericeira com garagem · 1.150 € · Ericeira - 27 de novembro de 2026\nhttps://www.olx.pt/d/anuncio/apartamento-t2-centro-ericeira-com-garagem-IDJJLuK.html",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Lisboa · 4,2 de uma avaliação média de 5, 5 avaliações · 4,2 (5) · Mushi – Quarto aconchegante em Avenidas Novas · 1 quarto · 1 cama de casal · Sem banheiro · $ 2.037 USD · $ 1.877 USD · $ 1.877 USD mensal, preço original: $ 2.037 USD · mensal · Superh…\nhttps://www.airbnb.com/rooms/1827659537221142527",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 3 de dez.  a  2 de mar. · 3 de dez. – 2 de mar. · Apartamento ⋅ Lisboa · 4,86 de uma avaliação média de 5, 35 avaliações · 4,86 (35) · Studio moderno em Campo de Ourique | Varanda · 1 cama de casal · 1 banheiro · $ 1.964 USD · $ 1.621 USD · $ 1.621 USD mensal, pr…\nhttps://www.airbnb.com/rooms/1239920709545837938",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 630 €\n630 € · T0 mobilado com ar condicionado no Areeiro · Bairro dos Actores, Areeiro, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 30 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t0-mobilado-com-ar-condicionado-no-areeiro-ID1jhgv",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 630 €\n630 €T0 mobilado com ar condicionado no AreeiroBairro dos Actores, Areeiro, Lisboa, LisboaTipologiaT0Preço por metro quadrado30 m²Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/apartamento-3-quartos-50-m2-garagem-ID9P5lm4"
- ],
- "son_gonderim": "2026-11-27"
+ "kuyruk": [],
+ "son_gonderim": "2026-11-28"
 }
