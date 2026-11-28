@@ -2785,7 +2785,10 @@
    "apartamento-t1-para-arrendamento-ID1jhjm",
    "apartamento-t2-para-arrendamento-ID1jhiz",
    "apartamento-t2-com-vista-desafogada-avenidas-novas-ID1jhgU",
-   "apartamento-3-quartos-92-m2-luminoso-ID9P5lm5"
+   "apartamento-3-quartos-92-m2-luminoso-ID9P5lm5",
+   "t1-mobilado-parque-das-nacoes-estacionamento-arrecadacao-ID1jhoZ",
+   "apartamento-t3-para-arrendamento-ID1jhnZ",
+   "t2-com-varanda-e-garagem-junto-ao-metro-ID1jhn3"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -3947,7 +3950,8 @@
    "t1-na-urbanizao-da-anta-pronto-a-morar-tudo-porta-IDJJMEw",
    "apartamento-para-alugar-na-lourinh-IDJJSbF",
    "arrendamento-t1-na-reboleira-IDJJRx5",
-   "apartamento-t3-remodelado-para-arrendar-em-alcoito-IDJJQSv"
+   "apartamento-t3-remodelado-para-arrendar-em-alcoito-IDJJQSv",
+   "t1-mobilado-parque-das-naes-estacionamento-arrecadao-IDJJUWb"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5213,7 +5217,9 @@
    "ut1754632",
    "ut1754628",
    "ut1754993",
-   "ut1755036"
+   "ut1755036",
+   "ut1755459",
+   "ut1751738"
   ],
   "uniplaces.com": [
    "890027",
@@ -6020,7 +6026,10 @@
    "907674",
    "907673",
    "188877",
-   "748075"
+   "748075",
+   "907590",
+   "58503",
+   "61837"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6493,7 +6502,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 12,
+   "bos": 13,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6535,7 +6544,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
+  "elenen": 8,
   "tekrar": 0
  },
  "imzalar": [
@@ -8016,8 +8025,11 @@
   "3728069983e423a7",
   "518bd59915ea9685",
   "44ee66f65c77bd1d",
-  "e302ee296fa0a69f"
+  "e302ee296fa0a69f",
+  "09d195f5ace519fe"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.750 €\n1750 € · Apartamento T3 para arrendamento · Avenida Afonso III, Alto de São João - Alto do Varejão, Penha de França, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 119 m² · Andar · 1 andar · Grupo RE/MAX Latina · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t3-para-arrendamento-ID1jhnZ"
+ ],
  "son_gonderim": "2026-11-28"
 }
