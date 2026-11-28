@@ -303,7 +303,8 @@
    "216YFGQ",
    "216YRKX",
    "216YPBP",
-   "216YJHZ"
+   "216YJHZ",
+   "216ZCPK"
   ],
   "hellowork.com": [
    "83399370",
@@ -978,7 +979,10 @@
    "85953108",
    "85952173",
    "85969838",
-   "85975120"
+   "85975120",
+   "85978080",
+   "85975241",
+   "85978082"
   ],
   "meteojob.com": [],
   "jobijoba.com": [],
@@ -1503,7 +1507,9 @@
   "42d760d5cb74a2e5",
   "1f355518e3393db7",
   "d5e60e9a4fb34cc2",
-  "854286e907c1da7f"
+  "854286e907c1da7f",
+  "e1abbd5e38e4a9ff",
+  "22619bcf7d43fc8e"
  ],
  "kaynaklar": {
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=&tri=1": {
@@ -1561,6 +1567,6 @@
  "son_gonderim": "",
  "sayaclar": {
   "elenen": 114,
-  "tekrar": 242
+  "tekrar": 244
  }
 }
