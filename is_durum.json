@@ -955,7 +955,9 @@
    "operador-de-empilhador-mxf_frielas_OTS-2026-187617",
    "profissional-de-saude-mfx_loures_PTS-2026-187608",
    "gestor-de-compras-pescado-fresco_carnaxide_PTS-2026-187599",
-   "operario-linha-de-producao-mfx_algueirao-mem-martins_OTS-2026-187594"
+   "operario-linha-de-producao-mfx_algueirao-mem-martins_OTS-2026-187594",
+   "operador-de-armazem-turnos-rotativos-mfx_olivais_OTS-2026-186733",
+   "delegado-de-informacao-medica-oftalmologia_lisboa_PTS-2026-186725"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1913,7 +1915,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 40,
+   "bos": 41,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -1975,7 +1977,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1119,
+  "elenen": 1121,
   "tekrar": 49
  }
 }
