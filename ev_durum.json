@@ -2789,7 +2789,9 @@
    "t1-mobilado-parque-das-nacoes-estacionamento-arrecadacao-ID1jhoZ",
    "apartamento-t3-para-arrendamento-ID1jhnZ",
    "t2-com-varanda-e-garagem-junto-ao-metro-ID1jhn3",
-   "apartamento-3-quartos-62-m2-terraco-ID9P5lm6"
+   "apartamento-3-quartos-62-m2-terraco-ID9P5lm6",
+   "t1-mobilado-com-varanda-no-lumiar-ID1jhqb",
+   "apartamento-4-quartos-39-m2-jardim-ID9P5lm7"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -3952,7 +3954,8 @@
    "apartamento-para-alugar-na-lourinh-IDJJSbF",
    "arrendamento-t1-na-reboleira-IDJJRx5",
    "apartamento-t3-remodelado-para-arrendar-em-alcoito-IDJJQSv",
-   "t1-mobilado-parque-das-naes-estacionamento-arrecadao-IDJJUWb"
+   "t1-mobilado-parque-das-naes-estacionamento-arrecadao-IDJJUWb",
+   "t2-fantstico-na-urbanizao-malvarosa-IDJJVbU"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5220,7 +5223,8 @@
    "ut1754993",
    "ut1755036",
    "ut1755459",
-   "ut1751738"
+   "ut1751738",
+   "ut1611612"
   ],
   "uniplaces.com": [
    "890027",
@@ -6030,7 +6034,9 @@
    "748075",
    "907590",
    "58503",
-   "61837"
+   "61837",
+   "849419",
+   "809852"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6503,7 +6509,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 14,
+   "bos": 15,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6545,7 +6551,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 8,
+  "elenen": 12,
   "tekrar": 0
  },
  "imzalar": [
@@ -8028,11 +8034,15 @@
   "44ee66f65c77bd1d",
   "e302ee296fa0a69f",
   "09d195f5ace519fe",
-  "33bfe6df49ddb12d"
+  "33bfe6df49ddb12d",
+  "938feb77c29d8e7a",
+  "2816af02c63769da"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.750 €\n1750 € · Apartamento T3 para arrendamento · Avenida Afonso III, Alto de São João - Alto do Varejão, Penha de França, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 119 m² · Andar · 1 andar · Grupo RE/MAX Latina · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t3-para-arrendamento-ID1jhnZ",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.595 €\n1595 €T1 Mobilado | Parque das Nações | Estacionamento + ArrecadaçãoExpo Norte, Parque das Nações, Lisboa, LisboaTipologiaT1Preço por metro quadrado51 m²OLXProfissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-3-quartos-62-m2-terraco-ID9P5lm6"
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.595 €\n1595 €T1 Mobilado | Parque das Nações | Estacionamento + ArrecadaçãoExpo Norte, Parque das Nações, Lisboa, LisboaTipologiaT1Preço por metro quadrado51 m²OLXProfissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-3-quartos-62-m2-terraco-ID9P5lm6",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 725 €\n725 € · T1 mobilado com varanda no Lumiar · Alto do Lumiar - Quinta das Conchas - Quinta do Lambert, Lumiar, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 43 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-com-varanda-no-lumiar-ID1jhqb",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 725 €\n725 €T1 mobilado com varanda no LumiarAlto do Lumiar - Quinta das Conchas - Quinta do Lambert, Lumiar, Lisboa, LisboaTipologiaT1Preço por metro quadrado43 m²Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/apartamento-4-quartos-39-m2-jardim-ID9P5lm7"
  ],
  "son_gonderim": "2026-11-28"
 }
