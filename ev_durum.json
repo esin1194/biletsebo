@@ -2791,7 +2791,13 @@
    "t2-com-varanda-e-garagem-junto-ao-metro-ID1jhn3",
    "apartamento-3-quartos-62-m2-terraco-ID9P5lm6",
    "t1-mobilado-com-varanda-no-lumiar-ID1jhqb",
-   "apartamento-4-quartos-39-m2-jardim-ID9P5lm7"
+   "apartamento-4-quartos-39-m2-jardim-ID9P5lm7",
+   "t1-mobilado-e-equipado-junto-a-lx-factory-alcntara-ID1jhrS",
+   "t1-nas-lisboa-lumiar-ID1jhsb",
+   "t2-excelente-acessos-e-vista-desafogada-ID1jhrx",
+   "arrendamento-t2-carnide-lisboa-ID1jhrl",
+   "t2-65-m-na-graca-renovado-vista-de-mar-1-600-EUR-mes-ID1jhqx",
+   "apartamento-3-quartos-28-m2-remodelado-ID9P5lm8"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -3955,7 +3961,19 @@
    "arrendamento-t1-na-reboleira-IDJJRx5",
    "apartamento-t3-remodelado-para-arrendar-em-alcoito-IDJJQSv",
    "t1-mobilado-parque-das-naes-estacionamento-arrecadao-IDJJUWb",
-   "t2-fantstico-na-urbanizao-malvarosa-IDJJVbU"
+   "t2-fantstico-na-urbanizao-malvarosa-IDJJVbU",
+   "t1-nas-lisboa-lumiar-IDJK057",
+   "arrenda-se-t2-em-sacavm-IDJJZRn",
+   "t2-excelente-acessos-e-vista-desafogada-IDJJZsM",
+   "aluga-se-t1-vila-franca-de-xira-IDJnRmZ",
+   "casa-em-alges-t2-para-aluguer-IDJJZew",
+   "arrendamento-t2-carnide-lisboa-IDJJZ53",
+   "arrendo-t-1-mobilado-despesas-includas-IDIRjpd",
+   "apartamento-bem-situado-IDJJZ3V",
+   "aluga-se-t3-mobilado-IDJJYkc",
+   "t2-remodelado-arrendamento-IDJJYip",
+   "apartamento-t1-seixalinho-barreiro-IDJJY34",
+   "t2-65-m-na-graa-renovado-vista-de-mar-1-600-ms-IDJJY1X"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5224,7 +5242,8 @@
    "ut1755036",
    "ut1755459",
    "ut1751738",
-   "ut1611612"
+   "ut1611612",
+   "ut1142985"
   ],
   "uniplaces.com": [
    "890027",
@@ -6036,7 +6055,8 @@
    "58503",
    "61837",
    "849419",
-   "809852"
+   "809852",
+   "720674"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6509,7 +6529,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 15,
+   "bos": 16,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6551,7 +6571,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 12,
+  "elenen": 21,
   "tekrar": 0
  },
  "imzalar": [
@@ -8036,13 +8056,35 @@
   "09d195f5ace519fe",
   "33bfe6df49ddb12d",
   "938feb77c29d8e7a",
-  "2816af02c63769da"
+  "2816af02c63769da",
+  "620bf3e5af5bdc5d",
+  "e3644ab404d28628",
+  "222ccf26a54c7662",
+  "a4ab1edad136675e",
+  "2c398d939bb14792",
+  "eb3b79565b8a4686",
+  "71ce0a8feea9d4a8",
+  "c7447935fe8b5293",
+  "c5a44fda1c6120c6",
+  "2e3012d6075cf1f1",
+  "93f3d9c2f2fdce6d"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.750 €\n1750 € · Apartamento T3 para arrendamento · Avenida Afonso III, Alto de São João - Alto do Varejão, Penha de França, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 119 m² · Andar · 1 andar · Grupo RE/MAX Latina · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t3-para-arrendamento-ID1jhnZ",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.595 €\n1595 €T1 Mobilado | Parque das Nações | Estacionamento + ArrecadaçãoExpo Norte, Parque das Nações, Lisboa, LisboaTipologiaT1Preço por metro quadrado51 m²OLXProfissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-3-quartos-62-m2-terraco-ID9P5lm6",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 725 €\n725 € · T1 mobilado com varanda no Lumiar · Alto do Lumiar - Quinta das Conchas - Quinta do Lambert, Lumiar, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 43 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-com-varanda-no-lumiar-ID1jhqb",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 725 €\n725 €T1 mobilado com varanda no LumiarAlto do Lumiar - Quinta das Conchas - Quinta do Lambert, Lumiar, Lisboa, LisboaTipologiaT1Preço por metro quadrado43 m²Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/apartamento-4-quartos-39-m2-jardim-ID9P5lm7"
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 725 €\n725 €T1 mobilado com varanda no LumiarAlto do Lumiar - Quinta das Conchas - Quinta do Lambert, Lumiar, Lisboa, LisboaTipologiaT1Preço por metro quadrado43 m²Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/apartamento-4-quartos-39-m2-jardim-ID9P5lm7",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 980 €\n980 € · T1 mobilado e equipado junto à LX Factory | Alcântara · Largo do Calvário - Lx Factory, Alcântara, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 29 m² · Andar · 1 andar · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-e-equipado-junto-a-lx-factory-alcntara-ID1jhrS",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 750 €\n750 € · T1 nas Lisboa, Lumiar · Carriche - Hospital das Forças Armadas, Lumiar, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 40 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-nas-lisboa-lumiar-ID1jhsb",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.650 €\n1650 € · Arrendamento T2 Carnide - Lisboa · Quinta da Luz - Colombo, Carnide, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 125 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/arrendamento-t2-carnide-lisboa-ID1jhrl",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.600 €\nT2 65 m² na Graça, renovado, vista de mar, 1.600 €/mês\nhttps://www.imovirtual.com/pt/anuncio/t2-65-m-na-graca-renovado-vista-de-mar-1-600-EUR-mes-ID1jhqx",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nT1 nas Lisboa, Lumiar · 750 € · Lumiar - Hoje às 20:57\nhttps://www.olx.pt/d/anuncio/t1-nas-lisboa-lumiar-IDJK057.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nT2 excelente acessos e vista desafogada · 1.100 € · Santa Clara - Hoje às 18:29\nhttps://www.olx.pt/d/anuncio/t2-excelente-acessos-e-vista-desafogada-IDJJZsM.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 850 €\nAluga-se T1 - Vila Franca de Xira · 850 € · Vila Franca de Xira - Hoje às 18:26\nhttps://www.olx.pt/d/anuncio/aluga-se-t1-vila-franca-de-xira-IDJnRmZ.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.650 €\nArrendamento T2 Carnide - Lisboa · 1.650 € · Negociável · Carnide - Hoje às 17:12\nhttps://www.olx.pt/d/anuncio/arrendamento-t2-carnide-lisboa-IDJJZ53.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.050 €\nArrendo T.1 mobilado despesas incluídas · 1.050 € · Agualva E Mira-Sintra - Para o topo hoje às 17:24\nhttps://www.olx.pt/d/anuncio/arrendo-t-1-mobilado-despesas-includas-IDIRjpd.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 950 €\naluga-se T3 mobilado · 950 € · Carregado E Cadafais - Hoje às 15:44\nhttps://www.olx.pt/d/anuncio/aluga-se-t3-mobilado-IDJJYkc.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nApartamento T1 - Seixalinho, barreiro · 900 € · Cascais E Estoril - Hoje às 15:15\nhttps://www.olx.pt/d/anuncio/apartamento-t1-seixalinho-barreiro-IDJJY34.html"
  ],
  "son_gonderim": "2026-11-28"
 }
