@@ -2797,7 +2797,10 @@
    "t2-excelente-acessos-e-vista-desafogada-ID1jhrx",
    "arrendamento-t2-carnide-lisboa-ID1jhrl",
    "t2-65-m-na-graca-renovado-vista-de-mar-1-600-EUR-mes-ID1jhqx",
-   "apartamento-3-quartos-28-m2-remodelado-ID9P5lm8"
+   "apartamento-3-quartos-28-m2-remodelado-ID9P5lm8",
+   "t4-a-5-m-a-pe-do-metro-da-praca-de-espanha-ID19Nhq",
+   "t-2-mobiladoequipado-centrolisboa-so-1-renda-caucao-ID1jhsj",
+   "apartamento-2-quartos-98-m2-remodelado-ID9P5lm9"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -3973,7 +3976,9 @@
    "aluga-se-t3-mobilado-IDJJYkc",
    "t2-remodelado-arrendamento-IDJJYip",
    "apartamento-t1-seixalinho-barreiro-IDJJY34",
-   "t2-65-m-na-graa-renovado-vista-de-mar-1-600-ms-IDJJY1X"
+   "t2-65-m-na-graa-renovado-vista-de-mar-1-600-ms-IDJJY1X",
+   "t-2-mobiladoequipado-centrolisboa-s-1-renda-cauo-IDJK0fn",
+   "arrenda-se-estudio-alenquer-IDIA3JS"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5142,7 +5147,8 @@
    "apartments/1760252",
    "apartments/1762460",
    "apartments/1019543",
-   "apartments/1759152"
+   "apartments/1759152",
+   "apartments/1763151"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -6056,7 +6062,8 @@
    "61837",
    "849419",
    "809852",
-   "720674"
+   "720674",
+   "814995"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6523,13 +6530,16 @@
    "1827659537221142527",
    "1239920709545837938",
    "27079874",
-   "1645980473195069959"
+   "1645980473195069959",
+   "1369637258651144425",
+   "52976295",
+   "1420873738031406930"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 16,
+   "bos": 17,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6571,8 +6581,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 21,
-  "tekrar": 0
+  "elenen": 26,
+  "tekrar": 3
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8067,7 +8077,9 @@
   "c7447935fe8b5293",
   "c5a44fda1c6120c6",
   "2e3012d6075cf1f1",
-  "93f3d9c2f2fdce6d"
+  "93f3d9c2f2fdce6d",
+  "99befa472f107179",
+  "2c32f3ad4a050008"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.750 €\n1750 € · Apartamento T3 para arrendamento · Avenida Afonso III, Alto de São João - Alto do Varejão, Penha de França, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 119 m² · Andar · 1 andar · Grupo RE/MAX Latina · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t3-para-arrendamento-ID1jhnZ",
@@ -8084,7 +8096,9 @@
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.650 €\nArrendamento T2 Carnide - Lisboa · 1.650 € · Negociável · Carnide - Hoje às 17:12\nhttps://www.olx.pt/d/anuncio/arrendamento-t2-carnide-lisboa-IDJJZ53.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.050 €\nArrendo T.1 mobilado despesas incluídas · 1.050 € · Agualva E Mira-Sintra - Para o topo hoje às 17:24\nhttps://www.olx.pt/d/anuncio/arrendo-t-1-mobilado-despesas-includas-IDIRjpd.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 950 €\naluga-se T3 mobilado · 950 € · Carregado E Cadafais - Hoje às 15:44\nhttps://www.olx.pt/d/anuncio/aluga-se-t3-mobilado-IDJJYkc.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nApartamento T1 - Seixalinho, barreiro · 900 € · Cascais E Estoril - Hoje às 15:15\nhttps://www.olx.pt/d/anuncio/apartamento-t1-seixalinho-barreiro-IDJJY34.html"
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nApartamento T1 - Seixalinho, barreiro · 900 € · Cascais E Estoril - Hoje às 15:15\nhttps://www.olx.pt/d/anuncio/apartamento-t1-seixalinho-barreiro-IDJJY34.html",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.990 €\n1990 € · T4 a 5 m a pé do Metro da Praça de Espanha · Avenida Santos Dumont, Gulbenkian - Praça Espanha, Avenidas Novas, Lisboa, Lisboa · Tipologia · T4 · Preço por metro quadrado · 120 m² · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t4-a-5-m-a-pe-do-metro-da-praca-de-espanha-ID19Nhq",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 675 €\nArrenda-se Estudio Alenquer · 675 € · Alenquer (Santo Estêvão E Triana) - 29 de novembro de 2026\nhttps://www.olx.pt/d/anuncio/arrenda-se-estudio-alenquer-IDIA3JS.html"
  ],
  "son_gonderim": "2026-11-28"
 }
