@@ -957,7 +957,8 @@
    "gestor-de-compras-pescado-fresco_carnaxide_PTS-2026-187599",
    "operario-linha-de-producao-mfx_algueirao-mem-martins_OTS-2026-187594",
    "operador-de-armazem-turnos-rotativos-mfx_olivais_OTS-2026-186733",
-   "delegado-de-informacao-medica-oftalmologia_lisboa_PTS-2026-186725"
+   "delegado-de-informacao-medica-oftalmologia_lisboa_PTS-2026-186725",
+   "assistente-para-rede-pet-care-mf_lisboa_OTS-2026-187638"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1486,7 +1487,9 @@
    "rxDEE3cNHu3nvX3PW9tAas",
    "1Y7K66wVBoXgMFRaXcPRmT",
    "vBStMvfTK7vY1c1PHnT3Zj",
-   "vUjqm6Ran9hCPDPHu6scJB"
+   "vUjqm6Ran9hCPDPHu6scJB",
+   "4May3X1jEiwxfCFoAwxY59",
+   "2ggFnjK4Mu39eDQ9c3xTxC"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -1918,7 +1921,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 44,
+   "bos": 45,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -1980,7 +1983,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1124,
-  "tekrar": 49
+  "elenen": 1126,
+  "tekrar": 50
  }
 }
