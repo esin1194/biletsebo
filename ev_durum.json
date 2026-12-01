@@ -2860,7 +2860,38 @@
    "cozy-t1-apartment-in-ajuda-ajuda-6-1e-611-ID1jhYm",
    "casa-dias-studio-d3-ID1jhYl",
    "cozy-t1-apartment-in-ajuda-ID1jhYk",
-   "apartamento-5-quartos-114-m2-garagem-ID9P5lmc"
+   "apartamento-5-quartos-114-m2-garagem-ID9P5lmc",
+   "t2-arroios-renovado-90m2-1900e-ID1jiND",
+   "apartamento-t2-alto-sao-joao-lisboa-ID1jiNw",
+   "t0-na-calcada-da-graca-14-renovado-ID1jiNj",
+   "apartamento-t2-para-arrendamento-ID1jiMl",
+   "apartamento-t1-para-arrendamento-ID1jiMd",
+   "apartamento-t2-para-arrendamento-ID1jiLj",
+   "apartamento-t3-para-arrendamento-ID1jiL7",
+   "alugo-apartamento-ID1jiL1",
+   "apartamento-t1-para-arrendamento-ID1jiKL",
+   "apartamento-t2-para-arrendamento-ID1jiJl",
+   "apartamento-t2-para-arrendamento-ID1jiIk",
+   "apartamento-t3-para-arrendamento-ID1jiI6",
+   "apartamento-t2-para-arrendamento-ID1jiI3",
+   "apartamento-t1-para-arrendamento-ID1jiHn",
+   "apartamento-t3-para-arrendamento-ID1jiH7",
+   "apartamento-t2-para-arrendamento-ID1jiGx",
+   "apartamento-t3-para-arrendamento-ID1jiGt",
+   "studio-in-lisbon-close-to-metro-station-alameda-studio-a-ID1jiFj",
+   "apartment-in-rua-de-santo-estevao-lisboa-ID1jiF7",
+   "cozy-apartment-in-rossio-ID1jiF0",
+   "apartamento-em-rua-doutor-antonio-cndido-lisboa-ID1jiEQ",
+   "1-bedroom-balcony-in-santo-antonio-ID1jiEs",
+   "2-bedrooms-and-terrace-in-lapa-ID1jiEr",
+   "studio-in-lisbon-close-to-metro-station-studio-e-ID1jiEp",
+   "modern-1-bedroom-apartment-in-saldanha-lisbon-ID1jiEf",
+   "1-bedroom-and-parking-in-avenidas-novas-ID1jiEa",
+   "studio-in-the-heart-of-alfama-super-central-ID1jiE7",
+   "1-bedroom-and-terrace-in-santo-antonio-ID1jiE2",
+   "deluxe-studio-for-rent-in-belem-lisbon-single-occupancy-ID1jiDP",
+   "cozy-t1-apartment-in-ajuda-ID1jiDG",
+   "apartamento-3-quartos-143-m2-novo-ID9P5lme"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4043,7 +4074,18 @@
    "apartamento-t2-oeiras-IDJK2iJ",
    "t1-mobiliado-boca-metro-martim-moniz-IDJKbsu",
    "t2-agualva-cacem-IDJK9JX",
-   "t2-mobilado-e-equipado-laranjeiras-cidade-universitria-65-m-IDJK66H"
+   "t2-mobilado-e-equipado-laranjeiras-cidade-universitria-65-m-IDJK66H",
+   "t2-arroios-renovado-90m2-1900e-IDJKhkA",
+   "renda-apartamento-t2-IDJKhgD",
+   "apartamento-t2-alto-so-joo-lisboa-IDJKh2H",
+   "t0-na-calada-da-graa-14-renovado-IDJKgYx",
+   "aluga-se-t2-sassoeiros-IDJKgRk",
+   "to-rent-renovated-t4-apartment-in-alameda-IDJKgue",
+   "apartamento-t2-com-ares-condicionados-IDJKgwP",
+   "t0-pequeno-para-arrendar-IDJKglb",
+   "arrenda-se-apartamento-algueiro-mem-martins-IDJKgig",
+   "alugo-apartamento-IDJKg9s",
+   "t2-amadora-remodelado-com-transportes-porta-IDJKfrp"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5216,7 +5258,11 @@
    "apartments/1763151",
    "apartments/1628080",
    "apartments/1764185",
-   "apartments/1764180"
+   "apartments/1764180",
+   "apartments/834019",
+   "apartments/930328",
+   "apartments/1764240",
+   "apartments/924370"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -6143,7 +6189,9 @@
    "762461",
    "903071",
    "902093",
-   "901766"
+   "901766",
+   "429207",
+   "254776"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6617,13 +6665,24 @@
    "1100699568124318732",
    "1634106261381672759",
    "1553590939691953566",
-   "947717101379706121"
+   "947717101379706121",
+   "1020334472823063113",
+   "1427430026874855470",
+   "840791798105797369",
+   "1251987229301254090",
+   "12060593",
+   "1002336278893037507",
+   "1379013108531472436",
+   "14226815",
+   "1535502384968279725",
+   "1445892526536884277",
+   "13062193"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 19,
+   "bos": 20,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6665,8 +6724,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 92,
-  "tekrar": 9
+  "elenen": 125,
+  "tekrar": 19
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8173,7 +8232,21 @@
   "e509c0781a31b624",
   "05e231a277842ea5",
   "6f9040e62a0a3217",
-  "cc9dfa9dcd9874ea"
+  "cc9dfa9dcd9874ea",
+  "01809c0d7dfc701f",
+  "01045d2b317f589a",
+  "1ff5e2b8239f4978",
+  "a77de36bdacabc50",
+  "89b083eec8e89599",
+  "3f7015b2c7b3f894",
+  "8ca3585188d86b15",
+  "b8da25aaa6103b72",
+  "7ffa36eecf100f3e",
+  "9c12236a68841902",
+  "6c9cf1500f3ca6f6",
+  "25cd17d6c4b7c52e",
+  "2d8ba384d1403505",
+  "f1983f5eeb1d17d2"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.750 €\n1750 € · Apartamento T3 para arrendamento · Avenida Afonso III, Alto de São João - Alto do Varejão, Penha de França, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 119 m² · Andar · 1 andar · Grupo RE/MAX Latina · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t3-para-arrendamento-ID1jhnZ",
@@ -8202,7 +8275,21 @@
   "<b>🏠 Yeni ilan · Uniplaces</b>\n💶 1.400 €\nUp to 2 people • 1 bedroom · Inspiring 1 Bedroom Apartment with a balcony close to Costa da Caparica Beach · From 30 Nov 2026 · €1,400 /month\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.uniplaces.com/accommodation/lisbon/762461",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.500 €\n1500 € · T2 flat for rent in Avenida François Mitterrand, 29 · Bairro do Armador, Marvila, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 75 m² · Andar · 2 andar · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t2-flat-for-rent-in-avenida-francois-mitterrand-29-ID1jiBM",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.300 €\n1300 € · T1 Remodelado e Mobilado | Jardim da Estrela, Lisboa · Rua do Jardim - Estrela, Lapa, Estrela, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 36 m² · Andar · 1 andar · KW LEAD · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-remodelado-e-mobilado-jardim-da-estrela-lisboa-ID1jiBJ",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.400 €\n1400 € · T2 mobilado e equipado – Laranjeiras | Cidade Universitária | 65 m² · Alto dos Moinhos, São Domingos de Benfica, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 65 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t2-mobilado-e-equipado-laranjeiras-cidade-universitaria-65-m-ID1jizl"
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.400 €\n1400 € · T2 mobilado e equipado – Laranjeiras | Cidade Universitária | 65 m² · Alto dos Moinhos, São Domingos de Benfica, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 65 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t2-mobilado-e-equipado-laranjeiras-cidade-universitaria-65-m-ID1jizl",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.010 €\n1010 € · T0 na Calçada da Graça, 14, renovado · São Vicente de Fora, São Vicente, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 40 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t0-na-calcada-da-graca-14-renovado-ID1jiNj",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.800 €\n1800 € · Apartamento T2 para arrendamento · Avenida de Ulisses, Expo Central, Parque das Nações, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 92 m² · Andar · 2 andar · Remax Mais · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t2-para-arrendamento-ID1jiLj",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.650 €\n1650 € · Apartamento T3 para arrendamento · Rua Públia Hortênsia de Castro, Quinta da Luz - Colombo, Carnide, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 87.39 m² · Andar · 5 andar · Remax Urban Palacio · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t3-para-arrendamento-ID1jiH7",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 800 €\nRenda apartamento T2 · 800 € · Queluz E Belas - Hoje às 21:53\nhttps://www.olx.pt/d/anuncio/renda-apartamento-t2-IDJKhgD.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.010 €\nT0 na Calçada da Graça, 14, renovado · 1.010 € · Negociável · São Vicente - Hoje às 20:49\nhttps://www.olx.pt/d/anuncio/t0-na-calada-da-graa-14-renovado-IDJKgYx.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 500 €\nT0 Pequeno para arrendar · 500 € · Negociável · Mafra - Hoje às 18:41\nhttps://www.olx.pt/d/anuncio/t0-pequeno-para-arrendar-IDJKglb.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nARRENDA-SE APARTAMENTO Algueirão / Mem Martins · 750 € · Algueirão-Mem Martins - Hoje às 18:32\nhttps://www.olx.pt/d/anuncio/arrenda-se-apartamento-algueiro-mem-martins-IDJKgig.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.000 €\nAlugo apartamento · 1.000 € · Olivais - Hoje às 18:07\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.olx.pt/d/anuncio/alugo-apartamento-IDJKg9s.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.200 €\nT2 Amadora remodelado,com transportes à porta · 1.200 € · São Domingos de Rana - Hoje às 15:57\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.olx.pt/d/anuncio/t2-amadora-remodelado-com-transportes-porta-IDJKfrp.html",
+  "<b>🏠 Yeni ilan · Spotahome</b>\n💶 1.400 €\nAPARTMENT · FROM 18 DEC · 4 (17) · 1-bedroom apartment for rent in Lisbon · 1400 €/month · BILLS INCLUDED\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.spotahome.com/lisbon/for-rent:apartments/930328",
+  "<b>🏠 Yeni ilan · Spotahome</b>\n💶 1.250 €\nAPARTMENT · FROM 24 JAN 27 · 1-bedroom apartment for rent in Lisbon, Lisbon · 1250 €/month · DEPOSIT PROTECTED\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.spotahome.com/lisbon/for-rent:apartments/1764240",
+  "<b>🏠 Yeni ilan · Uniplaces</b>\n💶 550 €\nUp to 1 person • 3 bedrooms · Comfortable Double Room Near IST Alameda Metro All Bills Included in Arroios · From 01 Dec 2026 · €550 /month · Bills included\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.uniplaces.com/accommodation/lisbon/429207",
+  "<b>🏠 Yeni ilan · Uniplaces</b>\n💶 375 €\nUp to 1 person • 5 bedrooms · Interior bedroom with double bed and 13 m2 in a 5-bedroom apartment with 2 WC in Linda-a-Velha · From 01 Dec 2026 · €375 /month · Bills included\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.uniplaces.com/accommodation/lisbon/254776",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 5 de jan.  a  4 de abr. · 5 de jan. – 4 de abr. · Apartamento ⋅ Lisboa · 4,91 de uma avaliação média de 5, 43 avaliações · 4,91 (43) · Estúdio incrível em Vila Silva, Campolide 202 · 1 quarto · 1 banheiro · $ 2.003 USD · $ 1.653 USD · $ 1.653 USD mensal, preço or…\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.airbnb.com/rooms/840791798105797369"
  ],
  "son_gonderim": "2026-11-28"
 }
