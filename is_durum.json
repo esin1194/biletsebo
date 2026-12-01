@@ -958,7 +958,8 @@
    "operario-linha-de-producao-mfx_algueirao-mem-martins_OTS-2026-187594",
    "operador-de-armazem-turnos-rotativos-mfx_olivais_OTS-2026-186733",
    "delegado-de-informacao-medica-oftalmologia_lisboa_PTS-2026-186725",
-   "assistente-para-rede-pet-care-mf_lisboa_OTS-2026-187638"
+   "assistente-para-rede-pet-care-mf_lisboa_OTS-2026-187638",
+   "assistente-comercial-santarem_santarem_PTS-2026-186655"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1489,7 +1490,9 @@
    "vBStMvfTK7vY1c1PHnT3Zj",
    "vUjqm6Ran9hCPDPHu6scJB",
    "4May3X1jEiwxfCFoAwxY59",
-   "2ggFnjK4Mu39eDQ9c3xTxC"
+   "2ggFnjK4Mu39eDQ9c3xTxC",
+   "oNyJoJsaZgjdTmqom3JxqZ",
+   "oK53UXTAs8vRvKQReTX42N"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -1916,12 +1919,13 @@
   "70644c734c973ed3",
   "2f36a4f0339d616d",
   "74f8ebf896974ade",
-  "1bb4a3a9d078cb88"
+  "1bb4a3a9d078cb88",
+  "a6fb221f0d110e73"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 45,
+   "bos": 46,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -1983,7 +1987,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1126,
+  "elenen": 1128,
   "tekrar": 50
  }
 }
