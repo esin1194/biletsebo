@@ -2837,7 +2837,30 @@
    "apolonia-train-spot-ID1ji6U",
    "modern-and-lovely-apartment-in-graca-ID1ji6m",
    "apartamento-em-rua-doutor-antonio-cndido-lisboa-ID1ji5B",
-   "apartamento-2-quartos-65-m2-remodelado-ID9P5lma"
+   "apartamento-2-quartos-65-m2-remodelado-ID9P5lma",
+   "arrendamento-t2-com-garagem-no-empreendimento-luma-ID1jiD7",
+   "t2-flat-for-rent-in-avenida-francois-mitterrand-29-ID1jiBM",
+   "t1-remodelado-e-mobilado-jardim-da-estrela-lisboa-ID1jiBJ",
+   "t3-em-arroios-equipado-e-parcialmente-mobilado-ID1jiAz",
+   "apartamento-t1-equipado-arrendamento-penha-de-franca-lisboa-ID1jiAe",
+   "apartamento-t1-1-com-terraco-na-baixa-lisboa-ID1jizQ",
+   "apartamento-t2-com-charme-classico-renovado-na-lapa-lisboa-ID1jizA",
+   "t2-mobilado-e-equipado-laranjeiras-cidade-universitaria-65-m-ID1jizl",
+   "t2-areeiro-cozinha-semi-equipada-e-terraco-ID1jiyX",
+   "arrendamento-t2-av-de-berna-lisboa-ID1jix2",
+   "apartamento-olivais-marvila-t3-1-350EUR-ID1jiwe",
+   "cozy-studio-in-rua-almeida-e-sousa-lisboa-ID1ji3N",
+   "1-bedroom-and-pool-in-areeiro-ID1ji3w",
+   "casa-sanches-ap6-ID1ji0w",
+   "1-bedroom-apartment-with-balcony-in-saldanha-lisbon-ID1jhZ5",
+   "exquisite-apartment-in-lisbon-ID1jhYU",
+   "lovely-and-modern-apartment-in-rossio-ID1jhYL",
+   "cozy-new-flat-in-alameda-flat-z-ID1jhYE",
+   "one-bedroom-apartment-in-ajuda-t1-ID1jhYB",
+   "cozy-t1-apartment-in-ajuda-ajuda-6-1e-611-ID1jhYm",
+   "casa-dias-studio-d3-ID1jhYl",
+   "cozy-t1-apartment-in-ajuda-ID1jhYk",
+   "apartamento-5-quartos-114-m2-garagem-ID9P5lmc"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4017,7 +4040,10 @@
    "t-2-mobiladoequipado-centrolisboa-s-1-renda-cauo-IDJK0fn",
    "arrenda-se-estudio-alenquer-IDIA3JS",
    "t0-ajuda-arrendamento-IDJK2i5",
-   "apartamento-t2-oeiras-IDJK2iJ"
+   "apartamento-t2-oeiras-IDJK2iJ",
+   "t1-mobiliado-boca-metro-martim-moniz-IDJKbsu",
+   "t2-agualva-cacem-IDJK9JX",
+   "t2-mobilado-e-equipado-laranjeiras-cidade-universitria-65-m-IDJK66H"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5189,7 +5215,8 @@
    "apartments/1759152",
    "apartments/1763151",
    "apartments/1628080",
-   "apartments/1764185"
+   "apartments/1764185",
+   "apartments/1764180"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -5290,7 +5317,9 @@
    "ut1755459",
    "ut1751738",
    "ut1611612",
-   "ut1142985"
+   "ut1142985",
+   "ut1750021",
+   "ut1515932"
   ],
   "uniplaces.com": [
    "890027",
@@ -6111,7 +6140,10 @@
    "772374",
    "640290",
    "848826",
-   "762461"
+   "762461",
+   "903071",
+   "902093",
+   "901766"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6582,13 +6614,16 @@
    "1369637258651144425",
    "52976295",
    "1420873738031406930",
-   "1100699568124318732"
+   "1100699568124318732",
+   "1634106261381672759",
+   "1553590939691953566",
+   "947717101379706121"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 18,
+   "bos": 19,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6630,8 +6665,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 64,
-  "tekrar": 6
+  "elenen": 92,
+  "tekrar": 9
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8135,7 +8170,10 @@
   "b693b103e75dda22",
   "ff9518267c686dc1",
   "1f94be24ac71c6dc",
-  "e509c0781a31b624"
+  "e509c0781a31b624",
+  "05e231a277842ea5",
+  "6f9040e62a0a3217",
+  "cc9dfa9dcd9874ea"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.750 €\n1750 € · Apartamento T3 para arrendamento · Avenida Afonso III, Alto de São João - Alto do Varejão, Penha de França, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 119 m² · Andar · 1 andar · Grupo RE/MAX Latina · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t3-para-arrendamento-ID1jhnZ",
@@ -8161,7 +8199,10 @@
   "<b>🏠 Yeni ilan · Uniplaces</b>\n💶 2.000 €\nUp to 3 people • 1 bedroom · Charming 1 Bedroom Apartment close to Santos Train Station · From 30 Nov 2026 · €2,000 /month\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.uniplaces.com/accommodation/lisbon/772374",
   "<b>🏠 Yeni ilan · Uniplaces</b>\n💶 750 €\nUp to 1 person • 4 bedrooms · Comfortable double bedroom close to Universidade de Lisboa in Chelas · From 02 Dec 2026 · €750 €700 /month · Bills included\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.uniplaces.com/accommodation/lisbon/640290",
   "<b>🏠 Yeni ilan · Uniplaces</b>\n💶 2.000 €\nUp to 4 people • 2 bedrooms · Charming flat in Santo António de Cavaleiros, Loures · From 30 Nov 2026 · €2,000 /month\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.uniplaces.com/accommodation/lisbon/848826",
-  "<b>🏠 Yeni ilan · Uniplaces</b>\n💶 1.400 €\nUp to 2 people • 1 bedroom · Inspiring 1 Bedroom Apartment with a balcony close to Costa da Caparica Beach · From 30 Nov 2026 · €1,400 /month\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.uniplaces.com/accommodation/lisbon/762461"
+  "<b>🏠 Yeni ilan · Uniplaces</b>\n💶 1.400 €\nUp to 2 people • 1 bedroom · Inspiring 1 Bedroom Apartment with a balcony close to Costa da Caparica Beach · From 30 Nov 2026 · €1,400 /month\n<i>⚠️ Bu turda sayfa kontrol limiti doldu, filtreler uygulanmadı.</i>\nhttps://www.uniplaces.com/accommodation/lisbon/762461",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.500 €\n1500 € · T2 flat for rent in Avenida François Mitterrand, 29 · Bairro do Armador, Marvila, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 75 m² · Andar · 2 andar · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t2-flat-for-rent-in-avenida-francois-mitterrand-29-ID1jiBM",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.300 €\n1300 € · T1 Remodelado e Mobilado | Jardim da Estrela, Lisboa · Rua do Jardim - Estrela, Lapa, Estrela, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 36 m² · Andar · 1 andar · KW LEAD · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-remodelado-e-mobilado-jardim-da-estrela-lisboa-ID1jiBJ",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.400 €\n1400 € · T2 mobilado e equipado – Laranjeiras | Cidade Universitária | 65 m² · Alto dos Moinhos, São Domingos de Benfica, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 65 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t2-mobilado-e-equipado-laranjeiras-cidade-universitaria-65-m-ID1jizl"
  ],
  "son_gonderim": "2026-11-28"
 }
