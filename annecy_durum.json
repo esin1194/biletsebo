@@ -313,7 +313,15 @@
    "217BGCF",
    "217CJFM",
    "217CFSF",
-   "217BSHY"
+   "217BSHY",
+   "217DTNN",
+   "217DHBZ",
+   "217DCRL",
+   "217CXGQ",
+   "217DTNB",
+   "217DCCM",
+   "217DCGH",
+   "217DHWQ"
   ],
   "hellowork.com": [
    "83399370",
@@ -1007,7 +1015,17 @@
    "86046217",
    "86041008",
    "86049117",
-   "86062391"
+   "86062391",
+   "86084621",
+   "86084747",
+   "86083671",
+   "86084710",
+   "86084851",
+   "86079855",
+   "86084563",
+   "86084754",
+   "86097886",
+   "86058637"
   ],
   "meteojob.com": [],
   "jobijoba.com": [],
@@ -1545,7 +1563,15 @@
   "9a4493cde8877fc3",
   "f8b415d32e72cfbb",
   "a50bb101168123b9",
-  "e803c8d34c67eed9"
+  "e803c8d34c67eed9",
+  "93c07b9e2b8645ea",
+  "9b6c9ee1c3cfc392",
+  "e889557e3e78d3d4",
+  "ce228e099d689527",
+  "d6357e1480dd4cd5",
+  "bd836dd3ae0442e4",
+  "1e10616735ae5a0a",
+  "fa0cf100199b54f3"
  ],
  "kaynaklar": {
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=&tri=1": {
@@ -1603,6 +1629,6 @@
  "son_gonderim": "",
  "sayaclar": {
   "elenen": 122,
-  "tekrar": 250
+  "tekrar": 260
  }
 }
