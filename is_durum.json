@@ -965,7 +965,18 @@
    "advogado-contencioso-mfx_lisboa_PTS-2026-187470",
    "administrativo-de-backofficemfx-tecnico-atmt-marvila_lisboa_OTS-2026-187714",
    "assistente-loja-e-vendas-promotor-el-corte-ingles-full-time_lisboa_OTS-2026-183893",
-   "medical-science-liaison_lisboa_PTS-2025-158746"
+   "medical-science-liaison_lisboa_PTS-2025-158746",
+   "tecnicoa-de-desenvolvimento-de-rh-mfx_sao-domingos-de-rana_PTS-2026-187333",
+   "assistente-de-apoio-ao-cliente-mfx_lisboa_OTS-2026-187771",
+   "responsavel-de-loja-setor-energetico-mfx_loures_OTS-2026-186877",
+   "lider-de-equipa-apoio-ao-cliente-mfx_prior-velho_OTS-2026-187732",
+   "people-manager-mfx_lisboa_PTS-2026-187764",
+   "apoio-ao-cliente-banca_lisboa_OTS-1900-185634",
+   "operador-de-triagem-e-embalamento_vila-nova-da-rainha_OTS-2026-187754",
+   "assistente-apoio-ao-cliente-seguros-regime-presencial-mfx_miraflores_OTS-2026-187752",
+   "service-client-rentacar-mfx_braga_OTS-2026-187199",
+   "field-engineer-bms-manutencao-mfx_porto_OTS-2026-187493",
+   "fiel-de-armazem-mfx_alverca-do-ribatejo_OTS-2026-187433"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1506,7 +1517,11 @@
    "rLGKxisogPqCK6acjZdQPZ",
    "jgJCrJctwAQEJAKRQNtkhf",
    "hbvq6o6owBwZZ1VAwnJbrM",
-   "fY3TnYyohH2ukQSgCS7wrQ"
+   "fY3TnYyohH2ukQSgCS7wrQ",
+   "jPxrMb9bYzNd2dKxcLDtjZ",
+   "kMtQozptp7x5AQGG9LWG4b",
+   "xpsZUeiq7T1tjvJkq8sgV8",
+   "oxCfJeG23f2ZuQFG5Kd49Z"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -1935,12 +1950,15 @@
   "74f8ebf896974ade",
   "1bb4a3a9d078cb88",
   "a6fb221f0d110e73",
-  "61d6df7fc8a26992"
+  "61d6df7fc8a26992",
+  "35852c01fb840ed5",
+  "86fac92b8628852b",
+  "e0392a2f1ab8216f"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 48,
+   "bos": 49,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2002,7 +2020,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1140,
-  "tekrar": 51
+  "elenen": 1151,
+  "tekrar": 52
  }
 }
