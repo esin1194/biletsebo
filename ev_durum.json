@@ -2917,7 +2917,45 @@
    "apartamento-alcntara-ID1jiNX",
    "apartamento-alcntara-ID1jiNS",
    "t1-arroios-mobilado-1300e-ID1jiNN",
-   "apartamento-2-quartos-52-m2-varanda-ID9P5lmh"
+   "apartamento-2-quartos-52-m2-varanda-ID9P5lmh",
+   "fantastico-t2-com-dois-wcs-para-arrendar-no-centro-do-lumiar-ID1i0K0",
+   "apartamento-t2-para-arrendamento-ID1jjw5",
+   "apartamento-t4-alvalade-ID1jjuW",
+   "arrendamento-t2-1-renovado-na-lapa-lisboa-ID1jjuU",
+   "espacoso-t0-totalmente-mobilado-e-equipado-campolide-lisboa-ID1jjtj",
+   "apartamento-t3-para-arrendamento-ID1jjsJ",
+   "apartamento-t3-para-arrendamento-ID1jjsA",
+   "apartamento-t2-para-arrendamento-ID1jjs7",
+   "s-d-benfica-ao-califa-ID1jjrW",
+   "apartamento-t3-em-remodelacao-para-arrendamento-olivais-lisboa-ID1jjqX",
+   "apartamento-t3-para-arrendamento-ID1jjqQ",
+   "apartamento-t1-em-benfica-lisboa-ID1jjpU",
+   "t1-remodelado-em-belem-areas-generosas-luminosidade-e-tranquilidade-ID1jjpm",
+   "2-bedroom-apartment-in-marques-de-pombal-lisboa-ID1jjo5",
+   "cozy-t1-apartment-in-ajuda-ID1jjo4",
+   "apartamento-t4-para-arrendamento-ID1jjlf",
+   "apartamento-t2-para-arrendamento-ID1jjla",
+   "t1-para-arrendamento-mobilado-e-totalmente-equipado-rua-cardal-a-g-ID1jjkN",
+   "apartamento-com-2-quartos-localizado-em-avenida-da-liberdade-lisbon-ID1jjkx",
+   "apartamento-com-2-quartos-localizado-em-santa-apolonia-lisbon-ID1jjkv",
+   "apartamento-com-1-quartos-localizado-em-santa-apolonia-lisbon-ID1jjku",
+   "t3-remodelado-em-sto-antonio-av-da-liberdade-ID1jjkq",
+   "t4-remodelado-com-logradouro-em-santo-antonio-av-da-liberdade-ID1jjko",
+   "apartamento-com-1-quartos-localizado-em-sao-bento-lisbon-ID1jjkm",
+   "apartamento-t3-para-arrendamento-ID1jjkl",
+   "apartamento-com-2-quartos-localizado-em-alfama-lisbon-ID1jjkk",
+   "apartamento-com-1-quartos-localizado-em-santa-apolonia-lisbon-ID1jjki",
+   "apartamento-com-1-quartos-localizado-em-mouraria-lisbon-ID1jjkd",
+   "apartamento-com-1-quartos-localizado-em-bairro-alto-lisbon-ID1jjk9",
+   "apartamento-com-1-quartos-localizado-em-bairro-alto-lisbon-ID1jjk8",
+   "apartamento-t3-para-arrendamento-ID1jjjH",
+   "apartamento-t1-para-arrendamento-ID1jji2",
+   "t3-com-vista-sobre-o-tejo-rua-quinta-da-aduela-1-350-EUR-mes-ID1jjhN",
+   "apartamento-t2-para-arrendamento-ID1jjhH",
+   "apartamento-t3-para-arrendamento-ID1jjfv",
+   "rua-margarida-de-abreu-ID1jjdN",
+   "cosy-studio-for-rent-in-av-antonio-augusto-aguiar-lisbon-ID1jjdr",
+   "apartamento-1-quartos-123-m2-varanda-ID9P5lmk"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4115,7 +4153,11 @@
    "t1-1-com-jardim-e-churrasqueira-ambiente-familiar-sobral-de-monte-agrao-IDJKjUZ",
    "apartamento-com-ptio-no-centro-monte-estoril-IDJKjyG",
    "apartamento-t3-linda-a-velha-IDJKj2d",
-   "t1-1-em-queluz-belas-IDJGfmv"
+   "t1-1-em-queluz-belas-IDJGfmv",
+   "apartamento-t4-alvalade-IDJKoja",
+   "arrendamento-t2-moinho-do-guizo-IDJKnZF",
+   "arrendamento-apartamento-t-1-IDJKnxN",
+   "arrendamento-de-apartamento-t2-no-campo-real-turcifal-torres-vedras-IDJBbpu"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5296,7 +5338,9 @@
    "apartments/1765799",
    "apartments/861699",
    "apartments/1765797",
-   "apartments/762283"
+   "apartments/762283",
+   "apartments/1766400",
+   "apartments/1764176"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -5399,7 +5443,8 @@
    "ut1611612",
    "ut1142985",
    "ut1750021",
-   "ut1515932"
+   "ut1515932",
+   "ut1757296"
   ],
   "uniplaces.com": [
    "890027",
@@ -6237,7 +6282,16 @@
    "824602",
    "735010",
    "51436",
-   "51437"
+   "51437",
+   "41480",
+   "908594",
+   "908582",
+   "908543",
+   "908525",
+   "908517",
+   "899810",
+   "735717",
+   "706159"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6729,13 +6783,16 @@
    "262616",
    "3808964",
    "1821062342001882494",
-   "635343580234318785"
+   "635343580234318785",
+   "639727841699572652",
+   "1255085811418412659",
+   "4609388"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 21,
+   "bos": 22,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8312,8 +8369,24 @@
   "5eabaab97e365cda",
   "47a6d8b25e5e271a",
   "090868bedf8b5127",
-  "8aa67052fec28c9d"
+  "8aa67052fec28c9d",
+  "009140ca74131d26",
+  "9ad015b479d8126e",
+  "8f5b72945e6961aa",
+  "1d5792bc1371f7ae",
+  "3cc40a26349fb523",
+  "398328377078bcb8",
+  "f6b59e389e3da2c1",
+  "d66a0b7f3e9c0d92",
+  "77d9c6339b12682b",
+  "95ce9a68ce8aae10",
+  "aebe7080ad0b5546",
+  "e33918bbd5618775",
+  "6aedf1d7f8e7003f",
+  "d39075a36bc7a8b7",
+  "e194c5e31cdd1b64",
+  "211fee89c5e54a9d"
  ],
  "kuyruk": [],
- "son_gonderim": "2026-12-02"
+ "son_gonderim": "2026-12-03"
 }
