@@ -327,7 +327,10 @@
    "217FNHS",
    "217FLMR",
    "217DVQW",
-   "216YVKL"
+   "216YVKL",
+   "217GKVT",
+   "217FQDS",
+   "217FRBJ"
   ],
   "hellowork.com": [
    "83399370",
@@ -1036,7 +1039,18 @@
    "86115886",
    "86140295",
    "86134391",
-   "86146667"
+   "86146667",
+   "86158716",
+   "86166104",
+   "86170018",
+   "86164788",
+   "86165299",
+   "86167506",
+   "86165734",
+   "86170163",
+   "86167085",
+   "86167351",
+   "86167216"
   ],
   "meteojob.com": [],
   "jobijoba.com": [],
@@ -1589,7 +1603,10 @@
   "7efa320edffb4c1b",
   "bce8483a12479488",
   "c2bbbf8a3ee03fe5",
-  "38e495acea2a9c79"
+  "38e495acea2a9c79",
+  "052c490acc017e6a",
+  "c6123373d603a125",
+  "5b3048f44ca1074a"
  ],
  "kaynaklar": {
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=&tri=1": {
@@ -1646,7 +1663,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 123,
-  "tekrar": 263
+  "elenen": 124,
+  "tekrar": 273
  }
 }
