@@ -2961,7 +2961,44 @@
    "cozy-apartment-with-private-terrace-in-lisbon-ID1jjy7",
    "rua-margarida-de-abreu-ID1jjxJ",
    "rua-margarida-de-abreu-ID1jjxm",
-   "apartamento-2-quartos-71-m2-jardim-ID9P5lmm"
+   "apartamento-2-quartos-71-m2-jardim-ID9P5lmm",
+   "apartamento-t1-para-arrendamento-ID1jk2r",
+   "apartamento-t3-para-arrendamento-ID1jk2p",
+   "alugo-apartamento-t3-com-quintal-na-penha-de-franca-ID1jk1I",
+   "apartamento-t2-a-estrear-com-traca-tradicional-na-penha-de-franca-lis-ID1jjZJ",
+   "apartamento-t1-para-arrendamento-ID1jjZo",
+   "apartamento-t2-para-arrendamento-ID1jjZf",
+   "t3-com-estacionamento-na-quinta-das-conchas-ID1jjYs",
+   "t2-mobilado-parque-das-nacoes-sul-ID1jjXg",
+   "apartamento-t2-para-arrendamento-ID1jjVv",
+   "apartamento-t3-para-arrendamento-ID1jjVm",
+   "apartamento-t2-para-arrendamento-ID1jjV8",
+   "alvaro-castro-1c-studio-in-lisbon-by-lisbeyond-ID1jjTc",
+   "apartamento-em-rua-doutor-antonio-cndido-lisboa-ID1jjT6",
+   "t1-roma-apartment-ID1jjSS",
+   "great-apartment-in-alameda-lisbon-ID1jjSP",
+   "the-studio-view-residence-in-lisbon-ID1jjRQ",
+   "the-studio-residence-in-lisbon-ID1jjRo",
+   "1-bedroom-apartment-with-balcony-in-saldanha-lisbon-ID1jjRg",
+   "apartamento-aconchegante-de-2-quartos-arroios-ID1jjQZ",
+   "1-bedroom-apartment-at-saldanha-ID1jjQn",
+   "1-bedroom-in-santo-antonio-ID1jjQ5",
+   "2-bedrooms-and-balcony-in-alvalade-ID1jjPS",
+   "adoravel-monsanto-view-studio-apartment-campolide-ID1jjPI",
+   "new-aqueduct-view-romantic-apartment-campolide-ID1jjPs",
+   "apartamento-romntico-de-2-quartos-campolide-ID1jjPt",
+   "romantic-and-renewed-1-bedroom-apartment-campolide-ID1jjPr",
+   "apartamento-de-2-quartos-com-vista-unica-para-monsanto-campolide-ID1jjP7",
+   "central-2bdr-apartment-with-terrace-in-lisbon-ID1jjOz",
+   "bright-central-lisbon-gem-in-av-liberdade-ID1jjOy",
+   "rua-margarida-de-abreu-ID1jjOn",
+   "bright-studio-for-rent-in-av-antonio-augusto-aguiar-lisbon-ID1jjNN",
+   "t2-apartment-in-damaia-lisbon-sep-may-only-ID1jjNH",
+   "2-bedrooms-in-alvalade-ID1jjNv",
+   "central-and-typical-lisboa-apartment-ID1jjNb",
+   "alcantara-terrace-apartment-ID1jjN8",
+   "apartamento-em-beco-de-santa-helena-lisboa-ID1jjMF",
+   "apartamento-3-quartos-77-m2-luminoso-ID9P5lmn"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4169,7 +4206,8 @@
    "apartamento-t1-mobilado-IDJKpq8",
    "apartamento-t2-1-IDJKp7P",
    "estdio-tudo-includo-801-ms-micampus-alta-de-lisboa-all-inclusive-studio-lease-transfer-dec-jan-feb-IDJKoJB",
-   "arrendo-apartamento-t1-IDJKo1I"
+   "arrendo-apartamento-t1-IDJKo1I",
+   "alugo-apartamento-t3-com-quintal-na-penha-de-frana-IDJHDB6"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6309,7 +6347,15 @@
    "706159",
    "906924",
    "618028",
-   "717595"
+   "717595",
+   "908725",
+   "908721",
+   "908719",
+   "908720",
+   "908718",
+   "908705",
+   "858326",
+   "398011"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6807,13 +6853,16 @@
    "4609388",
    "922585",
    "1400297328242280978",
-   "31135450"
+   "31135450",
+   "1019414435415599557",
+   "1832768983105332082",
+   "51700154"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 23,
+   "bos": 24,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6855,8 +6904,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 16,
-  "tekrar": 2
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8408,11 +8457,16 @@
   "e194c5e31cdd1b64",
   "211fee89c5e54a9d",
   "93384d3ba1608555",
-  "e73a31cde5b4708e"
+  "e73a31cde5b4708e",
+  "4acf8b235db74725",
+  "9ea4468016bfd099",
+  "ece910b66c0e84b5",
+  "116f4aac3b0b0e3a",
+  "bdd5fc7052832d0c",
+  "e243fc2fdbb7fab4",
+  "24a183598f11f0e1",
+  "eff1b9a32653670c"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.200 €\nApartamento à beira rio - Arrenda-se - Zona Centro Portugal - Ferreira do Zêzere · 1.200 € · Negociável · Lumiar - Hoje às 09:40\nhttps://www.olx.pt/d/anuncio/apartamento-beira-rio-arrenda-se-zona-centro-portugal-ferreira-do-zzere-IDJ9brA.html",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 5 de jan.  a  4 de abr. · 5 de jan. – 4 de abr. · Casa cubana ⋅ Lisboa · 4,84 de uma avaliação média de 5, 345 avaliações · 4,84 (345) · Lisboa - uma temporada, seu apartamento · 1 quarto · 1 cama de casal · 1 banheiro · $ 2.652 USD · $ 1.985 USD · $ 1.985 USD me…\nhttps://www.airbnb.com/rooms/922585"
- ],
- "son_gonderim": "2026-12-03"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-04"
 }
