@@ -2955,7 +2955,13 @@
    "apartamento-t3-para-arrendamento-ID1jjfv",
    "rua-margarida-de-abreu-ID1jjdN",
    "cosy-studio-for-rent-in-av-antonio-augusto-aguiar-lisbon-ID1jjdr",
-   "apartamento-1-quartos-123-m2-varanda-ID9P5lmk"
+   "apartamento-1-quartos-123-m2-varanda-ID9P5lmk",
+   "t2-1-cc-dos-barbadinhos-219-r-c-ID1b8sy",
+   "one-bedroom-apartment-in-ajuda-t1-ID1jjyq",
+   "cozy-apartment-with-private-terrace-in-lisbon-ID1jjy7",
+   "rua-margarida-de-abreu-ID1jjxJ",
+   "rua-margarida-de-abreu-ID1jjxm",
+   "apartamento-2-quartos-71-m2-jardim-ID9P5lmm"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4157,7 +4163,13 @@
    "apartamento-t4-alvalade-IDJKoja",
    "arrendamento-t2-moinho-do-guizo-IDJKnZF",
    "arrendamento-apartamento-t-1-IDJKnxN",
-   "arrendamento-de-apartamento-t2-no-campo-real-turcifal-torres-vedras-IDJBbpu"
+   "arrendamento-de-apartamento-t2-no-campo-real-turcifal-torres-vedras-IDJBbpu",
+   "apartamento-beira-rio-arrenda-se-zona-centro-portugal-ferreira-do-zzere-IDJ9brA",
+   "arrenda-se-apartamento-t2-junto-ao-campo-futebol-de-tires-IDJumwv",
+   "apartamento-t1-mobilado-IDJKpq8",
+   "apartamento-t2-1-IDJKp7P",
+   "estdio-tudo-includo-801-ms-micampus-alta-de-lisboa-all-inclusive-studio-lease-transfer-dec-jan-feb-IDJKoJB",
+   "arrendo-apartamento-t1-IDJKo1I"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5340,7 +5352,9 @@
    "apartments/1765797",
    "apartments/762283",
    "apartments/1766400",
-   "apartments/1764176"
+   "apartments/1764176",
+   "apartments/1766053",
+   "apartments/1765989"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -5444,7 +5458,8 @@
    "ut1142985",
    "ut1750021",
    "ut1515932",
-   "ut1757296"
+   "ut1757296",
+   "ut1757499"
   ],
   "uniplaces.com": [
    "890027",
@@ -6291,7 +6306,10 @@
    "908517",
    "899810",
    "735717",
-   "706159"
+   "706159",
+   "906924",
+   "618028",
+   "717595"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6786,13 +6804,16 @@
    "635343580234318785",
    "639727841699572652",
    "1255085811418412659",
-   "4609388"
+   "4609388",
+   "922585",
+   "1400297328242280978",
+   "31135450"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 22,
+   "bos": 23,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6834,8 +6855,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
-  "tekrar": 0
+  "elenen": 16,
+  "tekrar": 2
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8385,8 +8406,13 @@
   "6aedf1d7f8e7003f",
   "d39075a36bc7a8b7",
   "e194c5e31cdd1b64",
-  "211fee89c5e54a9d"
+  "211fee89c5e54a9d",
+  "93384d3ba1608555",
+  "e73a31cde5b4708e"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.200 €\nApartamento à beira rio - Arrenda-se - Zona Centro Portugal - Ferreira do Zêzere · 1.200 € · Negociável · Lumiar - Hoje às 09:40\nhttps://www.olx.pt/d/anuncio/apartamento-beira-rio-arrenda-se-zona-centro-portugal-ferreira-do-zzere-IDJ9brA.html",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 5 de jan.  a  4 de abr. · 5 de jan. – 4 de abr. · Casa cubana ⋅ Lisboa · 4,84 de uma avaliação média de 5, 345 avaliações · 4,84 (345) · Lisboa - uma temporada, seu apartamento · 1 quarto · 1 cama de casal · 1 banheiro · $ 2.652 USD · $ 1.985 USD · $ 1.985 USD me…\nhttps://www.airbnb.com/rooms/922585"
+ ],
  "son_gonderim": "2026-12-03"
 }
