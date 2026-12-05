@@ -3000,7 +3000,23 @@
    "apartamento-em-beco-de-santa-helena-lisboa-ID1jjMF",
    "apartamento-3-quartos-77-m2-luminoso-ID9P5lmn",
    "apartamento-t1-com-terraco-avenida-rovisco-pais-lisboa-ID1jk6H",
-   "apartamento-4-quartos-114-m2-jardim-ID9P5lmo"
+   "apartamento-4-quartos-114-m2-jardim-ID9P5lmo",
+   "excelente-estudio-na-melhor-zona-do-areeiro-ID10NGj",
+   "apartamento-t1-com-garagem-para-arrendamento-junto-ao-saldanha-lisboa-ID1jkeN",
+   "1-bedroom-in-avenidas-novas-ID1jkdE",
+   "rua-margarida-de-abreu-ID1jkdm",
+   "adoravel-monsanto-view-studio-apartment-campolide-ID1jkdg",
+   "cozy-apartment-in-avenida-ID1jkda",
+   "new-aqueduct-view-romantic-apartment-campolide-ID1jkcY",
+   "master-superior-studio-for-rent-in-belem-lisbon-double-occupancy-ID1jkcV",
+   "single-balcony-studio-areeiro-lisbon-ID1jkcT",
+   "1-bedroom-and-parking-in-alvalade-ID1jkcI",
+   "2-bedrooms-and-office-in-alvalade-ID1jkcp",
+   "renovated-two-bedroom-apartment-near-rossio-lisbon-sep-may-only-ID1jkcd",
+   "studio-with-private-terrace-in-estrela-lisbon-ID1jkcb",
+   "cozy-new-studio-in-ajuda-ID1jkc3",
+   "t1-mobilado-com-varanda-e-garagem-no-lumiar-ID1jkbH",
+   "apartamento-5-quartos-96-m2-garagem-ID9P5lmp"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -6866,7 +6882,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 25,
+   "bos": 26,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6908,8 +6924,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 2,
-  "tekrar": 0
+  "elenen": 14,
+  "tekrar": 2
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8470,10 +8486,14 @@
   "e243fc2fdbb7fab4",
   "24a183598f11f0e1",
   "eff1b9a32653670c",
-  "93bb639ea40749c3"
+  "93bb639ea40749c3",
+  "21dff36f70c6b44c",
+  "831fc1dcab25c744"
  ],
  "kuyruk": [
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 850 €\nArrenda-se parte de casa · 850 € · Águas Livres - 04 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrenda-se-parte-de-casa-IDJGCCN.html"
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 850 €\nArrenda-se parte de casa · 850 € · Águas Livres - 04 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrenda-se-parte-de-casa-IDJGCCN.html",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 690 €\n690 € · Excelente Estúdio na melhor zona do Areeiro · Avenida Madrid, Centro, Areeiro, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 20 m² · Andar · semi-cave · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/excelente-estudio-na-melhor-zona-do-areeiro-ID10NGj",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 720 €\n720 € · T1 mobilado com varanda e garagem no Lumiar · Telheiras, Lumiar, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 43 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-com-varanda-e-garagem-no-lumiar-ID1jkbH"
  ],
  "son_gonderim": "2026-12-04"
 }
