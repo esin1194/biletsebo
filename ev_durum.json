@@ -3016,7 +3016,21 @@
    "studio-with-private-terrace-in-estrela-lisbon-ID1jkcb",
    "cozy-new-studio-in-ajuda-ID1jkc3",
    "t1-mobilado-com-varanda-e-garagem-no-lumiar-ID1jkbH",
-   "apartamento-5-quartos-96-m2-garagem-ID9P5lmp"
+   "apartamento-5-quartos-96-m2-garagem-ID9P5lmp",
+   "arrendar-apartamento-t1-ID1jkkX",
+   "t0-mobilado-com-internet-nas-avenidas-novas-ID1jkkI",
+   "apartamento-t1-para-arrendamento-ID1jkkw",
+   "apartamento-t2-para-arrendamento-ID1jkjR",
+   "t2-ajuda-com-vistas-desafogadas-ID1jkjs",
+   "apartamento-t1-em-arroios-de-66-00-m2-ID1jkiB",
+   "apartamento-t1-para-arrendamento-ID1jkil",
+   "apartamento-t1-para-arrendamento-ID1jki5",
+   "apartamento-t2-para-arrendamento-ID1jkhc",
+   "apartamento-t1-para-arrendamento-ID1jkgd",
+   "apartamento-t1-para-arrendamento-ID1jkga",
+   "arrendamento-apartamento-t3-avenida-dos-estados-unidos-da-america-ID1jkfe",
+   "apartamento-t3-para-arrendamento-ID1jkeZ",
+   "apartamento-1-quartos-75-m2-remodelado-ID9P5lmq"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4226,7 +4240,15 @@
    "estdio-tudo-includo-801-ms-micampus-alta-de-lisboa-all-inclusive-studio-lease-transfer-dec-jan-feb-IDJKoJB",
    "arrendo-apartamento-t1-IDJKo1I",
    "alugo-apartamento-t3-com-quintal-na-penha-de-frana-IDJHDB6",
-   "arrenda-se-parte-de-casa-IDJGCCN"
+   "arrenda-se-parte-de-casa-IDJGCCN",
+   "apartamento-t2-novo-em-caneas-rua-cel-joo-brs-de-oliveira-junto-ao-centro-IDJKv0U",
+   "arrendar-apartamento-t1-IDJKwRt",
+   "t2-remodelado-em-alverca-luminoso-central-e-a-15-min-de-lisboa-IDJKwE8",
+   "estdio-individual-deluxe-mobilado-em-lumiar-801-ms-tudo-includo-IDJKwAp",
+   "t0-em-cascais-fontainhas-IDJKwAe",
+   "t2-ajuda-com-vistas-desafogadas-IDJKwwA",
+   "aluga-se-t2-infantado-loures-IDJKwos",
+   "apartamento-t2-sassoeiros-IDJKwef"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6876,13 +6898,17 @@
    "31135450",
    "1019414435415599557",
    "1832768983105332082",
-   "51700154"
+   "51700154",
+   "45631721",
+   "1239852043100939763",
+   "37592367",
+   "1212384851502888166"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 26,
+   "bos": 27,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6924,8 +6950,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 14,
-  "tekrar": 2
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8488,12 +8514,12 @@
   "eff1b9a32653670c",
   "93bb639ea40749c3",
   "21dff36f70c6b44c",
-  "831fc1dcab25c744"
+  "831fc1dcab25c744",
+  "6ae56f92181a4d53",
+  "9d246f857a15a5ee",
+  "8ce3d9db967c9399",
+  "a1edabdc13187357"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 850 €\nArrenda-se parte de casa · 850 € · Águas Livres - 04 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrenda-se-parte-de-casa-IDJGCCN.html",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 690 €\n690 € · Excelente Estúdio na melhor zona do Areeiro · Avenida Madrid, Centro, Areeiro, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 20 m² · Andar · semi-cave · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/excelente-estudio-na-melhor-zona-do-areeiro-ID10NGj",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 720 €\n720 € · T1 mobilado com varanda e garagem no Lumiar · Telheiras, Lumiar, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 43 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-com-varanda-e-garagem-no-lumiar-ID1jkbH"
- ],
- "son_gonderim": "2026-12-04"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-05"
 }
