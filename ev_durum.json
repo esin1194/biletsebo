@@ -2998,7 +2998,9 @@
    "central-and-typical-lisboa-apartment-ID1jjNb",
    "alcantara-terrace-apartment-ID1jjN8",
    "apartamento-em-beco-de-santa-helena-lisboa-ID1jjMF",
-   "apartamento-3-quartos-77-m2-luminoso-ID9P5lmn"
+   "apartamento-3-quartos-77-m2-luminoso-ID9P5lmn",
+   "apartamento-t1-com-terraco-avenida-rovisco-pais-lisboa-ID1jk6H",
+   "apartamento-4-quartos-114-m2-jardim-ID9P5lmo"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4207,7 +4209,8 @@
    "apartamento-t2-1-IDJKp7P",
    "estdio-tudo-includo-801-ms-micampus-alta-de-lisboa-all-inclusive-studio-lease-transfer-dec-jan-feb-IDJKoJB",
    "arrendo-apartamento-t1-IDJKo1I",
-   "alugo-apartamento-t3-com-quintal-na-penha-de-frana-IDJHDB6"
+   "alugo-apartamento-t3-com-quintal-na-penha-de-frana-IDJHDB6",
+   "arrenda-se-parte-de-casa-IDJGCCN"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5392,7 +5395,8 @@
    "apartments/1766400",
    "apartments/1764176",
    "apartments/1766053",
-   "apartments/1765989"
+   "apartments/1765989",
+   "apartments/1766726"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -6862,7 +6866,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 24,
+   "bos": 25,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6904,7 +6908,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
+  "elenen": 2,
   "tekrar": 0
  },
  "imzalar": [
@@ -8465,8 +8469,11 @@
   "bdd5fc7052832d0c",
   "e243fc2fdbb7fab4",
   "24a183598f11f0e1",
-  "eff1b9a32653670c"
+  "eff1b9a32653670c",
+  "93bb639ea40749c3"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 850 €\nArrenda-se parte de casa · 850 € · Águas Livres - 04 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrenda-se-parte-de-casa-IDJGCCN.html"
+ ],
  "son_gonderim": "2026-12-04"
 }
