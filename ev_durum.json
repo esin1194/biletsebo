@@ -3045,7 +3045,10 @@
    "1-bedroom-and-terrace-in-santo-antonio-ID1jkof",
    "goji-apartment-estrela-lisbon-ID1jkob",
    "comfortable-new-studio-in-ajuda-ID1jknG",
-   "apartamento-2-quartos-59-m2-novo-ID9P5lmt"
+   "apartamento-2-quartos-59-m2-novo-ID9P5lmt",
+   "sete-rios-zoo-t2-c-3-quartos-p-jovens-ID1jkui",
+   "arrendamento-de-apartamento-t1-na-estrada-das-laranjeiras-130-ID1jku4",
+   "apartamento-t2-renovado-ajuda-lisboa-ID1jktM"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4270,7 +4273,12 @@
    "gabinete-para-alugar-em-campo-dourique-em-ambiente-muito-sossegado-IDJFrRI",
    "apartamento-t3-com-parqueamento-e-arrecadao-IDJKyes",
    "t3-marvila-remodelado-semi-equipado-central-disp-1-abril-IDJGUOA",
-   "t1-estdio-mobilado-em-parede-passagem-de-arrendamento-IDJKy2R"
+   "t1-estdio-mobilado-em-parede-passagem-de-arrendamento-IDJKy2R",
+   "sete-rios-zoo-t2-c-3-quartos-p-jovens-IDJKAyW",
+   "arrendamento-de-apartamento-t1-na-estrada-das-laranjeiras-130-IDJKAtw",
+   "apartamento-t2-renovado-ajuda-lisboa-IDJKA5p",
+   "aluguer-apartamento-moradia-portela-da-azoia-IDJKzmp",
+   "alugo-t1-amadora-IDJKza3"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6423,7 +6431,9 @@
    "858326",
    "398011",
    "644418",
-   "799797"
+   "799797",
+   "449129",
+   "741923"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6931,13 +6941,14 @@
    "1212384851502888166",
    "45212421",
    "18966504",
-   "137054"
+   "137054",
+   "1832780983863251385"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 30,
+   "bos": 31,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6979,8 +6990,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
-  "tekrar": 0
+  "elenen": 6,
+  "tekrar": 1
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8553,8 +8564,17 @@
   "876b0e7e86d0d6b6",
   "f6dfe8464f1c12b3",
   "c070f42e50088bf1",
-  "f424d230888510d1"
+  "f424d230888510d1",
+  "1852200239498e67",
+  "2e030084035476f3",
+  "d65c410bb28ded43",
+  "b65891dabe07b2c0"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.650 €\n1650 € · Arrendamento de apartamento T1 na Estrada das Laranjeiras, 130 · Campo Pequeno, Avenidas Novas, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 71 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/arrendamento-de-apartamento-t1-na-estrada-das-laranjeiras-130-ID1jku4",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.650 €\nArrendamento de apartamento T1 na Estrada das Laranjeiras, 130 · 1.650 € · Negociável · Avenidas Novas - Hoje às 22:16\nhttps://www.olx.pt/d/anuncio/arrendamento-de-apartamento-t1-na-estrada-das-laranjeiras-130-IDJKAtw.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.500 €\nAluguer apartamento moradia portela da azoia · 1.500 € · Negociável · Loures - Hoje às 17:49\nhttps://www.olx.pt/d/anuncio/aluguer-apartamento-moradia-portela-da-azoia-IDJKzmp.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 800 €\nAlugo T1 Amadora · 800 € · Mina De Água - Hoje às 17:07\nhttps://www.olx.pt/d/anuncio/alugo-t1-amadora-IDJKza3.html"
+ ],
  "son_gonderim": "2026-12-06"
 }
