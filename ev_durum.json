@@ -3030,7 +3030,8 @@
    "apartamento-t1-para-arrendamento-ID1jkga",
    "arrendamento-apartamento-t3-avenida-dos-estados-unidos-da-america-ID1jkfe",
    "apartamento-t3-para-arrendamento-ID1jkeZ",
-   "apartamento-1-quartos-75-m2-remodelado-ID9P5lmq"
+   "apartamento-1-quartos-75-m2-remodelado-ID9P5lmq",
+   "apartamento-4-quartos-130-m2-remodelado-ID9P5lmr"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5434,7 +5435,9 @@
    "apartments/1764176",
    "apartments/1766053",
    "apartments/1765989",
-   "apartments/1766726"
+   "apartments/1766726",
+   "apartments/1767731",
+   "apartments/1767942"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -6397,7 +6400,8 @@
    "908718",
    "908705",
    "858326",
-   "398011"
+   "398011",
+   "644418"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6902,13 +6906,15 @@
    "45631721",
    "1239852043100939763",
    "37592367",
-   "1212384851502888166"
+   "1212384851502888166",
+   "45212421",
+   "18966504"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 27,
+   "bos": 28,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6950,7 +6956,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
+  "elenen": 4,
   "tekrar": 0
  },
  "imzalar": [
@@ -8518,8 +8524,13 @@
   "6ae56f92181a4d53",
   "9d246f857a15a5ee",
   "8ce3d9db967c9399",
-  "a1edabdc13187357"
+  "a1edabdc13187357",
+  "9e5e154fd745953d",
+  "1f2c9dcfbfc6bef6"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 8 de jan.  a  31 de mar. · 8 de jan. – 31 de mar. · Apartamento ⋅ Graça · 4,81 de uma avaliação média de 5, 224 avaliações · 4,81 (224) · Casa renovada perto de tudo · 1 quarto · 2 camas · 1 banheiro · $ 2.106 USD · $ 1.454 USD · $ 1.454 USD mensal, preço origina…\nhttps://www.airbnb.com/rooms/45212421",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Lisboa · 5,0 de uma avaliação média de 5, 4 avaliações · 5,0 (4) · Apartamentos Centro Alfama 1E - estúdio aconchegante · 1 quarto · 1 cama · 1 banheiro · $ 1.515 USD · $ 1.382 USD · $ 1.382 USD mensal, preço original: $ 1.515 USD · mensal · Preferido …\nhttps://www.airbnb.com/rooms/18966504"
+ ],
  "son_gonderim": "2026-12-05"
 }
