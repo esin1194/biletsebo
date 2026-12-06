@@ -3033,7 +3033,19 @@
    "apartamento-1-quartos-75-m2-remodelado-ID9P5lmq",
    "apartamento-4-quartos-130-m2-remodelado-ID9P5lmr",
    "apartamento-t1-para-arrendamento-ID1jkno",
-   "apartamento-1-quartos-43-m2-remodelado-ID9P5lms"
+   "apartamento-1-quartos-43-m2-remodelado-ID9P5lms",
+   "comfortable-studio-with-private-bathroom-in-cais-do-sodre-ID1jkst",
+   "1-bedroom-in-estrela-ID1jkq1",
+   "1-bedroom-and-parking-in-campolide-ID1jkp4",
+   "2bdr-apartment-with-terrace-in-lisbon-ID1jkoC",
+   "apartment-in-rua-cidade-de-quelimane-lisboa-ID1jkoB",
+   "modern-1-bedroom-in-santa-catarina-lisbon-ID1jkox",
+   "spacious-apartment-in-arroios-lisbon-ID1jkow",
+   "alvaro-castro-1b-apartment-in-lisbon-by-lisbeyond-ID1jkor",
+   "1-bedroom-and-terrace-in-santo-antonio-ID1jkof",
+   "goji-apartment-estrela-lisbon-ID1jkob",
+   "comfortable-new-studio-in-ajuda-ID1jknG",
+   "apartamento-2-quartos-59-m2-novo-ID9P5lmt"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4251,7 +4263,14 @@
    "t0-em-cascais-fontainhas-IDJKwAe",
    "t2-ajuda-com-vistas-desafogadas-IDJKwwA",
    "aluga-se-t2-infantado-loures-IDJKwos",
-   "apartamento-t2-sassoeiros-IDJKwef"
+   "apartamento-t2-sassoeiros-IDJKwef",
+   "t2-para-arrendar-no-alto-de-algs-IDJKz4H",
+   "apartamento-t3-para-equipas-de-trabalho-lisboa-junto-ao-aeroporto-parque-das-naes-IDJKz1S",
+   "apartamento-na-praia-de-sta-cruz-IDIgudd",
+   "gabinete-para-alugar-em-campo-dourique-em-ambiente-muito-sossegado-IDJFrRI",
+   "apartamento-t3-com-parqueamento-e-arrecadao-IDJKyes",
+   "t3-marvila-remodelado-semi-equipado-central-disp-1-abril-IDJGUOA",
+   "t1-estdio-mobilado-em-parede-passagem-de-arrendamento-IDJKy2R"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6403,7 +6422,8 @@
    "908705",
    "858326",
    "398011",
-   "644418"
+   "644418",
+   "799797"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -6910,13 +6930,14 @@
    "37592367",
    "1212384851502888166",
    "45212421",
-   "18966504"
+   "18966504",
+   "137054"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 29,
+   "bos": 30,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6958,7 +6979,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 6,
+  "elenen": 0,
   "tekrar": 0
  },
  "imzalar": [
@@ -8528,11 +8549,12 @@
   "8ce3d9db967c9399",
   "a1edabdc13187357",
   "9e5e154fd745953d",
-  "1f2c9dcfbfc6bef6"
+  "1f2c9dcfbfc6bef6",
+  "876b0e7e86d0d6b6",
+  "f6dfe8464f1c12b3",
+  "c070f42e50088bf1",
+  "f424d230888510d1"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 8 de jan.  a  31 de mar. · 8 de jan. – 31 de mar. · Apartamento ⋅ Graça · 4,81 de uma avaliação média de 5, 224 avaliações · 4,81 (224) · Casa renovada perto de tudo · 1 quarto · 2 camas · 1 banheiro · $ 2.106 USD · $ 1.454 USD · $ 1.454 USD mensal, preço origina…\nhttps://www.airbnb.com/rooms/45212421",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Lisboa · 5,0 de uma avaliação média de 5, 4 avaliações · 5,0 (4) · Apartamentos Centro Alfama 1E - estúdio aconchegante · 1 quarto · 1 cama · 1 banheiro · $ 1.515 USD · $ 1.382 USD · $ 1.382 USD mensal, preço original: $ 1.515 USD · mensal · Preferido …\nhttps://www.airbnb.com/rooms/18966504"
- ],
- "son_gonderim": "2026-12-05"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-06"
 }
