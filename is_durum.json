@@ -985,7 +985,8 @@
    "revenue-operations-business-partner-mfx_porto-salvo_DTS-2025-171669",
    "delegado-comercial-junior-zona-sul_lisboa_PTS-2026-187432",
    "assistente-de-apoio-ao-cliente-portugues-e-ingles-mfx_lisboa_OTS-2026-187771",
-   "data-governance-specialist_lisboa_DTS-2026-187791"
+   "data-governance-specialist_lisboa_DTS-2026-187791",
+   "enfermeiro-veterinario_lisboa_PTS-2026-187069"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1974,7 +1975,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 54,
+   "bos": 55,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2036,7 +2037,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1158,
+  "elenen": 1159,
   "tekrar": 55
  }
 }
