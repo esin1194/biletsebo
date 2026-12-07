@@ -986,7 +986,15 @@
    "delegado-comercial-junior-zona-sul_lisboa_PTS-2026-187432",
    "assistente-de-apoio-ao-cliente-portugues-e-ingles-mfx_lisboa_OTS-2026-187771",
    "data-governance-specialist_lisboa_DTS-2026-187791",
-   "enfermeiro-veterinario_lisboa_PTS-2026-187069"
+   "enfermeiro-veterinario_lisboa_PTS-2026-187069",
+   "operador-de-armazem-15h-as-24h_alverca-do-ribatejo_OTS-2026-187897",
+   "hr-manager-portugal-parttime-24hsemana_lisboa_PTS-2026-187896",
+   "consultor-de-negocios-mfx-vodafone-lisboa-colombo_lisboa_OTS-2026-187886",
+   "supervisor-de-contact-center-mfx_lisboa_OTS-2026-187683",
+   "assistente-de-loja-fulltime-mfx-arena-shopping_torres-vedras_OTS-2026-187883",
+   "transaction-screening-analyst_lisboa_PTS-2025-178103",
+   "store-specialist-mfx-recrutamento-inclusivo_grande-lisboa_PTS-2026-187874",
+   "store-specialist-mfx-grande-porto-recrutamento-inclusivo_grande-porto_PTS-2026-187875"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1535,7 +1543,9 @@
    "mpjU6ezrDtEvDBKkBuVqGD",
    "hi3a6pdMTc3vrZGc5d576b",
    "oorsYxBoBUyA1ZzznqMDBd",
-   "kcvi8MT81jo6N96naVzBYm"
+   "kcvi8MT81jo6N96naVzBYm",
+   "3W1GwZJJ4hUj2xZrd3ghKJ",
+   "pLrWzV524L88LDBhaHgmek"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -1970,12 +1980,14 @@
   "e0392a2f1ab8216f",
   "cc2e667c87d50eef",
   "736f35172c22ae98",
-  "1b4449960434289c"
+  "1b4449960434289c",
+  "7ede28b4f8945662",
+  "47f6fb2033251eb0"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 59,
+   "bos": 60,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2037,7 +2049,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1159,
-  "tekrar": 55
+  "elenen": 1164,
+  "tekrar": 58
  }
 }
