@@ -333,7 +333,13 @@
    "217FRBJ",
    "217GRGG",
    "217GNVY",
-   "217GVMW"
+   "217GVMW",
+   "217HRTY",
+   "217HRMX",
+   "217HLQK",
+   "217HZCM",
+   "217JKSW",
+   "217FGMC"
   ],
   "hellowork.com": [
    "83399370",
@@ -1061,7 +1067,22 @@
    "86194948",
    "86182695",
    "86207207",
-   "86220911"
+   "86220911",
+   "86236244",
+   "86236071",
+   "86236096",
+   "86241069",
+   "86238758",
+   "86250306",
+   "86250333",
+   "86260543",
+   "86245997",
+   "86250326",
+   "86250351",
+   "86261914",
+   "86261983",
+   "86236093",
+   "86236132"
   ],
   "meteojob.com": [],
   "jobijoba.com": [],
@@ -1620,12 +1641,24 @@
   "5b3048f44ca1074a",
   "3c79195ba0edc34c",
   "3ea3952944a9442c",
-  "91a573977a8f30c7"
+  "91a573977a8f30c7",
+  "026ec7a9819e1e5a",
+  "5e6c960b71991cb0",
+  "6eb2e2f0fb519203",
+  "515a02eae9bf4cb3",
+  "3cfd925598c0f1ba",
+  "4ab54df8e39bd9ee",
+  "bdf8124e26f936e9",
+  "a13c279933baca6f",
+  "18f942e3e969f645",
+  "7ba9b687cac81c24",
+  "d57aeaeb98f0113a",
+  "627133c107d1a178"
  ],
  "kaynaklar": {
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=&tri=1": {
    "ilk": false,
-   "bos": 1,
+   "bos": 0,
    "uyarildi": false
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?l=Annecy&d=20&t=0": {
@@ -1677,7 +1710,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 127,
-  "tekrar": 278
+  "elenen": 128,
+  "tekrar": 286
  }
 }
