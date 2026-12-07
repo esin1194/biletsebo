@@ -3048,7 +3048,8 @@
    "apartamento-2-quartos-59-m2-novo-ID9P5lmt",
    "sete-rios-zoo-t2-c-3-quartos-p-jovens-ID1jkui",
    "arrendamento-de-apartamento-t1-na-estrada-das-laranjeiras-130-ID1jku4",
-   "apartamento-t2-renovado-ajuda-lisboa-ID1jktM"
+   "apartamento-t2-renovado-ajuda-lisboa-ID1jktM",
+   "apartamento-3-quartos-97-m2-varanda-ID9P5lmu"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4278,7 +4279,8 @@
    "arrendamento-de-apartamento-t1-na-estrada-das-laranjeiras-130-IDJKAtw",
    "apartamento-t2-renovado-ajuda-lisboa-IDJKA5p",
    "aluguer-apartamento-moradia-portela-da-azoia-IDJKzmp",
-   "alugo-t1-amadora-IDJKza3"
+   "alugo-t1-amadora-IDJKza3",
+   "t2-lumiar-arrendamento-parqueamento-central-IDJ4pV1"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6948,7 +6950,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 31,
+   "bos": 32,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -6990,7 +6992,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 6,
+  "elenen": 8,
   "tekrar": 1
  },
  "imzalar": [
