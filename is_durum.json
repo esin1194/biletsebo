@@ -994,7 +994,9 @@
    "assistente-de-loja-fulltime-mfx-arena-shopping_torres-vedras_OTS-2026-187883",
    "transaction-screening-analyst_lisboa_PTS-2025-178103",
    "store-specialist-mfx-recrutamento-inclusivo_grande-lisboa_PTS-2026-187874",
-   "store-specialist-mfx-grande-porto-recrutamento-inclusivo_grande-porto_PTS-2026-187875"
+   "store-specialist-mfx-grande-porto-recrutamento-inclusivo_grande-porto_PTS-2026-187875",
+   "consultor-de-negocios-mfx-vodafone-lisboa-colombo_lisboa_OTS-2026-186707",
+   "tecnico-auxiliar-de-farmacia-mfx_sacavem_PTS-2026-187147"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1545,7 +1547,8 @@
    "oorsYxBoBUyA1ZzznqMDBd",
    "kcvi8MT81jo6N96naVzBYm",
    "3W1GwZJJ4hUj2xZrd3ghKJ",
-   "pLrWzV524L88LDBhaHgmek"
+   "pLrWzV524L88LDBhaHgmek",
+   "aSYDTN1g9TVGrV3zHBt8uK"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -1987,7 +1990,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 60,
+   "bos": 61,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2049,7 +2052,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1164,
+  "elenen": 1167,
   "tekrar": 58
  }
 }
