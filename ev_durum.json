@@ -3090,7 +3090,37 @@
    "apartamento-t0-no-lx-living-nas-amoreiras-lisboa-ID1jkPj",
    "apartamento-t2-junto-ao-campo-pequeno-em-lisboa-ID1jkO9",
    "apartamento-t1-com-garagem-no-conde-de-lima-em-lisboa-ID1jkMw",
-   "apartamento-5-quartos-109-m2-terraco-ID9P5lmx"
+   "apartamento-5-quartos-109-m2-terraco-ID9P5lmx",
+   "apartamento-t2-para-arrendamento-ID1jl7O",
+   "apartamento-t1-para-arrendamento-ID1jl7z",
+   "t2-totalmente-remodelado-parque-das-nacoes-ID1jl7r",
+   "apartamento-t0-para-arrendamento-ID1jl7h",
+   "apartamento-t2-para-arrendamento-ID1jl6N",
+   "apartamento-t2-para-arrendamento-ID1jl5F",
+   "arrendamento-de-t1-ID1jl5n",
+   "room-7-rua-do-desterro-9-3-ID1jl4n",
+   "cozy-new-t1-apartment-in-ajuda-ID1jl48",
+   "modern-and-lovely-apartment-in-graca-ID1jl47",
+   "studio-and-terrace-in-avenidas-novas-ID1jl3B",
+   "comfortable-2-bedroom-apartment-in-alameda-ID1jl3n",
+   "estudio-em-rua-jorge-castilho-lisboa-ID1jl3g",
+   "1-bedroom-and-pool-in-avenidas-novas-ID1jl36",
+   "cdoqm-trendy-duplex-studio-in-campo-de-ourique-ID1jl2G",
+   "confortavel-apartamento-de-3-quartos-campolide-ID1jl2s",
+   "apartamento-em-rua-doutor-alvaro-de-castro-lisboa-ID1jl2p",
+   "apartment-in-rua-da-gloria-lisboa-for-80-m-with-2-bedrooms-ID1jl2o",
+   "single-economic-studio-areeiro-lisbon-ID1jl2n",
+   "1-bedroom-in-areeiro-ID1jl2m",
+   "2-bedrooms-and-office-in-campo-de-ourique-ID1jl2l",
+   "1-bedroom-and-terrace-in-avenidas-novas-ID1jl2k",
+   "spacious-2-bedroom-in-santos-ID1jl2h",
+   "2-bedrooms-in-principe-real-ID1jl2i",
+   "casa-sanches-ap1-ID1jl2b",
+   "studio-in-lisbon-close-to-metro-station-studio-a-ID1jl27",
+   "kalathos-house-2-with-terrace-ID1jl1P",
+   "new-studio-in-ajuda-ID1jl1O",
+   "casa-dias-studio-d1-ID1jl1G",
+   "apartamento-4-quartos-74-m2-varanda-ID9P5lmz"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4338,7 +4368,11 @@
    "apartamento-t2-renovado-junto-aos-jardins-da-torre-de-belm-piso-trreo-IDJKGhL",
    "t1-mobilado-e-equipado-so-vicente-santa-apolnia-lisboa-925-ms-IDJKFVJ",
    "t2-para-arrendar-semi-novo-IDJKFMc",
-   "t0-pequeno-em-odivelas-s-300-IDJKESl"
+   "t0-pequeno-em-odivelas-s-300-IDJKESl",
+   "apartemento-lisboa-tapa-das-mercs-IDJKLNt",
+   "t2-totalmente-remodelado-parque-das-naes-IDJKMfY",
+   "arrendamento-apartamento-IDJKKmP",
+   "t2-para-arrendar-em-arruda-dos-vinhos-IDJKK1w"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5631,7 +5665,8 @@
    "ut1750021",
    "ut1515932",
    "ut1757296",
-   "ut1757499"
+   "ut1757499",
+   "ut1758060"
   ],
   "uniplaces.com": [
    "890027",
@@ -6495,7 +6530,8 @@
    "449129",
    "741923",
    "59243",
-   "905980"
+   "905980",
+   "321887"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7008,13 +7044,15 @@
    "964337771197237647",
    "1067099434003643168",
    "23501768",
-   "1533868"
+   "1533868",
+   "31217927",
+   "1309475701688332795"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 34,
+   "bos": 35,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7056,8 +7094,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 16,
-  "tekrar": 5
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8645,16 +8683,9 @@
   "81c78fb2f8f42066",
   "1f7ea871cce341db",
   "12a9850d0541e69d",
-  "39b22b0e54066535"
+  "39b22b0e54066535",
+  "e9857a464f0e9bbf"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 870 €\n870 € · + taxa: 65 €/mês · T1 mobilado no Campo Mártires da Patria · Calçada Nova do Colégio, Pena, Arroios, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 26 m² · Andar · 1 andar · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-no-campo-martires-da-patria-ID1iSU3",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.250 €\n1250 € · Apartamento T0+1, com varanda, em Lisboa · Conde Barão, Misericórdia, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 42 m² · Andar · 5 andar · JLL Residential · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t0-1-com-varanda-em-lisboa-ID1jkPS",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nT1 para arrendamento, a estrear na Ajuda · 1.100 € · Ajuda - Hoje às 01:27\nhttps://www.olx.pt/d/anuncio/t1-para-arrendamento-a-estrear-na-ajuda-IDJKI8R.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 990 €\nAlugo estudio equipado · 990 € · São Domingos de Rana - 07 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/alugo-estudio-equipado-IDJKHaE.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 925 €\nT1 Mobilado e Equipado – São Vicente / Santa Apolónia, Lisboa | 925 €/mês · 925 € · São Vicente - 07 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-mobilado-e-equipado-so-vicente-santa-apolnia-lisboa-925-ms-IDJKFVJ.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.400 €\nT2 para ARRENDAR semi-novo · 1.400 € · Loures - 07 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t2-para-arrendar-semi-novo-IDJKFMc.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 300 €\nT0 pequeno em Odivelas só 300€ · 300 € · Odivelas - 07 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t0-pequeno-em-odivelas-s-300-IDJKESl.html"
- ],
- "son_gonderim": "2026-12-07"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-08"
 }
