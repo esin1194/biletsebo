@@ -3130,7 +3130,34 @@
    "apartamento-t2-para-arrendamento-ID1jl9i",
    "apartamento-t4-para-arrendamento-ID1jl9d",
    "apartamento-t1-para-arrendamento-ID1jl9c",
-   "apartamento-2-quartos-48-m2-terraco-ID9P5lmA"
+   "apartamento-2-quartos-48-m2-terraco-ID9P5lmA",
+   "t2-renovado-em-benfica-avenida-gomes-pereira-ID1jloy",
+   "t2-em-campolide-para-arrendar-ID1jlns",
+   "apartamento-t2-em-penha-de-franca-ID1jlmJ",
+   "viver-alvalade-a-pe-num-t3-pronto-a-habitar-ID1jljC",
+   "t2-novo-em-marvila-c-parqueamento-varanda-e-arrecadacao-ID1jlht",
+   "single-balcony-deluxe-studio-areeiro-lisbon-ID1jlfP",
+   "spacious-2-bedroom-apartment-with-private-balcony-in-ajuda-lisbon-ID1jlfy",
+   "1-bedroom-and-balcony-in-bairro-azul-ID1jlfu",
+   "1-bedroom-and-pool-in-areeiro-ID1jleL",
+   "the-studio-residence-in-lisbon-ID1jleD",
+   "cozy-t1-apartment-in-ajuda-ID1jlex",
+   "kalathos-house-4-apartment-ID1jlej",
+   "2-bedroom-apartment-in-rua-artur-lamas-12-lisbon-ID1jlea",
+   "studio-in-lisbon-close-to-metro-station-studio-a-ID1jldN",
+   "central-2bdr-apartment-with-terrace-in-lisbon-ID1jldH",
+   "cdoqp-intimate-duplex-studio-in-campo-de-ourique-ID1jldD",
+   "estudio-em-avenida-antonio-augusto-de-aguiar-lisboa-ID1jldx",
+   "charming-and-renovated-studio-in-principe-real-lisboa-ID1jldj",
+   "apartamento-em-rua-doutor-alvaro-de-castro-lisboa-ID1jldg",
+   "rosemary-apartment-campo-de-ourique-lisbon-ID1jldc",
+   "apartment-in-travessa-do-olival-a-graca-lisboa-ID1jld0",
+   "studio-in-estrela-lisbon-ID1jlcQ",
+   "rua-margarida-de-abreu-ID1jlcA",
+   "apartamento-t1-com-varanda-e-vista-rio-renovado-ID1jlcd",
+   "t0-mobilado-com-ar-condicionado-em-alvalade-ID1jlc6",
+   "apartamento-t2-para-arrendamento-ID1jlbT",
+   "apartamento-5-quartos-58-m2-jardim-ID9P5lmB"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4387,7 +4414,10 @@
    "aluguer-t2-em-santo-antnio-dos-cavaleiros-IDJKQcZ",
    "arrendamento-t2-queluz-de-baixo-barcarena-oeiras-IDJHjMO",
    "t1-para-arrendamento-em-telheiras-carnide-lisboa-IDJKPl2",
-   "t4-em-belm-1-andar-junto-ao-ccb-IDJKOyJ"
+   "t4-em-belm-1-andar-junto-ao-ccb-IDJKOyJ",
+   "apartamento-lisboa-tapa-das-mercs-aluga-se-por-quartos-vrios-preos-IDJKLNt",
+   "apartamento-t2-em-loures-centro-IDJKRV5",
+   "espao-equipado-e-organizado-IDJrv6Z"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5576,7 +5606,8 @@
    "apartments/1766726",
    "apartments/1767731",
    "apartments/1767942",
-   "apartments/373112"
+   "apartments/373112",
+   "apartments/1769600"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -5682,7 +5713,8 @@
    "ut1515932",
    "ut1757296",
    "ut1757499",
-   "ut1758060"
+   "ut1758060",
+   "ut1758217"
   ],
   "uniplaces.com": [
    "890027",
@@ -6548,7 +6580,11 @@
    "59243",
    "905980",
    "321887",
-   "906818"
+   "906818",
+   "885863",
+   "397000",
+   "909097",
+   "908550"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7063,13 +7099,15 @@
    "23501768",
    "1533868",
    "31217927",
-   "1309475701688332795"
+   "1309475701688332795",
+   "18507097",
+   "1834123278303081662"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 36,
+   "bos": 37,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7111,8 +7149,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 12,
-  "tekrar": 0
+  "elenen": 44,
+  "tekrar": 3
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8706,14 +8744,18 @@
   "4e6993f4de38e652",
   "fa09b7b7bad36d91",
   "f064faec43ed99f7",
-  "1e98d1b90deb5258"
+  "1e98d1b90deb5258",
+  "e83ee2c00f7f0572",
+  "fd660f9b19e1d28e"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 595 €\n595 € · + taxa: 40 €/mês · Estúdio Individual - T0 - Mobilidado - Benfica · Largo Ernesto da Silva, Arneiros, Benfica, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 25 m² · Andar · rés do chão · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/estudio-individual-t0-mobilidado-benfica-ID1jeaO",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.000 €\n1000 € · Aluguer T2 em Santo António dos Cavaleiros · São João de Brito, Alvalade, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 52 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/aluguer-t2-em-santo-antonio-dos-cavaleiros-ID1jlbD",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 950 €\n950 € · Estudio Arrenda-se em Alfama (Despesas Incluidas) · Alfama, Santa Maria Maior, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 24 m² · Andar · rés do chão · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/estudio-arrenda-se-em-alfama-despesas-incluidas-ID1jlaT",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.200 €\nT1 para Arrendamento em Telheiras (Carnide) | Lisboa · 1.200 € · Negociável · Carnide - 08 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-para-arrendamento-em-telheiras-carnide-lisboa-IDJKPl2.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.850 €\nT4 em Belém. 1º Andar junto ao CCB · 1.850 € · Belém - 08 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t4-em-belm-1-andar-junto-ao-ccb-IDJKOyJ.html"
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.850 €\nT4 em Belém. 1º Andar junto ao CCB · 1.850 € · Belém - 08 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t4-em-belm-1-andar-junto-ao-ccb-IDJKOyJ.html",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 630 €\n630 € · T0 mobilado com ar condicionado em Alvalade · Campo Grande, Alvalade, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 27 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t0-mobilado-com-ar-condicionado-em-alvalade-ID1jlc6",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 600 €\nEspaço equipado e organizado · 600 € · Rio de Mouro - Hoje às 06:49\nhttps://www.olx.pt/d/anuncio/espao-equipado-e-organizado-IDJrv6Z.html"
  ],
  "son_gonderim": "2026-12-08"
 }
