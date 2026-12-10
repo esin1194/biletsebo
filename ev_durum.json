@@ -3157,7 +3157,15 @@
    "apartamento-t1-com-varanda-e-vista-rio-renovado-ID1jlcd",
    "t0-mobilado-com-ar-condicionado-em-alvalade-ID1jlc6",
    "apartamento-t2-para-arrendamento-ID1jlbT",
-   "apartamento-5-quartos-58-m2-jardim-ID9P5lmB"
+   "apartamento-5-quartos-58-m2-jardim-ID9P5lmB",
+   "t2-para-arrendamento-olivais-norte-lisboa-1-100-EUR-mes-ID1jlx4",
+   "arrendo-alugo-apartamento-t1-1-duplex-com-garagem-lapa-lisboa-ID1jlwx",
+   "t1-s-domingos-de-benfica-elevador-e-garagem-ID1jlu0",
+   "apartamento-t1-mobilado-para-arrendar-ID1jltb",
+   "arrendamento-t2-de-luxo-no-parque-das-nacoes-ID1jlsX",
+   "apartamento-t2-1-com-mezzanine-junto-a-avenida-da-liberdade-ID1jlp6",
+   "apartamento-t3-em-penha-de-franca-ID1jlmJ",
+   "apartamento-3-quartos-99-m2-terraco-ID9P5lmD"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4417,7 +4425,12 @@
    "t4-em-belm-1-andar-junto-ao-ccb-IDJKOyJ",
    "apartamento-lisboa-tapa-das-mercs-aluga-se-por-quartos-vrios-preos-IDJKLNt",
    "apartamento-t2-em-loures-centro-IDJKRV5",
-   "espao-equipado-e-organizado-IDJrv6Z"
+   "espao-equipado-e-organizado-IDJrv6Z",
+   "t2-mobilado-em-alfornelos-com-metro-direto-para-a-baixa-chiado-IDJKZft",
+   "alugo-estudio-privado-dentro-de-barbearia-IDJKZ0t",
+   "arrendo-t1-em-queluz-perto-centro-saude-monte-abrao-IDJKXWr",
+   "apartamento-agualva-cacm-t1-IDJKXHj",
+   "apartamento-t2-1-com-mezzanine-junto-avenida-da-liberdade-IDJKW5n"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5607,7 +5620,8 @@
    "apartments/1767731",
    "apartments/1767942",
    "apartments/373112",
-   "apartments/1769600"
+   "apartments/1769600",
+   "apartments/977409"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -6584,7 +6598,9 @@
    "885863",
    "397000",
    "909097",
-   "908550"
+   "908550",
+   "242889",
+   "8759"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7101,13 +7117,18 @@
    "31217927",
    "1309475701688332795",
    "18507097",
-   "1834123278303081662"
+   "1834123278303081662",
+   "50890885",
+   "1304343147739929280",
+   "34282319",
+   "50131572",
+   "13386008"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 37,
+   "bos": 38,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7149,8 +7170,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 44,
-  "tekrar": 3
+  "elenen": 57,
+  "tekrar": 6
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8746,7 +8767,12 @@
   "f064faec43ed99f7",
   "1e98d1b90deb5258",
   "e83ee2c00f7f0572",
-  "fd660f9b19e1d28e"
+  "fd660f9b19e1d28e",
+  "aa2a78a29c3985a0",
+  "316891dd6c55ecc1",
+  "9f970a0b41e83fdb",
+  "8bc090c9ea3e08ea",
+  "2d3781bd1b06b575"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 595 €\n595 € · + taxa: 40 €/mês · Estúdio Individual - T0 - Mobilidado - Benfica · Largo Ernesto da Silva, Arneiros, Benfica, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 25 m² · Andar · rés do chão · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/estudio-individual-t0-mobilidado-benfica-ID1jeaO",
@@ -8755,7 +8781,12 @@
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.200 €\nT1 para Arrendamento em Telheiras (Carnide) | Lisboa · 1.200 € · Negociável · Carnide - 08 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-para-arrendamento-em-telheiras-carnide-lisboa-IDJKPl2.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.850 €\nT4 em Belém. 1º Andar junto ao CCB · 1.850 € · Belém - 08 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t4-em-belm-1-andar-junto-ao-ccb-IDJKOyJ.html",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 630 €\n630 € · T0 mobilado com ar condicionado em Alvalade · Campo Grande, Alvalade, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 27 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t0-mobilado-com-ar-condicionado-em-alvalade-ID1jlc6",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 600 €\nEspaço equipado e organizado · 600 € · Rio de Mouro - Hoje às 06:49\nhttps://www.olx.pt/d/anuncio/espao-equipado-e-organizado-IDJrv6Z.html"
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 600 €\nEspaço equipado e organizado · 600 € · Rio de Mouro - Hoje às 06:49\nhttps://www.olx.pt/d/anuncio/espao-equipado-e-organizado-IDJrv6Z.html",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.150 €\n1150 € · Apartamento T1 mobilado para arrendar · Rua Mem Rodrigues, Restelo, Belém, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 48 m² · Andar · 3 andar · ZOME PR1ME · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-mobilado-para-arrendar-ID1jltb",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.200 €\nApartamento Agualva Cacém T1 · 1.200 € · Agualva E Mira-Sintra - 09 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/apartamento-agualva-cacm-t1-IDJKXHj.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.950 €\nApartamento T2+1 com mezzanine, junto à Avenida da Liberdade · 1.950 € · Santo António - 09 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/apartamento-t2-1-com-mezzanine-junto-avenida-da-liberdade-IDJKW5n.html",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Graça · 4,66 de uma avaliação média de 5, 251 avaliações · 4,66 (251) · Estúdio Aconchegante • Perto de Graça · 1 quarto · 1 banheiro · $ 1.751 USD · $ 1.327 USD · $ 1.327 USD mensal, preço original: $ 1.751 USD · mensal · Desconto mensal · Preferido d…\nhttps://www.airbnb.com/rooms/50890885",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 7 de jan.  a  1 de abr. · 7 de jan. – 1 de abr. · Apartamento ⋅ Parque das Nações · 4,89 de uma avaliação média de 5, 9 avaliações · 4,89 (9) · Apartamento de solteiro no céu: ótimo para nômades e trabalho remoto · 1 quarto · 2 camas · 2 banheiros · $ 3.433 USD ·…\nhttps://www.airbnb.com/rooms/34282319"
  ],
  "son_gonderim": "2026-12-08"
 }
