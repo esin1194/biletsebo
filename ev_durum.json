@@ -3202,7 +3202,27 @@
    "apartamento-acolhedor-e-charmoso-campolide-ID1jlB0",
    "cilantro-apartment-sete-rios-lisbon-ID1jlAX",
    "marjoram-apartment-santos-lisbon-ID1jlAV",
-   "apartamento-3-quartos-54-m2-varanda-ID9P5lmF"
+   "apartamento-3-quartos-54-m2-varanda-ID9P5lmF",
+   "loft-b-ID1jlZu",
+   "avenida-townhouse-ID1jlZs",
+   "great-apartment-in-alameda-lisbon-ID1jlZr",
+   "casa-dias-studio-d3-ID1jlYU",
+   "studio-in-lisbon-premium-location-studio-a-ID1jlYI",
+   "1-bedroom-and-parking-in-santo-antonio-ID1jlYj",
+   "cdoql-stylish-duplex-studio-in-campo-de-ourique-ID1jlYd",
+   "chic-classy-lisboa-ID1jlYb",
+   "cozy-new-studio-in-ajuda-ID1jlY8",
+   "bright-and-renewed-penthouse-with-spacious-balcony-ID1jlXA",
+   "1-bedroom-in-avenidas-novas-ID1jlXw",
+   "2-bedroom-apartment-in-marques-de-pombal-lisboa-ID1jlXm",
+   "cilantro-apartment-sete-rios-lisbon-ID1jlXh",
+   "avocado-apartment-principe-real-lisbon-ID1jlXb",
+   "vanilla-apartment-ajuda-lisbon-ID1jlVW",
+   "giestal-terrace-ID1jlVK",
+   "fabulous-t2-apartment-near-rossio-lisbon-sep-may-only-ID1jlVE",
+   "prestige-ajuda-apartment-ID1jlVu",
+   "t2-graca-lisboa-charme-e-autenticidade-com-vista-rio-ID1jlWQ",
+   "apartamento-3-quartos-32-m2-jardim-ID9P5lmH"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4469,7 +4489,8 @@
    "apartamento-agualva-cacm-t1-IDJKXHj",
    "apartamento-t2-1-com-mezzanine-junto-avenida-da-liberdade-IDJKW5n",
    "apartamento-t1-venteira-IDJL4Ko",
-   "apartamento-t2-para-arrendar-em-queluz-belas-IDJL4Eb"
+   "apartamento-t2-para-arrendar-em-queluz-belas-IDJL4Eb",
+   "t2-para-alugar-odivelas-IDJL7Vl"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6657,7 +6678,8 @@
    "909320",
    "909321",
    "909318",
-   "909319"
+   "909319",
+   "315103"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7184,13 +7206,15 @@
    "34334140",
    "3508177",
    "1836927318322241924",
-   "724333132266970749"
+   "724333132266970749",
+   "1762354940847666369",
+   "24936865"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 39,
+   "bos": 40,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7232,8 +7256,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 88,
-  "tekrar": 9
+  "elenen": 109,
+  "tekrar": 11
  },
  "imzalar": [
   "f6afeff342d106a9",
