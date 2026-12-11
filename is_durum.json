@@ -1007,7 +1007,17 @@
    "rh-lisboa_lisboa_PTS-2026-187971",
    "accounting-lisboa-e-sul_lisboa_PTS-2026-164085",
    "assistente-de-loja-vodafone-mfx_cascais_OTS-2026-186697",
-   "estagio-contabilidade-banca-m-f-x_lisboa_PTS-2026-187966"
+   "estagio-contabilidade-banca-m-f-x_lisboa_PTS-2026-187966",
+   "operadores-polivalentes-loja-mfx_parede_OTS-2026-188048",
+   "operador-de-linha_azambuja_OTS-2026-188047",
+   "assistente-de-recuperacao-de-credito-mfx_lisboa_OTS-2026-188041",
+   "oficial-eletricista_lisboa_OTS-2026-187400",
+   "tecnico-de-avac_castanheira-do-ribatejo_OTS-2026-187220",
+   "hr-people-services_porto-salvo_PTS-2026-188015",
+   "hr-people-services-german_porto-salvo_PTS-2026-188014",
+   "talent-acquisition_lisboa_PTS-2026-188013",
+   "accountant_lisboa_PTS-2026-188011",
+   "operador-de-armazem-15h-as-24h-ou-02h00-as-11h00_alverca-do-ribatejo_OTS-2026-187897"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1570,7 +1580,18 @@
    "he4d5ppLfKtGCjAS5LJm5j",
    "af8CzsvUcB19zrUJ7JgTN8",
    "oNUZoXxqjE2sueMkdVEmaG",
-   "j8efFYzbFQghVwEfjWVu7e"
+   "j8efFYzbFQghVwEfjWVu7e",
+   "3jQ2HpUaAQZ696WWpxvrXX",
+   "wfQLL38TiPnWRYLF7KXs4R",
+   "krHSryd1HQSF6fpo8jfLRd",
+   "hEZ85Q4BG1fkND9S7ZGP9V",
+   "mJienD2oZroV7FJ1eYCvdx",
+   "7RKcB9FENU7VSajKDkYhwQ",
+   "sjKt7Zxq7bDfLjMR3EJeBm",
+   "fvVjFArnkQw7nMTs6XBNQ8",
+   "87yqpvwa5qtMMLHYKgFGL2",
+   "8HhzXeZgerh1viDyMMa6jg",
+   "no8SPGbVh3MtGdqBNmCFX8"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2011,12 +2032,18 @@
   "47ce10ee26f9df68",
   "4e51d7215f8d00a8",
   "a2d422226237f74d",
-  "db223c2e44bc1d11"
+  "db223c2e44bc1d11",
+  "f00bb683e4b43ac3",
+  "ea931e6508af53cc",
+  "05008314a1058108",
+  "28771f3a8b290140",
+  "3e80ff74fc2e78da",
+  "39357a23bfafe089"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 66,
+   "bos": 67,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2078,7 +2105,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1185,
-  "tekrar": 58
+  "elenen": 1199,
+  "tekrar": 59
  }
 }
