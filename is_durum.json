@@ -1002,7 +1002,12 @@
    "operador-de-peixaria-mfx_silveira-torres-vedras_OTS-2026-187926",
    "tecnicoa-de-contabilidade-e-tesouraria-mf-x_lisboa_PTS-2025-187918",
    "fresador-mecanico-mfx_carnaxide_OTS-2026-187927",
-   "analista-de-dados-e-reporting-mfx_alges_OTS-2026-187912"
+   "analista-de-dados-e-reporting-mfx_alges_OTS-2026-187912",
+   "accounting-norte_norte_PTS-2026-186162",
+   "rh-lisboa_lisboa_PTS-2026-187971",
+   "accounting-lisboa-e-sul_lisboa_PTS-2026-164085",
+   "assistente-de-loja-vodafone-mfx_cascais_OTS-2026-186697",
+   "estagio-contabilidade-banca-m-f-x_lisboa_PTS-2026-187966"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1563,7 +1568,9 @@
    "p4RnsRHbTKtfzjVBRb43rx",
    "vBrhBtWWvUpGC7MzFN1Lng",
    "he4d5ppLfKtGCjAS5LJm5j",
-   "af8CzsvUcB19zrUJ7JgTN8"
+   "af8CzsvUcB19zrUJ7JgTN8",
+   "oNUZoXxqjE2sueMkdVEmaG",
+   "j8efFYzbFQghVwEfjWVu7e"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2002,12 +2009,14 @@
   "7ede28b4f8945662",
   "47f6fb2033251eb0",
   "47ce10ee26f9df68",
-  "4e51d7215f8d00a8"
+  "4e51d7215f8d00a8",
+  "a2d422226237f74d",
+  "db223c2e44bc1d11"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 65,
+   "bos": 66,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2069,7 +2078,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1180,
+  "elenen": 1185,
   "tekrar": 58
  }
 }
