@@ -1017,7 +1017,8 @@
    "hr-people-services-german_porto-salvo_PTS-2026-188014",
    "talent-acquisition_lisboa_PTS-2026-188013",
    "accountant_lisboa_PTS-2026-188011",
-   "operador-de-armazem-15h-as-24h-ou-02h00-as-11h00_alverca-do-ribatejo_OTS-2026-187897"
+   "operador-de-armazem-15h-as-24h-ou-02h00-as-11h00_alverca-do-ribatejo_OTS-2026-187897",
+   "insurance-customer-support-assistant-spanish-speaker-mfx_alges-oeiras_OTS-2026-188051"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1591,7 +1592,8 @@
    "fvVjFArnkQw7nMTs6XBNQ8",
    "87yqpvwa5qtMMLHYKgFGL2",
    "8HhzXeZgerh1viDyMMa6jg",
-   "no8SPGbVh3MtGdqBNmCFX8"
+   "no8SPGbVh3MtGdqBNmCFX8",
+   "6LPycDhuVzeSRYW4HFmLdM"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2043,7 +2045,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 67,
+   "bos": 68,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2105,7 +2107,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1199,
+  "elenen": 1201,
   "tekrar": 59
  }
 }
