@@ -3272,7 +3272,9 @@
    "single-standard-studio-areeiro-lisbon-ID1jmk5",
    "1-bedroom-and-pool-in-areeiro-ID1jmk4",
    "2-bedrooms-duplex-in-campo-de-ourique-ID1jmk3",
-   "apartamento-5-quartos-79-m2-jardim-ID9P5lmL"
+   "apartamento-5-quartos-79-m2-jardim-ID9P5lmL",
+   "t1-mobilado-com-varanda-e-garagem-no-areeiro-ID1jmto",
+   "apartamento-1-quartos-99-m2-garagem-ID9P5lmN"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4547,7 +4549,9 @@
    "arrendo-apartamento-t1-nas-picoas-IDJLamz",
    "arrendar-t1-pontinha-IDJLdUb",
    "t2-em-pao-de-arcos-com-varanda-IDJLfx1",
-   "lumiar-t1-mobilado-IDJLf7Z"
+   "lumiar-t1-mobilado-IDJLf7Z",
+   "arrenda-se-apartamento-t2-em-arranh-arruda-dos-vinhos-IDJLgMu",
+   "aluguer-de-apartamento-IDJLgsJ"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7272,13 +7276,14 @@
    "724333132266970749",
    "1762354940847666369",
    "24936865",
-   "3681323"
+   "3681323",
+   "1216433589405305358"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 42,
+   "bos": 43,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7321,7 +7326,7 @@
   "tarih": "2026-09-17",
   "gonderilen": 75,
   "elenen": 0,
-  "tekrar": 0
+  "tekrar": 1
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8959,8 +8964,17 @@
   "b86ceae56b905b36",
   "d84d0fd746952af1",
   "78e300a870e1be78",
-  "264ba2181f52e7d8"
+  "264ba2181f52e7d8",
+  "1e4c23c57deafb1d",
+  "afc70b1e160eb350",
+  "3145c0af85870f73",
+  "1cbf284f3957bec9"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 710 €\n710 € · T1 mobilado com varanda e garagem no Areeiro · Centro, Areeiro, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 40 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-com-varanda-e-garagem-no-areeiro-ID1jmto",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 710 €\n710 €T1 mobilado com varanda e garagem no AreeiroCentro, Areeiro, Lisboa, LisboaTipologiaT1Preço por metro quadrado40 m²Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/apartamento-1-quartos-99-m2-garagem-ID9P5lmN",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nArrenda-se Apartamento T2 em Arranhó - Arruda dos Vinhos · 900 € · Arruda dos Vinhos - 12 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrenda-se-apartamento-t2-em-arranh-arruda-dos-vinhos-IDJLgMu.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 600 €\nAluguer de apartamento · 600 € · Algueirão-Mem Martins - 12 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/aluguer-de-apartamento-IDJLgsJ.html"
+ ],
  "son_gonderim": "2026-12-12"
 }
