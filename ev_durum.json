@@ -3274,7 +3274,18 @@
    "2-bedrooms-duplex-in-campo-de-ourique-ID1jmk3",
    "apartamento-5-quartos-79-m2-jardim-ID9P5lmL",
    "t1-mobilado-com-varanda-e-garagem-no-areeiro-ID1jmto",
-   "apartamento-1-quartos-99-m2-garagem-ID9P5lmN"
+   "apartamento-1-quartos-99-m2-garagem-ID9P5lmN",
+   "t1-mobilado-em-santo-antonio-perto-do-metro-ID1jmxF",
+   "loft-a-ID1jmvJ",
+   "cozy-1-bedroom-apartment-with-balcony-in-arroios-lisbon-ID1jmvk",
+   "casa-sanches-ap6-ID1jmv9",
+   "rua-margarida-de-abreu-ID1jmwz",
+   "studio-in-lisbon-close-to-metro-station-studio-c-ID1jmuU",
+   "alvaro-castro-2c-apartment-in-lisbon-by-lisbeyond-ID1jmuq",
+   "apartamento-em-rua-doutor-alvaro-de-castro-lisboa-ID1jmuo",
+   "single-standard-studio-in-lisbon-ID1jmtX",
+   "comfortable-t1-apartment-in-ajuda-ID1jmtC",
+   "apartamento-3-quartos-42-m2-terraco-ID9P5lmP"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4551,7 +4562,11 @@
    "t2-em-pao-de-arcos-com-varanda-IDJLfx1",
    "lumiar-t1-mobilado-IDJLf7Z",
    "arrenda-se-apartamento-t2-em-arranh-arruda-dos-vinhos-IDJLgMu",
-   "aluguer-de-apartamento-IDJLgsJ"
+   "aluguer-de-apartamento-IDJLgsJ",
+   "t3-remodelado-para-arrendar-em-odivelas-IDJLjZZ",
+   "apartamento-t3-para-arrendamento-mobilado-estoril-IDJLjRT",
+   "apartamento-t2-arrendar-em-carnaxide-junto-a-escola-camilo-castelo-branco-IDJLjMi",
+   "condominio-laranjeiras-ao-seu-conforto-num-t1-pronto-habitar-a-estrear-IDJIgkT"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5747,7 +5762,8 @@
    "apartments/1770795",
    "apartments/1065778",
    "apartments/1771144",
-   "apartments/238119"
+   "apartments/238119",
+   "apartments/1772408"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7277,13 +7293,15 @@
    "1762354940847666369",
    "24936865",
    "3681323",
-   "1216433589405305358"
+   "1216433589405305358",
+   "2198042",
+   "1815864934946800514"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 43,
+   "bos": 44,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7325,8 +7343,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
-  "tekrar": 1
+  "elenen": 14,
+  "tekrar": 3
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -8968,13 +8986,17 @@
   "1e4c23c57deafb1d",
   "afc70b1e160eb350",
   "3145c0af85870f73",
-  "1cbf284f3957bec9"
+  "1cbf284f3957bec9",
+  "10ae2b87d040feaf",
+  "cb0a0faaed6c2b34"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 710 €\n710 € · T1 mobilado com varanda e garagem no Areeiro · Centro, Areeiro, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 40 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-com-varanda-e-garagem-no-areeiro-ID1jmto",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 710 €\n710 €T1 mobilado com varanda e garagem no AreeiroCentro, Areeiro, Lisboa, LisboaTipologiaT1Preço por metro quadrado40 m²Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/apartamento-1-quartos-99-m2-garagem-ID9P5lmN",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nArrenda-se Apartamento T2 em Arranhó - Arruda dos Vinhos · 900 € · Arruda dos Vinhos - 12 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrenda-se-apartamento-t2-em-arranh-arruda-dos-vinhos-IDJLgMu.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 600 €\nAluguer de apartamento · 600 € · Algueirão-Mem Martins - 12 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/aluguer-de-apartamento-IDJLgsJ.html"
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 600 €\nAluguer de apartamento · 600 € · Algueirão-Mem Martins - 12 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/aluguer-de-apartamento-IDJLgsJ.html",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 950 €\n950 €T1 mobilado em Santo António, perto do metroCampo de Santana - Santa Marta, Santo António, Lisboa, LisboaTipologiaT1Preço por metro quadrado39 m²Andar1 andarDestacado\nhttps://www.imovirtual.com/pt/anuncio/apartamento-3-quartos-42-m2-terraco-ID9P5lmP",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.860 €\nCondominio Laranjeiras . Ao seu Conforto num T1 pronto Habitar a Estrear · 1.860 € · Negociável · São Domingos de Benfica - Para o topo a 13 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/condominio-laranjeiras-ao-seu-conforto-num-t1-pronto-habitar-a-estrear-IDJIgkT.html"
  ],
  "son_gonderim": "2026-12-12"
 }
