@@ -1018,7 +1018,19 @@
    "talent-acquisition_lisboa_PTS-2026-188013",
    "accountant_lisboa_PTS-2026-188011",
    "operador-de-armazem-15h-as-24h-ou-02h00-as-11h00_alverca-do-ribatejo_OTS-2026-187897",
-   "insurance-customer-support-assistant-spanish-speaker-mfx_alges-oeiras_OTS-2026-188051"
+   "insurance-customer-support-assistant-spanish-speaker-mfx_alges-oeiras_OTS-2026-188051",
+   "gestor-comercial-mfx_oeiras_PTS-2026-188117",
+   "asset-lease-accounting-associate-fmx_lisboa_PTS-2025-188020",
+   "assistente-de-loja-parttime-mfx_el-corte-ingles-lisboa_OTS-2026-188107",
+   "sap-master-data-specialist-customer-domain_lisboa_DTS-2026-187040",
+   "temporary-data-entry-operator-english-speaker-mfx_lisbon-portugal_OTS-2026-188095",
+   "buyer-support-agent-german-speaker-mfx_lisbon-hybrid_OTS-2026-188098",
+   "tecnico-de-assistencia-tecnica-e-pos-venda-mfx_rio-de-mouro_OTS-2026-188093",
+   "formador-de-ingles_lisboa_OTS-2025-149397",
+   "administrativo-de-backofficemfx-tecnico-atmt-marvila_lisboa_OTS-2026-188089",
+   "comercial-internacional-mfx_torres-vedras_PTS-2026-188088",
+   "sap-security_lisboa-e-porto-hybrid_DTS-2026-188085",
+   "operador-de-armazem-senior-turnos-rotativos-mfx_olivais_OTS-2026-188084"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1594,7 +1606,13 @@
    "8HhzXeZgerh1viDyMMa6jg",
    "no8SPGbVh3MtGdqBNmCFX8",
    "6LPycDhuVzeSRYW4HFmLdM",
-   "duPZGnmkKDjNKMQA4RiRtP"
+   "duPZGnmkKDjNKMQA4RiRtP",
+   "nxYqnwQki94HMk6dSqrXyG",
+   "kWrYmaNdVSjUoYWU8U6exw",
+   "gtZHHNCaZ41afEf5QKmtUy",
+   "ehWwKB8yQorgyQJ6bM7rwt",
+   "dEyYxDNHZAwkXbS5x16oAw",
+   "euYusQVyhkSxBtC4bbaG2n"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2041,12 +2059,13 @@
   "05008314a1058108",
   "28771f3a8b290140",
   "3e80ff74fc2e78da",
-  "39357a23bfafe089"
+  "39357a23bfafe089",
+  "78a95d88eb1c0f0c"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 71,
+   "bos": 72,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2108,7 +2127,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1202,
-  "tekrar": 59
+  "elenen": 1218,
+  "tekrar": 60
  }
 }
