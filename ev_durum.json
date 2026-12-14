@@ -3285,7 +3285,35 @@
    "apartamento-em-rua-doutor-alvaro-de-castro-lisboa-ID1jmuo",
    "single-standard-studio-in-lisbon-ID1jmtX",
    "comfortable-t1-apartment-in-ajuda-ID1jmtC",
-   "apartamento-3-quartos-42-m2-terraco-ID9P5lmP"
+   "apartamento-3-quartos-42-m2-terraco-ID9P5lmP",
+   "apartamento-t1-em-olivais-lisboa-com-varanda-e-ar-condicionado-ID1jmK2",
+   "apartamento-t2-com-jardim-para-arrendar-mobilado-em-arroios-lisboa-ID1jmIU",
+   "t1-mobilado-com-walk-in-closet-e-piso-radiante-em-alcntara-ID1jmIT",
+   "apartamento-t2-com-varanda-no-lumiar-ID1jmIs",
+   "apartamento-com-mezanine-no-castelo-lisboa-ID1jmGz",
+   "apartamento-de-charme-em-santos-arquitetura-historica-e-design-conte-ID1jmGy",
+   "apartamento-t1-na-qta-das-conchas-lambert-ID1jmGr",
+   "apartamento-t1-na-zona-da-ajuda-ID1jmFC",
+   "apartamento-com-charme-no-coracao-de-alfama-lisboa-ID1jmFB",
+   "apartamento-t3-sao-domingos-de-benfica-lisboa-ID1jmFe",
+   "elegante-t1-mobilado-e-luminoso-na-rua-conde-de-almoster-benfica-ID1jmEl",
+   "cozy-new-flat-in-alameda-flat-z-ID1jmCF",
+   "2-bedrooms-in-alvalade-ID1jmCa",
+   "modern-studio-apartment-with-a-c-near-alameda-lisbon-ID1jmC1",
+   "apartment-in-santos-ID1jmBY",
+   "1-bedroom-and-parking-in-santo-antonio-ID1jmBD",
+   "masala-duplex-apartment-penha-de-franca-lisbon-ID1jmBm",
+   "beryl-apartment-belem-lisboa-ID1jmBl",
+   "currant-apartment-rato-lisbon-ID1jmBk",
+   "daikon-apartment-amoreiras-lisbon-ID1jmBi",
+   "1-bedroom-and-parking-in-alvalade-ID1jmB5",
+   "mint-apartment-anjos-lisboa-ID1jmB1",
+   "arrendamento-apartamento-t2-santo-antonio-lisboa-mobilado-ID1jmAV",
+   "single-deluxe-studio-in-lisbon-ID1jmAP",
+   "rua-margarida-de-abreu-ID1jmAt",
+   "comfortable-studio-with-private-bathroom-in-cais-do-sodre-ID1jmAq",
+   "luminous-t1-apartment-in-ajuda-ID1jmAj",
+   "apartamento-2-quartos-132-m2-remodelado-ID9P5lmQ"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4566,7 +4594,13 @@
    "t3-remodelado-para-arrendar-em-odivelas-IDJLjZZ",
    "apartamento-t3-para-arrendamento-mobilado-estoril-IDJLjRT",
    "apartamento-t2-arrendar-em-carnaxide-junto-a-escola-camilo-castelo-branco-IDJLjMi",
-   "condominio-laranjeiras-ao-seu-conforto-num-t1-pronto-habitar-a-estrear-IDJIgkT"
+   "condominio-laranjeiras-ao-seu-conforto-num-t1-pronto-habitar-a-estrear-IDJIgkT",
+   "apartamento-t0-para-arrendamento-IDJLlLN",
+   "zoo-sete-rios-a-800-m-com-tudo-para-jovens-6-pessoas-tambem-pode-ser-3-por-450-euros-cada-sem-despesas-IDJsACO",
+   "apartamento-t1-na-qta-das-conchas-lambert-IDJLlij",
+   "apartamento-t3-para-alugar-em-massam-IDJLl8Q",
+   "arrendamento-t2-santo-antnio-dos-cavaleiros-IDJLl8H",
+   "espaoso-t1-para-arrendamento-em-sassoeiros-carcavelos-IDJLl6j"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5763,7 +5797,9 @@
    "apartments/1065778",
    "apartments/1771144",
    "apartments/238119",
-   "apartments/1772408"
+   "apartments/1772408",
+   "apartments/1772644",
+   "apartments/1766369"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -6762,7 +6798,11 @@
    "909319",
    "315103",
    "87740",
-   "7412"
+   "7412",
+   "892880",
+   "893116",
+   "884368",
+   "884390"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7295,13 +7335,14 @@
    "3681323",
    "1216433589405305358",
    "2198042",
-   "1815864934946800514"
+   "1815864934946800514",
+   "1015672"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 44,
+   "bos": 45,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7343,7 +7384,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 14,
+  "elenen": 45,
   "tekrar": 3
  },
  "imzalar": [
@@ -8988,7 +9029,16 @@
   "3145c0af85870f73",
   "1cbf284f3957bec9",
   "10ae2b87d040feaf",
-  "cb0a0faaed6c2b34"
+  "cb0a0faaed6c2b34",
+  "8bacb8cf464ed52a",
+  "cc408705b12d9669",
+  "d0cd81660d34b479",
+  "2fc72908441fa72d",
+  "d48fa2265aec8b13",
+  "f6fc8300e942d4fc",
+  "76d4f642623ce900",
+  "aebef774191be828",
+  "a94400c739daefc3"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 710 €\n710 € · T1 mobilado com varanda e garagem no Areeiro · Centro, Areeiro, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 40 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-com-varanda-e-garagem-no-areeiro-ID1jmto",
@@ -8996,7 +9046,16 @@
   "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nArrenda-se Apartamento T2 em Arranhó - Arruda dos Vinhos · 900 € · Arruda dos Vinhos - 12 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrenda-se-apartamento-t2-em-arranh-arruda-dos-vinhos-IDJLgMu.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 600 €\nAluguer de apartamento · 600 € · Algueirão-Mem Martins - 12 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/aluguer-de-apartamento-IDJLgsJ.html",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 950 €\n950 €T1 mobilado em Santo António, perto do metroCampo de Santana - Santa Marta, Santo António, Lisboa, LisboaTipologiaT1Preço por metro quadrado39 m²Andar1 andarDestacado\nhttps://www.imovirtual.com/pt/anuncio/apartamento-3-quartos-42-m2-terraco-ID9P5lmP",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.860 €\nCondominio Laranjeiras . Ao seu Conforto num T1 pronto Habitar a Estrear · 1.860 € · Negociável · São Domingos de Benfica - Para o topo a 13 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/condominio-laranjeiras-ao-seu-conforto-num-t1-pronto-habitar-a-estrear-IDJIgkT.html"
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.860 €\nCondominio Laranjeiras . Ao seu Conforto num T1 pronto Habitar a Estrear · 1.860 € · Negociável · São Domingos de Benfica - Para o topo a 13 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/condominio-laranjeiras-ao-seu-conforto-num-t1-pronto-habitar-a-estrear-IDJIgkT.html",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.700 €\n1700 € · Apartamento T2 com jardim para arrendar mobilado em Arroios Lisboa · Alameda - Praça do Chile - Almirante Reis, Arroios, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 60 m² · Andar · rés do chão · Garvetur - Mediação Imobiliária · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t2-com-jardim-para-arrendar-mobilado-em-arroios-lisboa-ID1jmIU",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.350 €\n1350 € · T1 Mobilado com Walk-in Closet e Piso Radiante em Alcântara · Travessa do Giestal, Alto de Alcântara, Alcântara, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 41 m² · Andar · 5 andar · KW LEAD · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-com-walk-in-closet-e-piso-radiante-em-alcntara-ID1jmIT",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.320 €\n1320 € · Apartamento T1 na Qta das Conchas / Lambert · Carriche - Hospital das Forças Armadas, Lumiar, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 65 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-na-qta-das-conchas-lambert-ID1jmGr",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.150 €\n1150 € · Apartamento T1 na zona da Ajuda · Centro, Ajuda, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 42 m² · Andar · 1 andar · OCEANSIDE - Real Estate &amp; Investments · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-na-zona-da-ajuda-ID1jmFC",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.200 €\n1200 € · Elegante T1 Mobilado e Luminoso na Rua Conde de Almoster | Benfica · Estrada de Benfica, São Domingos de Benfica, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 43 m² · Andar · 2 andar · Profissional\nhttps://www.imovirtual.com/pt/anuncio/elegante-t1-mobilado-e-luminoso-na-rua-conde-de-almoster-benfica-ID1jmEl",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.250 €\n1250 € · Arrendamento .Apartamento T2 - Santo António, Lisboa | Mobilado · Campo de Santana - Santa Marta, Santo António, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 50 m² · Andar · 3 andar · Cintra Prestige · Profissional\nhttps://www.imovirtual.com/pt/anuncio/arrendamento-apartamento-t2-santo-antonio-lisboa-mobilado-ID1jmAV",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 790 €\nApartamento T0 para arrendamento · 790 € · Algés, Linda-A-Velha E Cruz Quebrada-Dafundo - Hoje às 13:36\nhttps://www.olx.pt/d/anuncio/apartamento-t0-para-arrendamento-IDJLlLN.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.320 €\nApartamento T1 na Qta das Conchas / Lambert · 1.320 € · Negociável · Lumiar - Hoje às 11:57\nhttps://www.olx.pt/d/anuncio/apartamento-t1-na-qta-das-conchas-lambert-IDJLlij.html",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 3 de jan.  a  2 de abr. · 3 de jan. – 2 de abr. · Apartamento ⋅ Graça · 4,78 de uma avaliação média de 5, 274 avaliações · 4,78 (274) · Casa das Andorinhas no Castelo · 1 quarto · 1 cama de casal · 1 banheiro · $ 2.249 USD · $ 1.098 USD · $ 1.098 USD mensal, preç…\nhttps://www.airbnb.com/rooms/1015672"
  ],
  "son_gonderim": "2026-12-12"
 }
