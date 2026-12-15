@@ -1030,7 +1030,10 @@
    "administrativo-de-backofficemfx-tecnico-atmt-marvila_lisboa_OTS-2026-188089",
    "comercial-internacional-mfx_torres-vedras_PTS-2026-188088",
    "sap-security_lisboa-e-porto-hybrid_DTS-2026-188085",
-   "operador-de-armazem-senior-turnos-rotativos-mfx_olivais_OTS-2026-188084"
+   "operador-de-armazem-senior-turnos-rotativos-mfx_olivais_OTS-2026-188084",
+   "accountant_lisboa_PTS-2026-188160",
+   "insurance-customer-support-assistant-spanish-speaker-mfx_alges-lisboa_OTS-2026-188051",
+   "global-hris-specialist-mfx_lisboa_PTS-2026-187967"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1612,7 +1615,10 @@
    "gtZHHNCaZ41afEf5QKmtUy",
    "ehWwKB8yQorgyQJ6bM7rwt",
    "dEyYxDNHZAwkXbS5x16oAw",
-   "euYusQVyhkSxBtC4bbaG2n"
+   "euYusQVyhkSxBtC4bbaG2n",
+   "ja4mpp3inQEeyeFc7ocgeC",
+   "bHYK42VDbX9YUapmcDfkpR",
+   "uyRM5i8FmTEXfTQbGYdwYb"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2060,12 +2066,13 @@
   "28771f3a8b290140",
   "3e80ff74fc2e78da",
   "39357a23bfafe089",
-  "78a95d88eb1c0f0c"
+  "78a95d88eb1c0f0c",
+  "aa15391d8e395b3e"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 72,
+   "bos": 73,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2127,7 +2134,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1218,
-  "tekrar": 60
+  "elenen": 1222,
+  "tekrar": 61
  }
 }
