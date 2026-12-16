@@ -3401,7 +3401,15 @@
    "arrenda-aluga-excelente-apartamento-t2-3-ass-renovado-em-benfica-ID1jnym",
    "apartamento-t2-mobilado-para-arrendamento-av-da-republica-ID1jnyj",
    "t2-1-com-muito-cachet-vigas-de-madeira-a-vista-rua-da-quintinha-ID1jnyf",
-   "apartamento-1-quartos-121-m2-garagem-ID9P5lmX"
+   "apartamento-1-quartos-121-m2-garagem-ID9P5lmX",
+   "apartamento-t2-remodelado-para-arrendamento-ID1jo0k",
+   "ultimo-andar-t1-luminoso-e-equipado-em-campolide-ID1jo0i",
+   "apartamento-t2-para-arrendamento-ID1jnZQ",
+   "apartamento-t0-para-arrendamento-ID1jnZI",
+   "t2-junto-a-av-da-liberdade-metro-avenida-ID1jnZo",
+   "t1-no-10-andar-com-elevador-penha-de-franca-lisboa-ID1jnZ3",
+   "t1-mouraria-para-arrendamento-ID1jnY6",
+   "apartamento-t1-para-arrendamento-ID1jnXs"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4702,7 +4710,10 @@
    "apartamento-para-alugar-na-ajuda-lx-IDJLusx",
    "apartamento-t4-bem-localizado-IDJLtUW",
    "apartamento-remodelado-t1-alcantara-vista-rio-tejo-ponte-25-de-abril-IDJLtzr",
-   "t2-renovado-com-ptio-5-min-da-estao-queluz-belas-IDJLtgE"
+   "t2-renovado-com-ptio-5-min-da-estao-queluz-belas-IDJLtgE",
+   "apartamento-t1-belas-IDJLwBt",
+   "aluguer-de-estudio-novo-IDJLwnn",
+   "apartamento-t2-lourel-IDJLweT"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5906,7 +5917,8 @@
    "apartments/442912",
    "apartments/1759533",
    "apartments/1773810",
-   "apartments/1759529"
+   "apartments/1759529",
+   "apartments/517432"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7465,13 +7477,14 @@
    "642851350963555704",
    "23022112",
    "1628405351566164668",
-   "40721489"
+   "40721489",
+   "2546001"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 48,
+   "bos": 49,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7513,7 +7526,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
+  "elenen": 9,
   "tekrar": 0
  },
  "imzalar": [
@@ -9200,8 +9213,17 @@
   "3832f35e7048c788",
   "3c5d76fc6c1e2da8",
   "b953b24b9e8d4969",
-  "2bc6d0dc37d1d9c9"
+  "2bc6d0dc37d1d9c9",
+  "174ac16293cb6ed0",
+  "59cd70e7332852c2",
+  "6444486be80bcf4f",
+  "b446ee825dfee163"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.600 €\n1600 € · Apartamento T1 para arrendamento · Rua Tomás da Anunciação, Centro, Campo de Ourique, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 43.47 m² · Andar · 2 andar · RE/MAX Siimgroup · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-para-arrendamento-ID1jnXs",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nApartamento T1 - Belas · 900 € · Queluz E Belas - Hoje às 20:44\nhttps://www.olx.pt/d/anuncio/apartamento-t1-belas-IDJLwBt.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nAluguer de estudio novo · 750 € · Lourinhã E Atalaia - Hoje às 19:24\nhttps://www.olx.pt/d/anuncio/aluguer-de-estudio-novo-IDJLwnn.html",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ São Paulo · 4,8 de uma avaliação média de 5, 5 avaliações · 4,8 (5) · Estúdio aconchegante em Lisboa, Bica 4C · 1 quarto · 1 cama queen · 1 banheiro · $ 2.671 USD · $ 1.947 USD · $ 1.947 USD mensal, preço original: $ 2.671 USD · mensal · De…\nhttps://www.airbnb.com/rooms/2546001"
+ ],
  "son_gonderim": "2026-12-16"
 }
