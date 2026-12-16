@@ -1033,7 +1033,15 @@
    "operador-de-armazem-senior-turnos-rotativos-mfx_olivais_OTS-2026-188084",
    "accountant_lisboa_PTS-2026-188160",
    "insurance-customer-support-assistant-spanish-speaker-mfx_alges-lisboa_OTS-2026-188051",
-   "global-hris-specialist-mfx_lisboa_PTS-2026-187967"
+   "global-hris-specialist-mfx_lisboa_PTS-2026-187967",
+   "procurement-quantity-surveyor_lisboa_OTS-2026-179934",
+   "medico-de-medicina-do-trabalho_lisboa-e-setubal_PTS-2026-188229",
+   "accounts-payable-junior-mfx-inclusive-recruitment_lisbon_PTS-2026-188131",
+   "procurement-senior-specialist-mfx_lisboa_OTS-2026-188128",
+   "audiovisual-libraries-distribution-specialist-mfx-inclusive-recruitment_lisboa_PTS-2026-188133",
+   "administrativo-de-logistica_carregado_OTS-2026-188130",
+   "tarefeiro_lisboa_OTS-2026-188142",
+   "assistente-de-contacto-com-cliente-mfx_oeiras_OTS-2026-187902"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -2080,12 +2088,13 @@
   "4cf0cb855179e84f",
   "3ce19aa795f1b06b",
   "4b2be58eb4d16ab1",
-  "6e013df084551eb0"
+  "6e013df084551eb0",
+  "a2e5bc842bcad818"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 74,
+   "bos": 75,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2147,7 +2156,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1225,
-  "tekrar": 61
+  "elenen": 1231,
+  "tekrar": 62
  }
 }
