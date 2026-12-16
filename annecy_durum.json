@@ -1180,7 +1180,12 @@
    "86512833",
    "86512837",
    "86523751",
-   "86523769"
+   "86523769",
+   "86543304",
+   "86532031",
+   "86543065",
+   "86543054",
+   "86542719"
   ],
   "meteojob.com": [],
   "jobijoba.com": [],
@@ -1786,7 +1791,9 @@
   "7d2f04d7fe96edae",
   "4aab2fdfe16b397e",
   "2b226e8cb2400b51",
-  "c4cad4b7d7c67619"
+  "c4cad4b7d7c67619",
+  "bacfa47c070900e3",
+  "cd20c6f182cdfec9"
  ],
  "kaynaklar": {
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=&tri=1": {
@@ -1844,6 +1851,6 @@
  "son_gonderim": "",
  "sayaclar": {
   "elenen": 144,
-  "tekrar": 333
+  "tekrar": 336
  }
 }
