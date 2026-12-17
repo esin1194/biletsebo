@@ -3411,7 +3411,25 @@
    "t1-mouraria-para-arrendamento-ID1jnY6",
    "apartamento-t1-para-arrendamento-ID1jnXs",
    "arrendo-apartamento-t3-em-marvila-ID1jo4e",
-   "apartamento-1-quartos-129-m2-remodelado-ID9P5lmY"
+   "apartamento-1-quartos-129-m2-remodelado-ID9P5lmY",
+   "apartamento-t1-para-arrendamento-ID1jo92",
+   "alvaro-castro-1c-studio-in-lisbon-by-lisbeyond-ID1jo7X",
+   "cozy-studio-in-rua-almeida-e-sousa-lisboa-ID1jo7C",
+   "exquisite-apartment-in-lisbon-ID1jo7q",
+   "lovely-and-modern-apartment-in-rossio-ID1jo7m",
+   "cozy-t1-apartment-in-ajuda-ajuda-6-1e-611-ID1jo7k",
+   "apartamento-de-2-quartos-com-vista-unica-para-monsanto-campolide-ID1jo6C",
+   "bright-central-lisbon-gem-in-av-liberdade-ID1jo6m",
+   "1-bedroom-and-parking-in-alvalade-ID1jo6b",
+   "anise-apartment-campo-ourique-lisbon-ID1jo5Z",
+   "rozier-green-duplex-apartment-graca-lisbon-ID1jo5X",
+   "apartment-in-beco-dos-paus-lisboa-for-50-m-with-1-bedroom-ID1jo5Y",
+   "fully-furnished-interior-studio-in-arroios-lisbon-ID1jo5T",
+   "single-deluxe-studio-areeiro-lisbon-ID1jo5R",
+   "bayleaf-apartment-benfica-lisbon-ID1jo5O",
+   "1-bedroom-flat-in-estrela-lisbon-ID1jo5w",
+   "almirante-reis-2-bedrooms-ID1jo5i",
+   "apartamento-3-quartos-47-m2-jardim-ID9P5lmZ"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4716,7 +4734,8 @@
    "apartamento-t1-belas-IDJLwBt",
    "aluguer-de-estudio-novo-IDJLwnn",
    "apartamento-t2-lourel-IDJLweT",
-   "arrendo-apartamento-t3-em-marvila-IDJLv89"
+   "arrendo-apartamento-t3-em-marvila-IDJLv89",
+   "t2-parque-do-rio-parque-das-naes-IDJcCvm"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7491,13 +7510,14 @@
    "18745689",
    "22268329",
    "894911303180171479",
-   "1645968162967061605"
+   "1645968162967061605",
+   "930312033937539406"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 50,
+   "bos": 51,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7539,8 +7559,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 13,
-  "tekrar": 8
+  "elenen": 32,
+  "tekrar": 9
  },
  "imzalar": [
   "f6afeff342d106a9",
