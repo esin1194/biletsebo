@@ -3438,7 +3438,19 @@
    "apartamento-t1-para-arrendamento-ID1jogW",
    "apartamento-t1-para-arrendamento-ID1joaM",
    "arrenda-se-t2-rua-passos-manuel-com-vista-para-o-jardim-constantino-ID1jo0c",
-   "apartamento-4-quartos-138-m2-jardim-ID9P5ln0"
+   "apartamento-4-quartos-138-m2-jardim-ID9P5ln0",
+   "apartamento-t2-em-campo-de-ourique-de-95-00-m2-ID1joq1",
+   "t2-remodelado-e-mobilado-2-varandas-a-5-min-do-metro-arroios-ID1jopP",
+   "apartamento-t2-para-arrendamento-ID1jopo",
+   "apartamento-t2-para-arrendamento-ID1jopl",
+   "apartamento-t1-novo-alvalade-lisboa-ID1jooY",
+   "apartamento-t1-mobilado-e-equipado-com-garagem-oliving-olivais-ID1jooK",
+   "apartamento-t0-em-alvalade-lisboa-ID1joov",
+   "apartamento-t2-para-arrendamento-ID1jonW",
+   "t0-zero-muito-giro-ID1jonL",
+   "apartamento-exclusivo-em-arrendamento-ID1jomF",
+   "t2-remodelado-por-arquitecto-vista-sobre-o-tejo-varanda-para-arre-ID1joms",
+   "arrendamento-apartamento-t1-com-vista-deslumbrante-sobre-lisboa-com-d-ID1jokh"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4748,7 +4760,11 @@
    "t2-em-queijas-apartamento-IDJLxOw",
    "aluga-se-t1-em-pereiro-de-palhacana-alequer-tel-96180cinco-quatro-dois-dois-IDJJLqQ",
    "apartamento-para-alugar-IDJLxjP",
-   "arrendo-apartamento-t1-lisboa-IDJIknu"
+   "arrendo-apartamento-t1-lisboa-IDJIknu",
+   "apartamento-t1-so-domingos-de-rana-IDJLyQH",
+   "apartamento-novo-t0-para-arrendar-IDJyIwO",
+   "t3-arrendamento-amadora-IDJLyuO",
+   "t0-zeromuito-giro-IDJLyta"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5954,7 +5970,8 @@
    "apartments/1773810",
    "apartments/1759529",
    "apartments/517432",
-   "apartments/1775859"
+   "apartments/1775859",
+   "apartments/995648"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7538,13 +7555,14 @@
    "1842127826772792059",
    "26093410",
    "3137406",
-   "12224234"
+   "12224234",
+   "1835666445995307099"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 52,
+   "bos": 53,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7586,8 +7604,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
-  "tekrar": 0
+  "elenen": 14,
+  "tekrar": 1
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9285,8 +9303,15 @@
   "45db7936384665c6",
   "c5ef1e8a564a7748",
   "2ca45e47e4c5ee71",
-  "69264ee687aa77cf"
+  "69264ee687aa77cf",
+  "4f4436cccc88d595",
+  "542f7324d2dbee29",
+  "d0103c4a45c3383c"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.500 €\n1500 € · Apartamento T1 Mobilado e Equipado com Garagem | O'Living – Olivais · Avenida Doutor Alfredo Bensaúde, Olivais Norte, Olivais, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 55 m² · Andar · 3 andar · CENTURY 21 Colombo · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-mobilado-e-equipado-com-garagem-oliving-olivais-ID1jooK",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.100 €\n1100 € · Apartamento Exclusivo em arrendamento. · Rua de São Bento, Príncipe Real - São Bento, Misericórdia, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 20 m² · Andar · 2 andar · Zome Time Oriente · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-exclusivo-em-arrendamento-ID1jomF",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.000 €\nApartamento T1 São Domingos de Rana · 1.000 € · São Domingos de Rana - Hoje às 19:57\nhttps://www.olx.pt/d/anuncio/apartamento-t1-so-domingos-de-rana-IDJLyQH.html"
+ ],
  "son_gonderim": "2026-12-17"
 }
