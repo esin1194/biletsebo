@@ -3429,7 +3429,16 @@
    "bayleaf-apartment-benfica-lisbon-ID1jo5O",
    "1-bedroom-flat-in-estrela-lisbon-ID1jo5w",
    "almirante-reis-2-bedrooms-ID1jo5i",
-   "apartamento-3-quartos-47-m2-jardim-ID9P5lmZ"
+   "apartamento-3-quartos-47-m2-jardim-ID9P5lmZ",
+   "apartamento-t2-para-arrendamento-ID1joiF",
+   "t3-em-benfica-perto-do-centro-comercial-colombo-com-duas-frentes-e-ex-ID1joiC",
+   "excelente-apartamento-t2-mobilado-na-rua-gomes-freire-ID1john",
+   "charmoso-estudio-no-coracao-de-lisboa-ID1johe",
+   "apartamento-t1-para-arrendamento-ID1joh1",
+   "apartamento-t1-para-arrendamento-ID1jogW",
+   "apartamento-t1-para-arrendamento-ID1joaM",
+   "arrenda-se-t2-rua-passos-manuel-com-vista-para-o-jardim-constantino-ID1jo0c",
+   "apartamento-4-quartos-138-m2-jardim-ID9P5ln0"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4735,7 +4744,11 @@
    "aluguer-de-estudio-novo-IDJLwnn",
    "apartamento-t2-lourel-IDJLweT",
    "arrendo-apartamento-t3-em-marvila-IDJLv89",
-   "t2-parque-do-rio-parque-das-naes-IDJcCvm"
+   "t2-parque-do-rio-parque-das-naes-IDJcCvm",
+   "t2-em-queijas-apartamento-IDJLxOw",
+   "aluga-se-t1-em-pereiro-de-palhacana-alequer-tel-96180cinco-quatro-dois-dois-IDJJLqQ",
+   "apartamento-para-alugar-IDJLxjP",
+   "arrendo-apartamento-t1-lisboa-IDJIknu"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6051,7 +6064,8 @@
    "ut1758217",
    "ut1758353",
    "ut1756333",
-   "ut1759563"
+   "ut1759563",
+   "ut1756343"
   ],
   "uniplaces.com": [
    "890027",
@@ -6960,7 +6974,15 @@
    "910460",
    "910493",
    "910484",
-   "909130"
+   "909130",
+   "910616",
+   "910708",
+   "910625",
+   "910618",
+   "910617",
+   "910615",
+   "910614",
+   "910613"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7511,13 +7533,18 @@
    "22268329",
    "894911303180171479",
    "1645968162967061605",
-   "930312033937539406"
+   "930312033937539406",
+   "1449157718014893523",
+   "1842127826772792059",
+   "26093410",
+   "3137406",
+   "12224234"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 51,
+   "bos": 52,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7559,8 +7586,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 32,
-  "tekrar": 9
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9250,13 +9277,16 @@
   "174ac16293cb6ed0",
   "59cd70e7332852c2",
   "6444486be80bcf4f",
-  "b446ee825dfee163"
+  "b446ee825dfee163",
+  "df0c2f46cb950aaf",
+  "e9528478ec43bd33",
+  "e3fea37c058dc33e",
+  "2d1186a0967c36e6",
+  "45db7936384665c6",
+  "c5ef1e8a564a7748",
+  "2ca45e47e4c5ee71",
+  "69264ee687aa77cf"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.600 €\n1600 € · Apartamento T1 para arrendamento · Rua Tomás da Anunciação, Centro, Campo de Ourique, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 43.47 m² · Andar · 2 andar · RE/MAX Siimgroup · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-para-arrendamento-ID1jnXs",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nApartamento T1 - Belas · 900 € · Queluz E Belas - Hoje às 20:44\nhttps://www.olx.pt/d/anuncio/apartamento-t1-belas-IDJLwBt.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nAluguer de estudio novo · 750 € · Lourinhã E Atalaia - Hoje às 19:24\nhttps://www.olx.pt/d/anuncio/aluguer-de-estudio-novo-IDJLwnn.html",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ São Paulo · 4,8 de uma avaliação média de 5, 5 avaliações · 4,8 (5) · Estúdio aconchegante em Lisboa, Bica 4C · 1 quarto · 1 cama queen · 1 banheiro · $ 2.671 USD · $ 1.947 USD · $ 1.947 USD mensal, preço original: $ 2.671 USD · mensal · De…\nhttps://www.airbnb.com/rooms/2546001"
- ],
- "son_gonderim": "2026-12-16"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-17"
 }
