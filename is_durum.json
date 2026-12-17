@@ -1041,7 +1041,11 @@
    "audiovisual-libraries-distribution-specialist-mfx-inclusive-recruitment_lisboa_PTS-2026-188133",
    "administrativo-de-logistica_carregado_OTS-2026-188130",
    "tarefeiro_lisboa_OTS-2026-188142",
-   "assistente-de-contacto-com-cliente-mfx_oeiras_OTS-2026-187902"
+   "assistente-de-contacto-com-cliente-mfx_oeiras_OTS-2026-187902",
+   "canalizador_castanheira-do-ribatejo_OTS-2026-187220",
+   "office-assistant-mfx_lisboa_PTS-2026-188242",
+   "buyer-support-agent-dutch-speaker-mfx_lisbon-hybrid_OTS-2026-188185",
+   "buyer-support-agent-french-speaker-mfx_lisbon-hybrid_OTS-2026-187425"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1634,7 +1638,11 @@
    "qakBWGZf6AGpm7gcErkM8z",
    "jkbjw7jJRJ2TEs9xKGC5R2",
    "oTfybdLCkttfk3aVLmkKgT",
-   "j3rB4uRieZHRY7vrzXVXA5"
+   "j3rB4uRieZHRY7vrzXVXA5",
+   "f5HPBmWcdT5yshaL2rXjaU",
+   "hy2guqcyb4SPYUJduJ5fht",
+   "1TufZnrtn5fazveEf2EnDC",
+   "bYS4p4yJXtc9fRzGxthcQ4"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2089,12 +2097,15 @@
   "3ce19aa795f1b06b",
   "4b2be58eb4d16ab1",
   "6e013df084551eb0",
-  "a2e5bc842bcad818"
+  "a2e5bc842bcad818",
+  "f6bc6fc0ec94c1c1",
+  "0819d3c116983328",
+  "85ea3eab8530ed75"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 77,
+   "bos": 78,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2156,7 +2167,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1231,
+  "elenen": 1236,
   "tekrar": 62
  }
 }
