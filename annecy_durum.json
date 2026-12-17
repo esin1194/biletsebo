@@ -1191,7 +1191,8 @@
    "86551701",
    "86567557",
    "86548115",
-   "86566545"
+   "86566545",
+   "86571835"
   ],
   "meteojob.com": [],
   "jobijoba.com": [],
@@ -1801,12 +1802,13 @@
   "bacfa47c070900e3",
   "cd20c6f182cdfec9",
   "aafaf3031a9cf322",
-  "f4111b481d525545"
+  "f4111b481d525545",
+  "0030b96121fa6745"
  ],
  "kaynaklar": {
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=&tri=1": {
    "ilk": false,
-   "bos": 1,
+   "bos": 2,
    "uyarildi": false
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?l=Annecy&d=20&t=0": {
@@ -1851,7 +1853,7 @@
   },
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=anglais&tri=1": {
    "ilk": false,
-   "bos": 1,
+   "bos": 2,
    "uyarildi": false
   }
  },
