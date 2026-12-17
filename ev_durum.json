@@ -3409,7 +3409,9 @@
    "t2-junto-a-av-da-liberdade-metro-avenida-ID1jnZo",
    "t1-no-10-andar-com-elevador-penha-de-franca-lisboa-ID1jnZ3",
    "t1-mouraria-para-arrendamento-ID1jnY6",
-   "apartamento-t1-para-arrendamento-ID1jnXs"
+   "apartamento-t1-para-arrendamento-ID1jnXs",
+   "arrendo-apartamento-t3-em-marvila-ID1jo4e",
+   "apartamento-1-quartos-129-m2-remodelado-ID9P5lmY"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4713,7 +4715,8 @@
    "t2-renovado-com-ptio-5-min-da-estao-queluz-belas-IDJLtgE",
    "apartamento-t1-belas-IDJLwBt",
    "aluguer-de-estudio-novo-IDJLwnn",
-   "apartamento-t2-lourel-IDJLweT"
+   "apartamento-t2-lourel-IDJLweT",
+   "arrendo-apartamento-t3-em-marvila-IDJLv89"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -5918,7 +5921,8 @@
    "apartments/1759533",
    "apartments/1773810",
    "apartments/1759529",
-   "apartments/517432"
+   "apartments/517432",
+   "apartments/1775859"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -6936,7 +6940,8 @@
    "910263",
    "910460",
    "910493",
-   "910484"
+   "910484",
+   "909130"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7478,13 +7483,21 @@
    "23022112",
    "1628405351566164668",
    "40721489",
-   "2546001"
+   "2546001",
+   "661432668682923034",
+   "26119973",
+   "53055404",
+   "25563894",
+   "18745689",
+   "22268329",
+   "894911303180171479",
+   "1645968162967061605"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 49,
+   "bos": 50,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7526,8 +7539,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 9,
-  "tekrar": 0
+  "elenen": 13,
+  "tekrar": 8
  },
  "imzalar": [
   "f6afeff342d106a9",
