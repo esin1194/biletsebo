@@ -1045,7 +1045,9 @@
    "canalizador_castanheira-do-ribatejo_OTS-2026-187220",
    "office-assistant-mfx_lisboa_PTS-2026-188242",
    "buyer-support-agent-dutch-speaker-mfx_lisbon-hybrid_OTS-2026-188185",
-   "buyer-support-agent-french-speaker-mfx_lisbon-hybrid_OTS-2026-187425"
+   "buyer-support-agent-french-speaker-mfx_lisbon-hybrid_OTS-2026-187425",
+   "advogado-direito-bancario-e-financeiro_lisboa_PTS-2026-188292",
+   "operador-logistico-mfx-parttime-manha_odivelas-famoes_OTS-2026-188262"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -2105,7 +2107,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 78,
+   "bos": 79,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2167,7 +2169,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1236,
-  "tekrar": 62
+  "elenen": 1237,
+  "tekrar": 63
  }
 }
