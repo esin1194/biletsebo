@@ -1047,7 +1047,8 @@
    "buyer-support-agent-dutch-speaker-mfx_lisbon-hybrid_OTS-2026-188185",
    "buyer-support-agent-french-speaker-mfx_lisbon-hybrid_OTS-2026-187425",
    "advogado-direito-bancario-e-financeiro_lisboa_PTS-2026-188292",
-   "operador-logistico-mfx-parttime-manha_odivelas-famoes_OTS-2026-188262"
+   "operador-logistico-mfx-parttime-manha_odivelas-famoes_OTS-2026-188262",
+   "fisioterapeuta_restelo_PTS-2026-188246"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -2107,7 +2108,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 80,
+   "bos": 81,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2169,7 +2170,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1237,
+  "elenen": 1238,
   "tekrar": 63
  }
 }
