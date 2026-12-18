@@ -391,7 +391,9 @@
    "217THFL",
    "217VDPR",
    "217TZSJ",
-   "217TSMY"
+   "217TSMY",
+   "217VKNF",
+   "217VJZQ"
   ],
   "hellowork.com": [
    "83399370",
@@ -1215,7 +1217,10 @@
    "86591856",
    "86618821",
    "86619083",
-   "86619150"
+   "86619150",
+   "86596979",
+   "86452951",
+   "86634639"
   ],
   "meteojob.com": [],
   "jobijoba.com": [],
@@ -1840,7 +1845,9 @@
   "513e79ffac704f00",
   "c2c8d706f24eca07",
   "cc564603243086a3",
-  "8cfeec6154eed521"
+  "8cfeec6154eed521",
+  "e3391195f4122be7",
+  "160f551449613e04"
  ],
  "kaynaklar": {
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=&tri=1": {
@@ -1885,7 +1892,7 @@
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=english&l=Annecy&d=30": {
    "ilk": false,
-   "bos": 0,
+   "bos": 1,
    "uyarildi": false
   },
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=anglais&tri=1": {
@@ -1898,6 +1905,6 @@
  "son_gonderim": "",
  "sayaclar": {
   "elenen": 149,
-  "tekrar": 344
+  "tekrar": 347
  }
 }
