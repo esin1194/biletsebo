@@ -1048,7 +1048,11 @@
    "buyer-support-agent-french-speaker-mfx_lisbon-hybrid_OTS-2026-187425",
    "advogado-direito-bancario-e-financeiro_lisboa_PTS-2026-188292",
    "operador-logistico-mfx-parttime-manha_odivelas-famoes_OTS-2026-188262",
-   "fisioterapeuta_restelo_PTS-2026-188246"
+   "fisioterapeuta_restelo_PTS-2026-188246",
+   "rececionista-mfx-reforco-de-natal_lisboa_OTS-2026-188307",
+   "operador-de-armazem-00h-09h_sao-juliao-do-tojal_OTS-2026-188310",
+   "diretor-de-obra-estruturas-metalicas-mfx_lisboa_OTS-2026-188324",
+   "inside-sales-specialist-german-speaker-fmx_lisbon-hybrid_OTS-2026-188272"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1647,7 +1651,10 @@
    "1TufZnrtn5fazveEf2EnDC",
    "bYS4p4yJXtc9fRzGxthcQ4",
    "vezfStrB7PMtxYW8uy6bHf",
-   "uDSmsZ2fLy2wfSWim86KJn"
+   "uDSmsZ2fLy2wfSWim86KJn",
+   "5PtAtStEZwD3eZLCLEy3PM",
+   "51HmoGghE45zr8EgM9Ebxn",
+   "62JtopoX55Hqyd4ZdJbDe3"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2106,12 +2113,14 @@
   "f6bc6fc0ec94c1c1",
   "0819d3c116983328",
   "85ea3eab8530ed75",
-  "85f5d116af0ca66a"
+  "85f5d116af0ca66a",
+  "886cfb0f2a9ec35a",
+  "f9efa9af158773ca"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 82,
+   "bos": 83,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2173,7 +2182,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1239,
+  "elenen": 1244,
   "tekrar": 63
  }
 }
