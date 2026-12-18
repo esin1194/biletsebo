@@ -5974,7 +5974,8 @@
    "apartments/1759529",
    "apartments/517432",
    "apartments/1775859",
-   "apartments/995648"
+   "apartments/995648",
+   "apartments/1759527"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7564,13 +7565,15 @@
    "52921894",
    "8338340",
    "836006029898560187",
-   "1826958820379579674"
+   "1826958820379579674",
+   "12913195",
+   "1841427250599463329"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 54,
+   "bos": 55,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7613,7 +7616,7 @@
   "tarih": "2026-09-17",
   "gonderilen": 75,
   "elenen": 16,
-  "tekrar": 6
+  "tekrar": 7
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9315,13 +9318,15 @@
   "4f4436cccc88d595",
   "542f7324d2dbee29",
   "d0103c4a45c3383c",
-  "4185df9ecb56d5af"
+  "4185df9ecb56d5af",
+  "ed19ccfc3a5445c9"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.500 €\n1500 € · Apartamento T1 Mobilado e Equipado com Garagem | O'Living – Olivais · Avenida Doutor Alfredo Bensaúde, Olivais Norte, Olivais, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 55 m² · Andar · 3 andar · CENTURY 21 Colombo · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-mobilado-e-equipado-com-garagem-oliving-olivais-ID1jooK",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.100 €\n1100 € · Apartamento Exclusivo em arrendamento. · Rua de São Bento, Príncipe Real - São Bento, Misericórdia, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 20 m² · Andar · 2 andar · Zome Time Oriente · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-exclusivo-em-arrendamento-ID1jomF",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.000 €\nApartamento T1 São Domingos de Rana · 1.000 € · São Domingos de Rana - Hoje às 19:57\nhttps://www.olx.pt/d/anuncio/apartamento-t1-so-domingos-de-rana-IDJLyQH.html",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 850 €\n850 € · T1 Madragoa · Santos-o-Velho - Madragoa, Estrela, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 40 m² · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-madragoa-ID1depV"
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 850 €\n850 € · T1 Madragoa · Santos-o-Velho - Madragoa, Estrela, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 40 m² · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-madragoa-ID1depV",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ São Paulo · Novo lugar para ficar · Novo · Bleisured | Apartamento iluminado com varanda em Santos · 2 quartos · 3 camas · 1 banheiro · $ 2.181 USD · $ 1.696 USD · $ 1.696 USD mensal, preço original: $ 2.181 USD · mensal · Desconto mensal ·…\nhttps://www.airbnb.com/rooms/1841427250599463329"
  ],
  "son_gonderim": "2026-12-17"
 }
