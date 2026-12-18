@@ -3450,7 +3450,10 @@
    "t0-zero-muito-giro-ID1jonL",
    "apartamento-exclusivo-em-arrendamento-ID1jomF",
    "t2-remodelado-por-arquitecto-vista-sobre-o-tejo-varanda-para-arre-ID1joms",
-   "arrendamento-apartamento-t1-com-vista-deslumbrante-sobre-lisboa-com-d-ID1jokh"
+   "arrendamento-apartamento-t1-com-vista-deslumbrante-sobre-lisboa-com-d-ID1jokh",
+   "edificio-evolution-equipado-varanda-vista-t2-IDLVPR",
+   "t1-madragoa-ID1depV",
+   "apartamento-4-quartos-79-m2-luminoso-ID9P5ln1"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -7556,13 +7559,18 @@
    "26093410",
    "3137406",
    "12224234",
-   "1835666445995307099"
+   "1835666445995307099",
+   "4321673",
+   "52921894",
+   "8338340",
+   "836006029898560187",
+   "1826958820379579674"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 53,
+   "bos": 54,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7604,8 +7612,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 14,
-  "tekrar": 1
+  "elenen": 16,
+  "tekrar": 6
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9306,12 +9314,14 @@
   "69264ee687aa77cf",
   "4f4436cccc88d595",
   "542f7324d2dbee29",
-  "d0103c4a45c3383c"
+  "d0103c4a45c3383c",
+  "4185df9ecb56d5af"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.500 €\n1500 € · Apartamento T1 Mobilado e Equipado com Garagem | O'Living – Olivais · Avenida Doutor Alfredo Bensaúde, Olivais Norte, Olivais, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 55 m² · Andar · 3 andar · CENTURY 21 Colombo · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-mobilado-e-equipado-com-garagem-oliving-olivais-ID1jooK",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.100 €\n1100 € · Apartamento Exclusivo em arrendamento. · Rua de São Bento, Príncipe Real - São Bento, Misericórdia, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 20 m² · Andar · 2 andar · Zome Time Oriente · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-exclusivo-em-arrendamento-ID1jomF",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.000 €\nApartamento T1 São Domingos de Rana · 1.000 € · São Domingos de Rana - Hoje às 19:57\nhttps://www.olx.pt/d/anuncio/apartamento-t1-so-domingos-de-rana-IDJLyQH.html"
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.000 €\nApartamento T1 São Domingos de Rana · 1.000 € · São Domingos de Rana - Hoje às 19:57\nhttps://www.olx.pt/d/anuncio/apartamento-t1-so-domingos-de-rana-IDJLyQH.html",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 850 €\n850 € · T1 Madragoa · Santos-o-Velho - Madragoa, Estrela, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 40 m² · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-madragoa-ID1depV"
  ],
  "son_gonderim": "2026-12-17"
 }
