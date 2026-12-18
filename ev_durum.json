@@ -3453,7 +3453,30 @@
    "arrendamento-apartamento-t1-com-vista-deslumbrante-sobre-lisboa-com-d-ID1jokh",
    "edificio-evolution-equipado-varanda-vista-t2-IDLVPR",
    "t1-madragoa-ID1depV",
-   "apartamento-4-quartos-79-m2-luminoso-ID9P5ln1"
+   "apartamento-4-quartos-79-m2-luminoso-ID9P5ln1",
+   "estudio-lg-1-ten-joao-rodrigues-moura-metro-olivais-ID1joy6",
+   "apartamento-t3-para-arrendamento-no-lumiar-lisboa-ID1joAe",
+   "arrendamento-de-apartamento-t3-na-graca-lisboa-ID1jozV",
+   "elegante-mini-duplex-localizacao-privilegiada-no-coracao-de-alvalade-ID1joz0",
+   "apartamento-t1-para-arrendamento-ID1jovs",
+   "monsanto-view-charming-apartment-campolide-ID1jovc",
+   "apartamento-em-rua-doutor-antonio-cndido-lisboa-ID1jowS",
+   "2-bedrooms-and-balcony-in-alvalade-ID1jouF",
+   "cosy-studio-for-rent-in-av-antonio-augusto-aguiar-lisbon-ID1jouB",
+   "rua-margarida-de-abreu-ID1jouz",
+   "apartamento-em-beco-de-santa-helena-lisboa-ID1joun",
+   "mace-orange-apartment-penha-de-franca-lisbon-ID1jotV",
+   "jade-apartment-arroios-lisbon-ID1jotW",
+   "pandan-apartment-ajuda-lisboa-ID1jotU",
+   "fennel-apartment-campolide-lisboa-ID1jotR",
+   "nigrum-apartment-santos-lisbon-ID1jotQ",
+   "savory-beige-apartment-sete-rios-lisbon-ID1jotO",
+   "savory-brown-apartment-sete-rios-lisbon-ID1jotM",
+   "cozy-1-bedroom-and-parking-in-alvalade-ID1jotF",
+   "1-bedroom-in-estrela-ID1jotE",
+   "1-bedroom-pool-and-parking-in-arroios-ID1jotD",
+   "alcantara-terrace-apartment-ID1jota",
+   "apartamento-3-quartos-124-m2-garagem-ID9P5ln2"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4767,7 +4790,10 @@
    "apartamento-t1-so-domingos-de-rana-IDJLyQH",
    "apartamento-novo-t0-para-arrendar-IDJyIwO",
    "t3-arrendamento-amadora-IDJLyuO",
-   "t0-zeromuito-giro-IDJLyta"
+   "t0-zeromuito-giro-IDJLyta",
+   "arrendamento-de-apartamento-t3-na-graa-lisboa-IDJLAcA",
+   "apartamento-t2-parque-europa-IDJIqXp",
+   "t1-para-arrendamento-na-parede-a-poucos-metros-da-praia-IDJIpeu"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7003,7 +7029,10 @@
    "910617",
    "910615",
    "910614",
-   "910613"
+   "910613",
+   "65165",
+   "910922",
+   "909553"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7573,7 +7602,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 55,
+   "bos": 56,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7615,8 +7644,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 16,
-  "tekrar": 7
+  "elenen": 40,
+  "tekrar": 8
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9319,14 +9348,22 @@
   "542f7324d2dbee29",
   "d0103c4a45c3383c",
   "4185df9ecb56d5af",
-  "ed19ccfc3a5445c9"
+  "ed19ccfc3a5445c9",
+  "353919e10eac562f",
+  "31405a4c52d3c90b",
+  "f206306f9783082b",
+  "5413cea4bdfb8404"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.500 €\n1500 € · Apartamento T1 Mobilado e Equipado com Garagem | O'Living – Olivais · Avenida Doutor Alfredo Bensaúde, Olivais Norte, Olivais, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 55 m² · Andar · 3 andar · CENTURY 21 Colombo · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-mobilado-e-equipado-com-garagem-oliving-olivais-ID1jooK",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.100 €\n1100 € · Apartamento Exclusivo em arrendamento. · Rua de São Bento, Príncipe Real - São Bento, Misericórdia, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 20 m² · Andar · 2 andar · Zome Time Oriente · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-exclusivo-em-arrendamento-ID1jomF",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.000 €\nApartamento T1 São Domingos de Rana · 1.000 € · São Domingos de Rana - Hoje às 19:57\nhttps://www.olx.pt/d/anuncio/apartamento-t1-so-domingos-de-rana-IDJLyQH.html",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 850 €\n850 € · T1 Madragoa · Santos-o-Velho - Madragoa, Estrela, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 40 m² · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-madragoa-ID1depV",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ São Paulo · Novo lugar para ficar · Novo · Bleisured | Apartamento iluminado com varanda em Santos · 2 quartos · 3 camas · 1 banheiro · $ 2.181 USD · $ 1.696 USD · $ 1.696 USD mensal, preço original: $ 2.181 USD · mensal · Desconto mensal ·…\nhttps://www.airbnb.com/rooms/1841427250599463329"
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ São Paulo · Novo lugar para ficar · Novo · Bleisured | Apartamento iluminado com varanda em Santos · 2 quartos · 3 camas · 1 banheiro · $ 2.181 USD · $ 1.696 USD · $ 1.696 USD mensal, preço original: $ 2.181 USD · mensal · Desconto mensal ·…\nhttps://www.airbnb.com/rooms/1841427250599463329",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.550 €\n1550 € · Arrendamento de apartamento T3 na Graça, Lisboa · São Vicente de Fora, São Vicente, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 70 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/arrendamento-de-apartamento-t3-na-graca-lisboa-ID1jozV",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 895 €\n895 € · Elegante mini Duplex localização privilegiada no coração de Alvalade · Campo Grande, Alvalade, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 35 m² · Estudios Lisboa · Profissional\nhttps://www.imovirtual.com/pt/anuncio/elegante-mini-duplex-localizacao-privilegiada-no-coracao-de-alvalade-ID1joz0",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.100 €\n1100 € · Apartamento T1 para arrendamento · Rua Santa Marinha, Graça, São Vicente, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 54 m² · Andar · 2 andar · RE/MAX + Grupo Vantagem · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-para-arrendamento-ID1jovs",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.200 €\nT1 para Arrendamento na Parede | A poucos metros da Praia · 1.200 € · Carcavelos E Parede - Hoje às 08:37\nhttps://www.olx.pt/d/anuncio/t1-para-arrendamento-na-parede-a-poucos-metros-da-praia-IDJIpeu.html"
  ],
  "son_gonderim": "2026-12-17"
 }
