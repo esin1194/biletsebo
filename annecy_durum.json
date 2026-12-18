@@ -1220,7 +1220,8 @@
    "86619150",
    "86596979",
    "86452951",
-   "86634639"
+   "86634639",
+   "86647141"
   ],
   "meteojob.com": [],
   "jobijoba.com": [],
@@ -1892,7 +1893,7 @@
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=english&l=Annecy&d=30": {
    "ilk": false,
-   "bos": 1,
+   "bos": 2,
    "uyarildi": false
   },
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=anglais&tri=1": {
@@ -1905,6 +1906,6 @@
  "son_gonderim": "",
  "sayaclar": {
   "elenen": 149,
-  "tekrar": 347
+  "tekrar": 348
  }
 }
