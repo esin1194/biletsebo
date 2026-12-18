@@ -3496,7 +3496,12 @@
    "predio-em-santa-maria-maior-lisboa-ID1joCO",
    "apartamento-t5-com-varanda-e-terraco-em-lisboa-ID1joAL",
    "apartamento-t1-para-arrendamento-ID1joAJ",
-   "apartamento-3-quartos-92-m2-garagem-ID9P5ln3"
+   "apartamento-3-quartos-92-m2-garagem-ID9P5ln3",
+   "apartamento-t1-para-arrendamento-ID1joLv",
+   "t1-com-estacionamento-nas-avenidas-novas-ID1joLw",
+   "apartamento-t1-para-arrendamento-ID1joLn",
+   "t0-mobilado-e-equipado-em-alvalade-ID1joKC",
+   "apartamento-t1-para-arrendamento-ID1joJ7"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4816,7 +4821,10 @@
    "t1-para-arrendamento-na-parede-a-poucos-metros-da-praia-IDJIpeu",
    "t1-mobilado-terrao-60-m-e-garagem-av-liberdade-jan-mar-IDJLASU",
    "apartamento-t0-moderno-no-prato-marvila-com-estacionamento-e-arrecadao-1-300-IDJLB8J",
-   "apartamento-t2-disponivel-IDJLADD"
+   "apartamento-t2-disponivel-IDJLADD",
+   "apartamento-bem-localizado-IDJLCcL",
+   "apartamento-bem-centralizado-IDJLCcj",
+   "excelente-apartamento-t1-com-terrao-bom-retiro-vila-franca-de-xira-IDJLBMi"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6026,7 +6034,8 @@
    "apartments/995648",
    "apartments/1759527",
    "apartments/1205138",
-   "apartments/1776382"
+   "apartments/1776382",
+   "apartments/1776394"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7058,7 +7067,9 @@
    "65165",
    "910922",
    "909553",
-   "910585"
+   "910585",
+   "745486",
+   "883423"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7622,13 +7633,16 @@
    "836006029898560187",
    "1826958820379579674",
    "12913195",
-   "1841427250599463329"
+   "1841427250599463329",
+   "1833438721577715327",
+   "1763185336202808049",
+   "696195461995544925"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 57,
+   "bos": 58,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7670,8 +7684,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
-  "tekrar": 0
+  "elenen": 7,
+  "tekrar": 2
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9381,8 +9395,17 @@
   "5413cea4bdfb8404",
   "a59af1460e8c62b6",
   "fe01b432ffae7a42",
-  "86ef8fc03160c190"
+  "86ef8fc03160c190",
+  "8bc0a501a0bbb273",
+  "8579188e44e404e3",
+  "deef387e2ea60526",
+  "c4f63d1cd00a0ccc"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.600 €\n1600 € · T1 com estacionamento nas Avenidas Novas · Entrecampos, Avenidas Novas, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 60 m² · Andar · 1 andar · Home Tailors · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-com-estacionamento-nas-avenidas-novas-ID1joLw",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 640 €\n640 € · T0 mobilado e equipado em Alvalade · Campo Grande, Alvalade, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 29 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t0-mobilado-e-equipado-em-alvalade-ID1joKC",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 930 €\nExcelente Apartamento T1 com Terraço | Bom Retiro – Vila Franca de Xira · 930 € · Negociável · Vila Franca de Xira - Hoje às 19:03\nhttps://www.olx.pt/d/anuncio/excelente-apartamento-t1-com-terrao-bom-retiro-vila-franca-de-xira-IDJLBMi.html",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 27 de dez.  a  25 de mar. · 27 de dez. – 25 de mar. · Apartamento ⋅ Lisboa · 4,83 de uma avaliação média de 5, 6 avaliações · 4,83 (6) · Encantador apartamento de 2 quartos em Lisboa · Alfama/Graça · 2 quartos · 4 camas · 1 banheiro · $ 2.426 USD · $ 1.553 USD · …\n<i>⚠️ T2 ama m² bilgisi yok.</i>\nhttps://www.airbnb.com/rooms/1763185336202808049"
+ ],
  "son_gonderim": "2026-12-18"
 }
