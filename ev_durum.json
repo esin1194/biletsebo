@@ -3527,7 +3527,9 @@
    "apartamento-t0-para-arrendamento-ID1joW7",
    "apartamento-t2-76m2-amadora-ID1joUQ",
    "estudio-localizado-em-benfica-lisbon-ID1joUC",
-   "apartamento-5-quartos-27-m2-luminoso-ID9P5ln6"
+   "apartamento-5-quartos-27-m2-luminoso-ID9P5ln6",
+   "t2-com-varanda-em-benfica-ID1joZz",
+   "apartamento-t2-para-arrendamento-ID1joXW"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -7677,7 +7679,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 62,
+   "bos": 63,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7719,7 +7721,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
+  "elenen": 1,
   "tekrar": 0
  },
  "imzalar": [
@@ -9440,8 +9442,11 @@
   "ae1b6acf00670cbb",
   "67154c8ae1772841",
   "79598559e8cb7605",
-  "9a410340f5c26f26"
+  "9a410340f5c26f26",
+  "3e975f9eb467912b"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.800 €\n1800 € · Apartamento T2 para arrendamento · Avenida de Pádua, Olivais Sul, Olivais, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 96.22 m² · Andar · 1 andar · ExpoGroup - Remax Expo · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t2-para-arrendamento-ID1joXW"
+ ],
  "son_gonderim": "2026-12-19"
 }
