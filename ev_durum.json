@@ -3502,7 +3502,26 @@
    "apartamento-t1-para-arrendamento-ID1joLn",
    "t0-mobilado-e-equipado-em-alvalade-ID1joKC",
    "apartamento-t1-para-arrendamento-ID1joJ7",
-   "apartamento-3-quartos-67-m2-garagem-ID9P5ln4"
+   "apartamento-3-quartos-67-m2-garagem-ID9P5ln4",
+   "apartamento-t1-para-arrendamento-ID1joTW",
+   "apartamento-t1-1-mezzanine-mobilado-e-ar-condicionado-ID1joT9",
+   "apartamento-t2-para-arrendamento-ID1joSK",
+   "t1-roma-apartment-ID1joSg",
+   "1-bedroom-apartment-with-balcony-in-saldanha-lisbon-ID1joRz",
+   "one-bedroom-apartment-in-ajuda-t1-ID1joRv",
+   "cozy-apartment-with-private-terrace-in-lisbon-ID1joRi",
+   "1-bedroom-apartment-at-saldanha-ID1joR3",
+   "2-bedrooms-in-alvalade-ID1joR2",
+   "1-bedroom-in-santo-antonio-ID1joQS",
+   "apartamento-romntico-de-2-quartos-campolide-ID1joQI",
+   "rua-margarida-de-abreu-ID1joQs",
+   "anato-apartment-campolide-lisbon-ID1joQ6",
+   "curcumin-silver-apartment-graca-lisboa-ID1joQ5",
+   "cinnamon-apartment-anjos-lisbon-ID1joQ4",
+   "savory-red-apartment-sete-rios-lisbon-ID1joPX",
+   "1-bedroom-and-parking-in-parque-das-nacoes-ID1joPP",
+   "arrenda-se-t1-no-coracao-de-lisboa-com-vista-para-o-rio-ID1joPb",
+   "apartamento-3-quartos-69-m2-varanda-ID9P5ln5"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4825,7 +4844,10 @@
    "apartamento-t2-disponivel-IDJLADD",
    "apartamento-bem-localizado-IDJLCcL",
    "apartamento-bem-centralizado-IDJLCcj",
-   "excelente-apartamento-t1-com-terrao-bom-retiro-vila-franca-de-xira-IDJLBMi"
+   "excelente-apartamento-t1-com-terrao-bom-retiro-vila-franca-de-xira-IDJLBMi",
+   "alugar-se-t1-no-barro-loures-IDJLD6F",
+   "arrenda-se-t1-no-corao-de-lisboa-com-vista-para-o-rio-IDJLCXp",
+   "t1-nas-portas-de-benfica-IDJLCPT"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7070,7 +7092,8 @@
    "909553",
    "910585",
    "745486",
-   "883423"
+   "883423",
+   "877949"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7643,7 +7666,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 60,
+   "bos": 61,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7685,7 +7708,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 8,
+  "elenen": 28,
   "tekrar": 2
  },
  "imzalar": [
@@ -9400,13 +9423,19 @@
   "8bc0a501a0bbb273",
   "8579188e44e404e3",
   "deef387e2ea60526",
-  "c4f63d1cd00a0ccc"
+  "c4f63d1cd00a0ccc",
+  "ff69683a7497f9a0",
+  "d760c894c068f2d4",
+  "ae1b6acf00670cbb"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.600 €\n1600 € · T1 com estacionamento nas Avenidas Novas · Entrecampos, Avenidas Novas, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 60 m² · Andar · 1 andar · Home Tailors · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-com-estacionamento-nas-avenidas-novas-ID1joLw",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 640 €\n640 € · T0 mobilado e equipado em Alvalade · Campo Grande, Alvalade, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 29 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t0-mobilado-e-equipado-em-alvalade-ID1joKC",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 930 €\nExcelente Apartamento T1 com Terraço | Bom Retiro – Vila Franca de Xira · 930 € · Negociável · Vila Franca de Xira - Hoje às 19:03\nhttps://www.olx.pt/d/anuncio/excelente-apartamento-t1-com-terrao-bom-retiro-vila-franca-de-xira-IDJLBMi.html",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 27 de dez.  a  25 de mar. · 27 de dez. – 25 de mar. · Apartamento ⋅ Lisboa · 4,83 de uma avaliação média de 5, 6 avaliações · 4,83 (6) · Encantador apartamento de 2 quartos em Lisboa · Alfama/Graça · 2 quartos · 4 camas · 1 banheiro · $ 2.426 USD · $ 1.553 USD · …\n<i>⚠️ T2 ama m² bilgisi yok.</i>\nhttps://www.airbnb.com/rooms/1763185336202808049"
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 27 de dez.  a  25 de mar. · 27 de dez. – 25 de mar. · Apartamento ⋅ Lisboa · 4,83 de uma avaliação média de 5, 6 avaliações · 4,83 (6) · Encantador apartamento de 2 quartos em Lisboa · Alfama/Graça · 2 quartos · 4 camas · 1 banheiro · $ 2.426 USD · $ 1.553 USD · …\n<i>⚠️ T2 ama m² bilgisi yok.</i>\nhttps://www.airbnb.com/rooms/1763185336202808049",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.800 €\n1800 € · Apartamento T1 para arrendamento · Avenida Dom João II - Parque das Nações, Expo Central, Parque das Nações, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 59 m² · Andar · 10+ andar · Remax Ready · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-para-arrendamento-ID1joTW",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.400 €\n1400 € · + taxa: 0 €/mês · Apartamento T1+1 (Mezzanine) Mobilado e Ar condicionado · Rio Seco - Casalinho, Ajuda, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 45 m² · Andar · 2 andar · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-1-mezzanine-mobilado-e-ar-condicionado-ID1joT9",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.100 €\n1100 € · Arrenda-se T1 no coração de Lisboa, com vista para o Rio! · Baixa, Santa Maria Maior, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 45 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/arrenda-se-t1-no-coracao-de-lisboa-com-vista-para-o-rio-ID1joPb"
  ],
  "son_gonderim": "2026-12-18"
 }
