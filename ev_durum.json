@@ -3501,7 +3501,8 @@
    "t1-com-estacionamento-nas-avenidas-novas-ID1joLw",
    "apartamento-t1-para-arrendamento-ID1joLn",
    "t0-mobilado-e-equipado-em-alvalade-ID1joKC",
-   "apartamento-t1-para-arrendamento-ID1joJ7"
+   "apartamento-t1-para-arrendamento-ID1joJ7",
+   "apartamento-3-quartos-67-m2-garagem-ID9P5ln4"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -7642,7 +7643,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 58,
+   "bos": 59,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7684,7 +7685,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 7,
+  "elenen": 8,
   "tekrar": 2
  },
  "imzalar": [
