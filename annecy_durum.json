@@ -395,7 +395,8 @@
    "217VKNF",
    "217VJZQ",
    "217VTWM",
-   "217VVGG"
+   "217VVGG",
+   "217VVKD"
   ],
   "hellowork.com": [
    "83399370",
@@ -1853,7 +1854,8 @@
   "e3391195f4122be7",
   "160f551449613e04",
   "133b722b9f3be0b7",
-  "9ea6e95df9cb64bf"
+  "9ea6e95df9cb64bf",
+  "332cd31ae5a8efc6"
  ],
  "kaynaklar": {
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=&tri=1": {
@@ -1898,7 +1900,7 @@
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=english&l=Annecy&d=30": {
    "ilk": false,
-   "bos": 11,
+   "bos": 12,
    "uyarildi": true
   },
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=anglais&tri=1": {
