@@ -3531,7 +3531,23 @@
    "t2-com-varanda-em-benfica-ID1joZz",
    "apartamento-t2-para-arrendamento-ID1joXW",
    "apartamento-3-quartos-121-m2-remodelado-ID9P5ln7",
-   "apartamento-5-quartos-77-m2-varanda-ID9P5ln8"
+   "apartamento-5-quartos-77-m2-varanda-ID9P5ln8",
+   "apartamento-t2-para-arrendamento-ID1jp3B",
+   "3-bedrooms-in-saldanha-ID1jp30",
+   "adoravel-monsanto-view-studio-apartment-campolide-ID1jp2C",
+   "1-bedroom-and-parking-in-alvalade-ID1jp2x",
+   "rua-margarida-de-abreu-ID1jp20",
+   "cozy-apartment-in-avenida-ID1jp1P",
+   "1-bedroom-in-avenidas-novas-ID1jp1p",
+   "new-aqueduct-view-romantic-apartment-campolide-ID1jp18",
+   "single-balcony-studio-areeiro-lisbon-ID1jp16",
+   "clary-apartment-campo-de-ourique-lisbon-ID1jp12",
+   "savory-grey-apartment-sete-rios-lisbon-ID1jp11",
+   "cumin-apartment-arroios-lisbon-ID1jp10",
+   "renovated-two-bedroom-apartment-near-rossio-lisbon-sep-may-only-ID1jp0B",
+   "studio-with-private-terrace-in-estrela-lisbon-ID1jp0z",
+   "master-superior-studio-for-rent-in-belem-lisbon-double-occupancy-ID1jp0y",
+   "cozy-new-studio-in-ajuda-ID1jp0r"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4858,7 +4874,10 @@
    "alugar-se-t1-no-barro-loures-IDJLD6F",
    "arrenda-se-t1-no-corao-de-lisboa-com-vista-para-o-rio-IDJLCXp",
    "t1-nas-portas-de-benfica-IDJLCPT",
-   "arrendo-t2-de-70-m2-em-alto-de-algs-IDJLEuh"
+   "arrendo-t2-de-70-m2-em-alto-de-algs-IDJLEuh",
+   "apartamento-t2-benfica-fontenova-arrendo-disponvel-a-partir-de-janeiro-2027-IDJKQo8",
+   "apartamento-t3-com-estacionamento-privativo-na-quinta-do-marqus-IDJLGJ5",
+   "aluga-se-t0-em-porto-salvo-oeiras-com-despesas-includas-IDJLG5u"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7110,7 +7129,8 @@
    "877949",
    "147624",
    "767024",
-   "599965"
+   "599965",
+   "596448"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7685,7 +7705,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 66,
+   "bos": 67,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7727,7 +7747,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 6,
+  "elenen": 25,
   "tekrar": 0
  },
  "imzalar": [
@@ -9449,10 +9469,12 @@
   "67154c8ae1772841",
   "79598559e8cb7605",
   "9a410340f5c26f26",
-  "3e975f9eb467912b"
+  "3e975f9eb467912b",
+  "257bbec46893359e"
  ],
  "kuyruk": [
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.800 €\n1800 € · Apartamento T2 para arrendamento · Avenida de Pádua, Olivais Sul, Olivais, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 96.22 m² · Andar · 1 andar · ExpoGroup - Remax Expo · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t2-para-arrendamento-ID1joXW"
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.800 €\n1800 € · Apartamento T2 para arrendamento · Avenida de Pádua, Olivais Sul, Olivais, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 96.22 m² · Andar · 1 andar · ExpoGroup - Remax Expo · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t2-para-arrendamento-ID1joXW",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.900 €\nApartamento T3 com estacionamento privativo, na Quinta do Marquês · 1.900 € · Oeiras E São Julião Da Barra, Paço De Arcos E Caxias - Hoje às 13:29\nhttps://www.olx.pt/d/anuncio/apartamento-t3-com-estacionamento-privativo-na-quinta-do-marqus-IDJLGJ5.html"
  ],
  "son_gonderim": "2026-12-19"
 }
