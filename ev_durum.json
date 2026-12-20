@@ -3530,7 +3530,8 @@
    "apartamento-5-quartos-27-m2-luminoso-ID9P5ln6",
    "t2-com-varanda-em-benfica-ID1joZz",
    "apartamento-t2-para-arrendamento-ID1joXW",
-   "apartamento-3-quartos-121-m2-remodelado-ID9P5ln7"
+   "apartamento-3-quartos-121-m2-remodelado-ID9P5ln7",
+   "apartamento-5-quartos-77-m2-varanda-ID9P5ln8"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -6070,7 +6071,8 @@
    "apartments/1776382",
    "apartments/1776394",
    "apartments/930359",
-   "apartments/455270"
+   "apartments/455270",
+   "apartments/1776665"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7107,7 +7109,8 @@
    "883423",
    "877949",
    "147624",
-   "767024"
+   "767024",
+   "599965"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7682,7 +7685,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 65,
+   "bos": 66,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7724,7 +7727,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 4,
+  "elenen": 6,
   "tekrar": 0
  },
  "imzalar": [
