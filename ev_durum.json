@@ -3547,7 +3547,10 @@
    "renovated-two-bedroom-apartment-near-rossio-lisbon-sep-may-only-ID1jp0B",
    "studio-with-private-terrace-in-estrela-lisbon-ID1jp0z",
    "master-superior-studio-for-rent-in-belem-lisbon-double-occupancy-ID1jp0y",
-   "cozy-new-studio-in-ajuda-ID1jp0r"
+   "cozy-new-studio-in-ajuda-ID1jp0r",
+   "t2-duplex-na-estrela-com-cozinha-separada-ID1jp4a",
+   "central-2-bedroom-apt-w-garden-and-pantheon-views-ID1jp42",
+   "apartamento-3-quartos-99-m2-novo-ID9P5ln9"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4877,7 +4880,9 @@
    "arrendo-t2-de-70-m2-em-alto-de-algs-IDJLEuh",
    "apartamento-t2-benfica-fontenova-arrendo-disponvel-a-partir-de-janeiro-2027-IDJKQo8",
    "apartamento-t3-com-estacionamento-privativo-na-quinta-do-marqus-IDJLGJ5",
-   "aluga-se-t0-em-porto-salvo-oeiras-com-despesas-includas-IDJLG5u"
+   "aluga-se-t0-em-porto-salvo-oeiras-com-despesas-includas-IDJLG5u",
+   "t1-marteleira-prximo-paragem-autocarro-lisboa-IDJIvwC",
+   "t2-mobilado-para-entrada-imediata-mem-martins-IDJLH4t"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6091,7 +6096,8 @@
    "apartments/1776394",
    "apartments/930359",
    "apartments/455270",
-   "apartments/1776665"
+   "apartments/1776665",
+   "apartments/1776663"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7705,7 +7711,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 67,
+   "bos": 68,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7747,7 +7753,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 25,
+  "elenen": 0,
   "tekrar": 0
  },
  "imzalar": [
@@ -9470,11 +9476,9 @@
   "79598559e8cb7605",
   "9a410340f5c26f26",
   "3e975f9eb467912b",
-  "257bbec46893359e"
+  "257bbec46893359e",
+  "029da7ae42dd935d"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.800 €\n1800 € · Apartamento T2 para arrendamento · Avenida de Pádua, Olivais Sul, Olivais, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 96.22 m² · Andar · 1 andar · ExpoGroup - Remax Expo · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t2-para-arrendamento-ID1joXW",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.900 €\nApartamento T3 com estacionamento privativo, na Quinta do Marquês · 1.900 € · Oeiras E São Julião Da Barra, Paço De Arcos E Caxias - Hoje às 13:29\nhttps://www.olx.pt/d/anuncio/apartamento-t3-com-estacionamento-privativo-na-quinta-do-marqus-IDJLGJ5.html"
- ],
- "son_gonderim": "2026-12-19"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-20"
 }
