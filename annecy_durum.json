@@ -394,7 +394,8 @@
    "217TSMY",
    "217VKNF",
    "217VJZQ",
-   "217VTWM"
+   "217VTWM",
+   "217VVGG"
   ],
   "hellowork.com": [
    "83399370",
@@ -1897,7 +1898,7 @@
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=english&l=Annecy&d=30": {
    "ilk": false,
-   "bos": 10,
+   "bos": 11,
    "uyarildi": true
   },
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=anglais&tri=1": {
@@ -1910,6 +1911,6 @@
  "son_gonderim": "",
  "sayaclar": {
   "elenen": 149,
-  "tekrar": 348
+  "tekrar": 349
  }
 }
