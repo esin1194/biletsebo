@@ -3550,7 +3550,11 @@
    "cozy-new-studio-in-ajuda-ID1jp0r",
    "t2-duplex-na-estrela-com-cozinha-separada-ID1jp4a",
    "central-2-bedroom-apt-w-garden-and-pantheon-views-ID1jp42",
-   "apartamento-3-quartos-99-m2-novo-ID9P5ln9"
+   "apartamento-3-quartos-99-m2-novo-ID9P5ln9",
+   "t2-campo-de-ourique-estrela-remodelado-a-estrear-ID1jp5B",
+   "t2-76-m2-mobilado-elevador-lugar-de-garagem-penha-de-franca-ID1jp5y",
+   "t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-ID1jp5r",
+   "apartamento-5-quartos-108-m2-terraco-ID9P5lna"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4882,7 +4886,9 @@
    "apartamento-t3-com-estacionamento-privativo-na-quinta-do-marqus-IDJLGJ5",
    "aluga-se-t0-em-porto-salvo-oeiras-com-despesas-includas-IDJLG5u",
    "t1-marteleira-prximo-paragem-autocarro-lisboa-IDJIvwC",
-   "t2-mobilado-para-entrada-imediata-mem-martins-IDJLH4t"
+   "t2-mobilado-para-entrada-imediata-mem-martins-IDJLH4t",
+   "t2-campo-de-ourique-estrela-remodelado-a-estrear-IDJLII6",
+   "t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-IDJLIx9"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7707,13 +7713,14 @@
    "1763185336202808049",
    "696195461995544925",
    "29957064",
-   "1843553678231690575"
+   "1843553678231690575",
+   "22884922"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 69,
+   "bos": 70,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7755,8 +7762,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 2,
-  "tekrar": 0
+  "elenen": 5,
+  "tekrar": 1
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9479,8 +9486,15 @@
   "9a410340f5c26f26",
   "3e975f9eb467912b",
   "257bbec46893359e",
-  "029da7ae42dd935d"
+  "029da7ae42dd935d",
+  "f6fef7ef18b10b1c",
+  "c26db10a8e5e91b9",
+  "c2a56e59ef2b5a12"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.309 €\n1309 € · T2 | 76 m2 | mobilado | elevador | lugar de garagem | Penha de França · Centro, Penha de França, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 76 m² · Andar · 4 andar · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t2-76-m2-mobilado-elevador-lugar-de-garagem-penha-de-franca-ID1jp5y",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.100 €\n1100 € · T1 mobilado e equipado para arrendamento – Santos/Madragoa, Lisboa · Príncipe Real - São Bento, Misericórdia, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 55 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-ID1jp5r",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nT1 mobilado e equipado para arrendamento – Santos/Madragoa, Lisboa · 1.100 € · Estrela - 20 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-IDJLIx9.html"
+ ],
  "son_gonderim": "2026-12-20"
 }
