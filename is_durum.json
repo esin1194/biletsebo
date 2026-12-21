@@ -1053,7 +1053,10 @@
    "operador-de-armazem-00h-09h_sao-juliao-do-tojal_OTS-2026-188310",
    "diretor-de-obra-estruturas-metalicas-mfx_lisboa_OTS-2026-188324",
    "inside-sales-specialist-german-speaker-fmx_lisbon-hybrid_OTS-2026-188272",
-   "backoffice-comercial-mfx_azambuja_PTS-2026-188327"
+   "backoffice-comercial-mfx_azambuja_PTS-2026-188327",
+   "operador-de-armazem-mfx_telheiras_OTS-2026-188363",
+   "assistente-administrativoa-substituicao-de-ferias-alges_alges_OTS-2026-188358",
+   "assistente-de-loja-fulltime-edp-comercial_oeiras_OTS-2026-187688"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1668,7 +1671,10 @@
    "9AZuTBpjTFDEu9RttS1ZUT",
    "8QNwhMUins275i54tA7fX1",
    "itp4pW7YAg2DSVZAVy2gw5",
-   "qH24AcvrtuvpZ4WWNgwAhb"
+   "qH24AcvrtuvpZ4WWNgwAhb",
+   "cuxYLeHP3LqFDpjbBAZkbj",
+   "mgB9ogN2W8Pscb2KLEWaZE",
+   "tuuZafDKXLfFwYnRxMQtMt"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2131,12 +2137,14 @@
   "886cfb0f2a9ec35a",
   "f9efa9af158773ca",
   "ed33aafefe532835",
-  "2d08316a3b725afa"
+  "2d08316a3b725afa",
+  "f9ff299a2d1caa3e",
+  "047ea24d8beed84c"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 97,
+   "bos": 98,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2198,7 +2206,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1256,
+  "elenen": 1260,
   "tekrar": 63
  }
 }
