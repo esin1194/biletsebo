@@ -3583,7 +3583,39 @@
    "t2-campo-de-ourique-estrela-remodelado-a-estrear-ID1jp5B",
    "t2-76-m2-mobilado-elevador-lugar-de-garagem-penha-de-franca-ID1jp5y",
    "t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-ID1jp5r",
-   "apartamento-5-quartos-108-m2-terraco-ID9P5lna"
+   "apartamento-5-quartos-108-m2-terraco-ID9P5lna",
+   "t1-arrenda-garagem-e-arrecadacao-edif-panormica-parque-das-na-ID1jphv",
+   "t2-espacoso-e-luminoso-com-suite-e-estacionamento-junto-ao-parque-das-ID1jphw",
+   "apartamento-t1-mobilado-e-equipado-no-amoreiras-residence-lisboa-ID1jphu",
+   "t1-arrendar-entrecampos-ID1jpgN",
+   "apartamento-t1-em-penha-de-franca-lisboa-ID1jpeo",
+   "t3-mobilado-nas-olaias-varanda-com-vista-rio-garagem-ID1jpee",
+   "apartamento-penha-de-franca-ID1jpdK",
+   "apartamento-t3-em-loures-varanda-de-10-m-e-1-lugar-de-garagem-ID1jpcU",
+   "apartamento-t1-em-estrela-lisboa-ID1jpco",
+   "t2-totalmente-remodelado-em-condominio-com-piscina-para-arrendamento-ID1jpc4",
+   "apartamento-t2-em-santa-maria-maior-lisboa-ID1jpbV",
+   "loft-t1-novo-a-estrear-no-chiado-lisboa-luxo-ID1jpbE",
+   "t1-1-para-arrendar-em-campo-de-ourique-ultimo-piso-com-terraco-ID1jpaj",
+   "1-bedroom-in-estrela-ID1jp9l",
+   "1-bedroom-parking-in-parque-das-nacoes-ID1jp8X",
+   "2bdr-apartment-with-terrace-in-lisbon-ID1jp7B",
+   "modern-1-bedroom-in-santa-catarina-lisbon-ID1jp7C",
+   "spacious-apartment-in-arroios-lisbon-ID1jp7o",
+   "1-bedroom-and-parking-in-campolide-ID1jp7k",
+   "celery-black-apartment-santos-lisbon-ID1jp78",
+   "mace-brown-apartment-penha-de-franca-lisbon-ID1jp77",
+   "sumac-apartment-santos-lisbon-ID1jp73",
+   "savory-orange-apartment-sete-rios-lisboa-ID1jp70",
+   "alvaro-castro-1b-apartment-in-lisbon-by-lisbeyond-ID1jp6Z",
+   "1-bedroom-and-terrace-in-santo-antonio-ID1jp6W",
+   "2-bedrooms-and-parking-in-arroios-ID1jp6T",
+   "duplex-and-2-terraces-in-santo-antonio-ID1jp6S",
+   "goji-apartment-estrela-lisbon-ID1jp6N",
+   "apartment-in-rua-cidade-de-quelimane-lisboa-ID1jp6u",
+   "comfortable-new-studio-in-ajuda-ID1jp6h",
+   "apartamento-t3-para-arrendamento-ID1jp68",
+   "apartamento-3-quartos-122-m2-terraco-ID9P5lnc"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4917,7 +4949,14 @@
    "t1-marteleira-prximo-paragem-autocarro-lisboa-IDJIvwC",
    "t2-mobilado-para-entrada-imediata-mem-martins-IDJLH4t",
    "t2-campo-de-ourique-estrela-remodelado-a-estrear-IDJLII6",
-   "t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-IDJLIx9"
+   "t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-IDJLIx9",
+   "t3-para-arrendar-em-santo-antnio-dos-cavaleiros-10-andar-com-elevador-IDJLLVk",
+   "arrenda-se-t2-na-brandoa-na-rua-lus-vaz-de-cames-junto-ao-simas-IDJLLlJ",
+   "t2-queluz-monte-abro-IDJLLXP",
+   "apartamento-penha-de-frana-IDJLJ8t",
+   "alugo-t2-em-belas-IDJLKZc",
+   "t-2-mobilado-equipado-centrolisboa-s-renda-cauo-IDJLKKV",
+   "apartamento-t3-para-arrendamento-excelente-localizao-entre-amadora-e-alfragide-IDJLKA6"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6133,7 +6172,8 @@
    "apartments/455270",
    "apartments/1776665",
    "apartments/1776663",
-   "apartments/1776721"
+   "apartments/1776721",
+   "apartments/1470723"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7174,7 +7214,13 @@
    "767024",
    "599965",
    "596448",
-   "167609"
+   "167609",
+   "57181",
+   "911401",
+   "911400",
+   "911397",
+   "911396",
+   "911329"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7744,13 +7790,14 @@
    "696195461995544925",
    "29957064",
    "1843553678231690575",
-   "22884922"
+   "22884922",
+   "33334903"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 0,
+   "bos": 1,
    "uyarildi": false
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7792,8 +7839,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 26,
-  "tekrar": 1
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9527,21 +9574,19 @@
   "6fb1138e9aab1471",
   "8f5a3ddbaef06aee",
   "5148856d147f7c3e",
-  "38faf1b7672d6972"
+  "38faf1b7672d6972",
+  "0b26372e10657db5",
+  "9d2f14f81aaf4e53",
+  "7951c99baec974d5",
+  "241a7c5661623f20",
+  "6c61415f1990c161",
+  "3fd8909f3834d825",
+  "d24872e85d62d7d3",
+  "a9e5400755552094",
+  "c42ddbac3226415b",
+  "99fcb3001a2998b7",
+  "2f8997f3ba43c7ca"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.309 €\n1309 € · T2 | 76 m2 | mobilado | elevador | lugar de garagem | Penha de França · Centro, Penha de França, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 76 m² · Andar · 4 andar · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t2-76-m2-mobilado-elevador-lugar-de-garagem-penha-de-franca-ID1jp5y",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.100 €\n1100 € · T1 mobilado e equipado para arrendamento – Santos/Madragoa, Lisboa · Príncipe Real - São Bento, Misericórdia, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 55 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-ID1jp5r",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nT1 mobilado e equipado para arrendamento – Santos/Madragoa, Lisboa · 1.100 € · Estrela - 20 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-IDJLIx9.html",
-  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.090 €\nApartamento T1 na Avenida Rio de Janeiro, 58, Bairro de Alvalade, Alvalade · 1.090€/mês · T1 62 m² área bruta 2 inquilinos Rés do chão sem elevador 19 dez · ARRENDAMENTO TEMPORARIO MAX. 6 MESES. Completamente equipado e mobilado, pronto a habitar. Maximo 1 casal: 1 quarto grande …\nhttps://www.idealista.pt/imovel/30712948/",
-  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.300 €\nApartamento T0 na Rua do bemformoso166, 166, Mouraria - Castelo, Santa Maria Maior · 1.300€/mês · T0 85 m² área bruta 4 inquilinos 4º andar sem elevador 19 dez · T0 em Arrendamento - Coração de Lisboa Descobre este encantador apartamento-estúdio recém-renovado, situado no coração…\nhttps://www.idealista.pt/imovel/35551404/",
-  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.850 €\nApartamento T1 na Travessa dos Escaleres, Centro de Belém, Belém · 1.850€/mês · T1 80 m² área bruta 4 inquilinos Entreplanta sem elevador 18 dez · Bem-vindo a este apartamento acolhedor e cheio de personalidade, com 1 quarto e mezanino em Belém, Lisboa, ideal para famílias ou peq…\nhttps://www.idealista.pt/imovel/35550305/",
-  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.000 €\nDuplex na Travessa das Terras do Monte, 15, Graça, São Vicente · 1.000€/mês · T1 75 m² área bruta 1º andar sem elevador 17 dez · TEMPORARY RENT: 9TH JANUARY 2027 - 9TH FEBRUARY 2027. Beautiful apartment with best views of Lisboa, due to holidays I'm renting my apartment. · Arrend…\nhttps://www.idealista.pt/imovel/34750227/",
-  "<b>🏠 Yeni ilan · Idealista</b>\n💶 900 €\nApartamento T0 na Travessa do Fala-Só, 15, Praça da Alegria, Santo António · 900€/mês · T0 25 m² área bruta 1º andar sem elevador 17 dez · T0/studio/atelier recentemente remodelado e mobiliado em uma localização privilegiada. Área de estar com vista; cozinha compacta com máquina …\nhttps://www.idealista.pt/imovel/32153200/",
-  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.150 €\nApartamento T1 no Largo do Rio Seco, 1, Boa Hora, Ajuda · 1.150€/mês · T1 45 m² área bruta 2 inquilinos 3º andar com elevador 17 dez · CONTAS INCLUÍDAS Apartamento T1, mobilado, bastante luminoso, com alguma vista Tejo, em prédio com elevador, em zona muito bem servida de todo o …\nhttps://www.idealista.pt/imovel/30775686/",
-  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.400 €\nApartamento T0 na Avenida Infante Santo, Lapa, Estrela · 1.400€/mês · T0 28 m² área bruta 2 inquilinos 8º andar sem elevador 17 dez · RESERVAS E PEDIDOS DE INFORMAÇÃO Para obter informações detalhadas e reservar online, clique abaixo do mapa em “Link Adicional”. TERMOS E CONDIÇÕE…\nhttps://www.idealista.pt/imovel/35376866/",
-  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.090 €\nApartamento T0 no Calçada da Ajuda, 66, Centro de Belém, Belém · 1.090€/mês · 1.150 € 5% · T0 50 m² área bruta 1 inquilino 2º andar sem elevador 16 dez · Looking for a (ONLY ONE) quiet tenant and someone who doesn't need to have social gatherings at home. Fully renovated and furn…\nhttps://www.idealista.pt/imovel/34214821/",
-  "…ve <b>Idealista</b> sitesinde 1 yeni ilan daha. Hepsi burada:\nhttps://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc"
- ],
- "son_gonderim": "2026-12-20"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-21"
 }
