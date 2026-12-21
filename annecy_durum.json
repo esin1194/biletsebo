@@ -397,7 +397,12 @@
    "217VTWM",
    "217VVGG",
    "217VVKD",
-   "217VLFT"
+   "217VLFT",
+   "217WSVP",
+   "217WSTB",
+   "217WRZQ",
+   "217WNYS",
+   "217WSKY"
   ],
   "hellowork.com": [
    "83399370",
@@ -1859,7 +1864,10 @@
   "133b722b9f3be0b7",
   "9ea6e95df9cb64bf",
   "332cd31ae5a8efc6",
-  "78fe62f8f5079f44"
+  "78fe62f8f5079f44",
+  "7e3e8292347144cf",
+  "57695589f033c307",
+  "ac43437c559b9006"
  ],
  "kaynaklar": {
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=&tri=1": {
@@ -1889,7 +1897,7 @@
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=anglais&l=Annecy&d=20": {
    "ilk": false,
-   "bos": 0,
+   "bos": 1,
    "uyarildi": false
   },
   "https://www.welcometothejungle.com/fr/jobs?query=english&aroundQuery=Annecy%2C%20France": {
@@ -1899,12 +1907,12 @@
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=&l=Annecy&d=20": {
    "ilk": false,
-   "bos": 0,
+   "bos": 1,
    "uyarildi": false
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=english&l=Annecy&d=30": {
    "ilk": false,
-   "bos": 15,
+   "bos": 16,
    "uyarildi": true
   },
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=anglais&tri=1": {
@@ -1917,6 +1925,6 @@
  "son_gonderim": "",
  "sayaclar": {
   "elenen": 150,
-  "tekrar": 350
+  "tekrar": 352
  }
 }
