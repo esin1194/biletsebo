@@ -1056,7 +1056,11 @@
    "backoffice-comercial-mfx_azambuja_PTS-2026-188327",
    "operador-de-armazem-mfx_telheiras_OTS-2026-188363",
    "assistente-administrativoa-substituicao-de-ferias-alges_alges_OTS-2026-188358",
-   "assistente-de-loja-fulltime-edp-comercial_oeiras_OTS-2026-187688"
+   "assistente-de-loja-fulltime-edp-comercial_oeiras_OTS-2026-187688",
+   "business-developer-mfx_lisboa_PTS-2026-188379",
+   "operador-logistico_carregado_OTS-2026-188311",
+   "auxiliar-de-armazem_sintra_OTS-2026-188375",
+   "asset-lease-accounting-specialist-fmx_lisboa_PTS-2025-188020"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1674,7 +1678,8 @@
    "qH24AcvrtuvpZ4WWNgwAhb",
    "cuxYLeHP3LqFDpjbBAZkbj",
    "mgB9ogN2W8Pscb2KLEWaZE",
-   "tuuZafDKXLfFwYnRxMQtMt"
+   "tuuZafDKXLfFwYnRxMQtMt",
+   "gUub843hH7nUiUVsyMioqR"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2144,7 +2149,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 98,
+   "bos": 99,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2206,7 +2211,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1260,
+  "elenen": 1265,
   "tekrar": 63
  }
 }
