@@ -845,7 +845,36 @@
    "35498603",
    "35498591",
    "35498524",
-   "35498523"
+   "35498523",
+   "35552244",
+   "35518007",
+   "30125019",
+   "30787231",
+   "35551595",
+   "30712948",
+   "35551404",
+   "35530019",
+   "35550848",
+   "35550845",
+   "35550844",
+   "35550843",
+   "35550842",
+   "35550840",
+   "35550836",
+   "35550835",
+   "35550833",
+   "34354471",
+   "35550305",
+   "35193830",
+   "33633887",
+   "35531415",
+   "34750227",
+   "32153200",
+   "30775686",
+   "35547582",
+   "35376866",
+   "34214821",
+   "33013556"
   ],
   "imovirtual.com": [
    "apartamento-t2-campo-de-ourique-totalmente-mobilado-e-equipado-ID1iRkQ",
@@ -6215,7 +6244,8 @@
    "ut1758353",
    "ut1756333",
    "ut1759563",
-   "ut1756343"
+   "ut1756343",
+   "ut1756085"
   ],
   "uniplaces.com": [
    "890027",
@@ -7720,8 +7750,8 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 70,
-   "uyarildi": true
+   "bos": 0,
+   "uyarildi": false
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
    "ilk": false,
@@ -7762,7 +7792,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 5,
+  "elenen": 26,
   "tekrar": 1
  },
  "imzalar": [
@@ -9489,12 +9519,29 @@
   "029da7ae42dd935d",
   "f6fef7ef18b10b1c",
   "c26db10a8e5e91b9",
-  "c2a56e59ef2b5a12"
+  "c2a56e59ef2b5a12",
+  "10eae09b670362c6",
+  "dd8746d8274a5f15",
+  "2af8633603f29bdb",
+  "21ee1cf61b0e7970",
+  "6fb1138e9aab1471",
+  "8f5a3ddbaef06aee",
+  "5148856d147f7c3e",
+  "38faf1b7672d6972"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.309 €\n1309 € · T2 | 76 m2 | mobilado | elevador | lugar de garagem | Penha de França · Centro, Penha de França, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 76 m² · Andar · 4 andar · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t2-76-m2-mobilado-elevador-lugar-de-garagem-penha-de-franca-ID1jp5y",
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.100 €\n1100 € · T1 mobilado e equipado para arrendamento – Santos/Madragoa, Lisboa · Príncipe Real - São Bento, Misericórdia, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 55 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-ID1jp5r",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nT1 mobilado e equipado para arrendamento – Santos/Madragoa, Lisboa · 1.100 € · Estrela - 20 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-IDJLIx9.html"
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nT1 mobilado e equipado para arrendamento – Santos/Madragoa, Lisboa · 1.100 € · Estrela - 20 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-mobilado-e-equipado-para-arrendamento-santos-madragoa-lisboa-IDJLIx9.html",
+  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.090 €\nApartamento T1 na Avenida Rio de Janeiro, 58, Bairro de Alvalade, Alvalade · 1.090€/mês · T1 62 m² área bruta 2 inquilinos Rés do chão sem elevador 19 dez · ARRENDAMENTO TEMPORARIO MAX. 6 MESES. Completamente equipado e mobilado, pronto a habitar. Maximo 1 casal: 1 quarto grande …\nhttps://www.idealista.pt/imovel/30712948/",
+  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.300 €\nApartamento T0 na Rua do bemformoso166, 166, Mouraria - Castelo, Santa Maria Maior · 1.300€/mês · T0 85 m² área bruta 4 inquilinos 4º andar sem elevador 19 dez · T0 em Arrendamento - Coração de Lisboa Descobre este encantador apartamento-estúdio recém-renovado, situado no coração…\nhttps://www.idealista.pt/imovel/35551404/",
+  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.850 €\nApartamento T1 na Travessa dos Escaleres, Centro de Belém, Belém · 1.850€/mês · T1 80 m² área bruta 4 inquilinos Entreplanta sem elevador 18 dez · Bem-vindo a este apartamento acolhedor e cheio de personalidade, com 1 quarto e mezanino em Belém, Lisboa, ideal para famílias ou peq…\nhttps://www.idealista.pt/imovel/35550305/",
+  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.000 €\nDuplex na Travessa das Terras do Monte, 15, Graça, São Vicente · 1.000€/mês · T1 75 m² área bruta 1º andar sem elevador 17 dez · TEMPORARY RENT: 9TH JANUARY 2027 - 9TH FEBRUARY 2027. Beautiful apartment with best views of Lisboa, due to holidays I'm renting my apartment. · Arrend…\nhttps://www.idealista.pt/imovel/34750227/",
+  "<b>🏠 Yeni ilan · Idealista</b>\n💶 900 €\nApartamento T0 na Travessa do Fala-Só, 15, Praça da Alegria, Santo António · 900€/mês · T0 25 m² área bruta 1º andar sem elevador 17 dez · T0/studio/atelier recentemente remodelado e mobiliado em uma localização privilegiada. Área de estar com vista; cozinha compacta com máquina …\nhttps://www.idealista.pt/imovel/32153200/",
+  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.150 €\nApartamento T1 no Largo do Rio Seco, 1, Boa Hora, Ajuda · 1.150€/mês · T1 45 m² área bruta 2 inquilinos 3º andar com elevador 17 dez · CONTAS INCLUÍDAS Apartamento T1, mobilado, bastante luminoso, com alguma vista Tejo, em prédio com elevador, em zona muito bem servida de todo o …\nhttps://www.idealista.pt/imovel/30775686/",
+  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.400 €\nApartamento T0 na Avenida Infante Santo, Lapa, Estrela · 1.400€/mês · T0 28 m² área bruta 2 inquilinos 8º andar sem elevador 17 dez · RESERVAS E PEDIDOS DE INFORMAÇÃO Para obter informações detalhadas e reservar online, clique abaixo do mapa em “Link Adicional”. TERMOS E CONDIÇÕE…\nhttps://www.idealista.pt/imovel/35376866/",
+  "<b>🏠 Yeni ilan · Idealista</b>\n💶 1.090 €\nApartamento T0 no Calçada da Ajuda, 66, Centro de Belém, Belém · 1.090€/mês · 1.150 € 5% · T0 50 m² área bruta 1 inquilino 2º andar sem elevador 16 dez · Looking for a (ONLY ONE) quiet tenant and someone who doesn't need to have social gatherings at home. Fully renovated and furn…\nhttps://www.idealista.pt/imovel/34214821/",
+  "…ve <b>Idealista</b> sitesinde 1 yeni ilan daha. Hepsi burada:\nhttps://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc"
  ],
  "son_gonderim": "2026-12-20"
 }
