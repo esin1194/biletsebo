@@ -3615,7 +3615,8 @@
    "apartment-in-rua-cidade-de-quelimane-lisboa-ID1jp6u",
    "comfortable-new-studio-in-ajuda-ID1jp6h",
    "apartamento-t3-para-arrendamento-ID1jp68",
-   "apartamento-3-quartos-122-m2-terraco-ID9P5lnc"
+   "apartamento-3-quartos-122-m2-terraco-ID9P5lnc",
+   "apartamento-t1-acolhedor-e-luminoso-em-alvalade-ID1jdVU"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4956,7 +4957,11 @@
    "apartamento-penha-de-frana-IDJLJ8t",
    "alugo-t2-em-belas-IDJLKZc",
    "t-2-mobilado-equipado-centrolisboa-s-renda-cauo-IDJLKKV",
-   "apartamento-t3-para-arrendamento-excelente-localizao-entre-amadora-e-alfragide-IDJLKA6"
+   "apartamento-t3-para-arrendamento-excelente-localizao-entre-amadora-e-alfragide-IDJLKA6",
+   "t2-1-para-arrendamento-na-parede-1-250-ms-IDJLNbv",
+   "arrendamento-t2-em-alverca-IDJLNan",
+   "arrenda-se-apartamento-t1-IDJLMm2",
+   "arrendo-t3-carcavelos-IDJLMj2"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6173,7 +6178,9 @@
    "apartments/1776665",
    "apartments/1776663",
    "apartments/1776721",
-   "apartments/1470723"
+   "apartments/1470723",
+   "apartments/1776610",
+   "apartments/1776768"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7791,13 +7798,14 @@
    "29957064",
    "1843553678231690575",
    "22884922",
-   "33334903"
+   "33334903",
+   "1531018030339556837"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 1,
+   "bos": 2,
    "uyarildi": false
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7839,7 +7847,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
+  "elenen": 3,
   "tekrar": 0
  },
  "imzalar": [
@@ -9585,8 +9593,17 @@
   "a9e5400755552094",
   "c42ddbac3226415b",
   "99fcb3001a2998b7",
-  "2f8997f3ba43c7ca"
+  "2f8997f3ba43c7ca",
+  "06f841e3c390d0a4",
+  "9bf34cb5debc464e",
+  "ebfd527bf27b3ebb",
+  "74a33324223813a6"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.375 €\n1375 € · Apartamento T1 acolhedor e luminoso em Alvalade · São João de Brito, Alvalade, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 60 m² · Andar · rés do chão · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-acolhedor-e-luminoso-em-alvalade-ID1jdVU",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nArrenda-se apartamento T1 · 1.100 € · Oeiras E São Julião Da Barra, Paço De Arcos E Caxias - Hoje às 17:57\nhttps://www.olx.pt/d/anuncio/arrenda-se-apartamento-t1-IDJLMm2.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.600 €\nArrendo T3 Carcavelos · 1.600 € · Carcavelos E Parede - Hoje às 17:42\nhttps://www.olx.pt/d/anuncio/arrendo-t3-carcavelos-IDJLMj2.html",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Lisboa · 4,67 de uma avaliação média de 5, 45 avaliações · 4,67 (45) · Apartamento de 1 quarto no centro de Lisboa + elevador + ar-condicionado + Marquês de Pombal · 1 quarto · 1 banheiro · $ 2.371 USD · $ 1.611 USD · $ 1.611 USD mensal, preço original…\nhttps://www.airbnb.com/rooms/1531018030339556837"
+ ],
  "son_gonderim": "2026-12-21"
 }
