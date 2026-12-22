@@ -1063,7 +1063,9 @@
    "asset-lease-accounting-specialist-fmx_lisboa_PTS-2025-188020",
    "store-manager_lisboa_OTS-2026-187718",
    "empregado-de-mesabar-mfx_lisboa_OTS-2026-181163",
-   "medical-affairs_lisboa_PTS-2025-168360"
+   "medical-affairs_lisboa_PTS-2025-168360",
+   "operador-de-armazem-repositor-mfx_alverca_OTS-2026-188392",
+   "aml-specialist-mfx_lisboa_PTS-2026-188387"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1682,7 +1684,12 @@
    "cuxYLeHP3LqFDpjbBAZkbj",
    "mgB9ogN2W8Pscb2KLEWaZE",
    "tuuZafDKXLfFwYnRxMQtMt",
-   "gUub843hH7nUiUVsyMioqR"
+   "gUub843hH7nUiUVsyMioqR",
+   "hUBJ11dZVhkxkHb68b8qFX",
+   "jurU1jc2TqPMrvBuTRHoc3",
+   "tLgPoCoXE5Y5bdm1FkUHqh",
+   "5QiSeAecCMv3igDfsrdgxQ",
+   "1DhES7tk2hFLewjrAEqqzT"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2147,12 +2154,14 @@
   "ed33aafefe532835",
   "2d08316a3b725afa",
   "f9ff299a2d1caa3e",
-  "047ea24d8beed84c"
+  "047ea24d8beed84c",
+  "a2fbc398fb4326e6",
+  "ac9855326a5b6344"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 100,
+   "bos": 101,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2214,7 +2223,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1268,
+  "elenen": 1273,
   "tekrar": 63
  }
 }
