@@ -3647,7 +3647,18 @@
    "2-bedroom-apartment-in-arroios-lisbon-ID1jpnm",
    "rua-margarida-de-abreu-ID1jpng",
    "t0-mobilado-com-ar-condicionado-em-alvalade-ID1jpmX",
-   "apartamento-5-quartos-52-m2-novo-ID9P5lne"
+   "apartamento-5-quartos-52-m2-novo-ID9P5lne",
+   "arrendamento-campo-de-ourique-ID1jpC3",
+   "apartamento-t3-renovado-com-vista-desafogada-telheiras-ID1jpBx",
+   "t1-principe-real-ID1jpB7",
+   "t1-1-mobilado-e-equipado-para-arrendar-na-vila-borba-ID1jpA1",
+   "apartamento-t1-em-santa-maria-maior-lisboa-varanda-e-elevador-ID1jpzO",
+   "t3-renovado-areas-amplas-2-wc-terraco-comum-empredio-de-prestigio-ID1jpzK",
+   "studio-apartment-in-marques-de-pombal-ID1jpxJ",
+   "apartamento-t1-acolhedor-na-penha-de-franca-lisboa-ID1jpxp",
+   "apartamento-t1-em-olivais-lisboa-1-lugar-de-estacionamento-ID1jpvS",
+   "t1-de-luxo-no-15o-piso-no-centro-de-lisboa-em-condominio-privado-ID1jpvo",
+   "apartamento-1-quartos-96-m2-garagem-ID9P5lnf"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4997,7 +5008,14 @@
    "aluga-se-t0-disponivel-30-janeiro-IDJLNpS",
    "apartamento-t0-na-foz-do-lizandro-IDJLQpU",
    "arrendamento-apartamento-IDJLOnq",
-   "arrendo-apartamento-t2-IDJLOmo"
+   "arrendo-apartamento-t2-IDJLOmo",
+   "apartamento-t2-para-arrendamento-ano-2027-IDJaVcf",
+   "apartamento-t1-1-IDJLSlC",
+   "arrendamento-campo-de-ourique-IDJLSj9",
+   "t1-principe-real-IDJLS9c",
+   "apartamento-com-vista-mar-totalmente-mobilado-para-arrendamento-temporrio-entre-3-e-11-meses-com-tv-e-internet-includas-na-renda-IDJLRPA",
+   "t3-av-infante-santo-IDJzWsO",
+   "arrendamento-t1-sto-e-terrao-carcavelos-IDJLRnQ"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6218,7 +6236,8 @@
    "apartments/1776610",
    "apartments/1776768",
    "apartments/1440724",
-   "apartments/1777024"
+   "apartments/1777024",
+   "apartments/1777052"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7270,7 +7289,9 @@
    "739795",
    "911664",
    "911527",
-   "836034"
+   "836034",
+   "911903",
+   "911780"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7845,13 +7866,14 @@
    "1531018030339556837",
    "1825452983846741351",
    "1251660903569206708",
-   "649113187157218006"
+   "649113187157218006",
+   "1563017732631819798"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 4,
+   "bos": 5,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7893,8 +7915,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 41,
-  "tekrar": 2
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9648,18 +9670,19 @@
   "ac6e7fbf32c1b8f2",
   "1e0acd60c171d562",
   "b0300eb54f31d25f",
-  "f7a43c70d2181b81"
+  "f7a43c70d2181b81",
+  "cecfe76f64a4a075",
+  "c2addc626ab10e52",
+  "0375a10e3f423ceb",
+  "87da5adee6081891",
+  "42e08c154cb5366a",
+  "b4aea46a8c0d2ac5",
+  "7724bc5d42975cd6",
+  "811156caf87155b7",
+  "5fb3f48e20811061",
+  "4601a7af892ac80a",
+  "9f60b58a03eb8ac1"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.375 €\n1375 € · Apartamento T1 acolhedor e luminoso em Alvalade · São João de Brito, Alvalade, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 60 m² · Andar · rés do chão · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-acolhedor-e-luminoso-em-alvalade-ID1jdVU",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nArrenda-se apartamento T1 · 1.100 € · Oeiras E São Julião Da Barra, Paço De Arcos E Caxias - Hoje às 17:57\nhttps://www.olx.pt/d/anuncio/arrenda-se-apartamento-t1-IDJLMm2.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.600 €\nArrendo T3 Carcavelos · 1.600 € · Carcavelos E Parede - Hoje às 17:42\nhttps://www.olx.pt/d/anuncio/arrendo-t3-carcavelos-IDJLMj2.html",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Lisboa · 4,67 de uma avaliação média de 5, 45 avaliações · 4,67 (45) · Apartamento de 1 quarto no centro de Lisboa + elevador + ar-condicionado + Marquês de Pombal · 1 quarto · 1 banheiro · $ 2.371 USD · $ 1.611 USD · $ 1.611 USD mensal, preço original…\nhttps://www.airbnb.com/rooms/1531018030339556837",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.600 €\n1600 € · Apartamento T1 em Avenidas Novas de 67,00 m2 · Telheiras, Lumiar, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 67 m² · Andar · 1 andar · IAD Portugal · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-em-avenidas-novas-de-67-00-m2-ID1jpsO",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.000 €\n1000 € · Apartamento T1 remodelado com varanda e vista Tejo nas Necessidades · Alcântara, Estrela, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 45 m² · Andar · 1 andar · Lince Real Estate Lda. · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-remodelado-com-varanda-e-vista-tejo-nas-necessidades-ID1jpqR",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 600 €\n600 € · T0 mobilado com ar condicionado em Alvalade · Campo Grande, Alvalade, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 32 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t0-mobilado-com-ar-condicionado-em-alvalade-ID1jpmX",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 650 €\napartamento t0 na Foz do Lizandro · 650 € · Ericeira - Hoje às 12:27\nhttps://www.olx.pt/d/anuncio/apartamento-t0-na-foz-do-lizandro-IDJLQpU.html",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 4 de jan.  a  3 de abr. · 4 de jan. – 3 de abr. · Loft ⋅ Lisboa · 4,77 de uma avaliação média de 5, 53 avaliações · 4,77 (53) · O Alfama N. 5 · 1 quarto · 1 cama · 1 banheiro · $ 2.366 USD · $ 1.155 USD · $ 1.155 USD mensal, preço original: $ 2.366 USD · mensal ·…\nhttps://www.airbnb.com/rooms/1251660903569206708"
- ],
- "son_gonderim": "2026-12-21"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-22"
 }
