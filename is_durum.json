@@ -40,7 +40,15 @@
    "16208239/fiel-de-armazem",
    "16218755/assistente-de-balcao-m-f-material-eletrico-braga",
    "16255956/operador-central-de-marcacoes-sector-automovel",
-   "16251783/empresa-trading-com-sede-em-guimaraes-procura-assistente-de-importacao"
+   "16251783/empresa-trading-com-sede-em-guimaraes-procura-assistente-de-importacao",
+   "16383575/mecanicos-guimaraes",
+   "16365641/graphic-digital-designer",
+   "16378625/procuramos-pintor-preparador-sem-experiencia-para-oficina-automovel",
+   "15405031/a-contratar-para-distribuicao-e-logistica",
+   "16366748/carpinteiro-limpos",
+   "16366539/estamos-a-contratar-tecnico-de-frio-tecnico-de-refrigeracao-e-climatizacao",
+   "16366752/orcamentista-m-f-construcao-civil-e-industria-localizacao-barcelos-braga",
+   "16366758/estamos-a-contratar-engenheiro-civil-m-f"
   ],
   "emprego.sapo.pt": [],
   "olx.pt": [],
@@ -1065,7 +1073,12 @@
    "empregado-de-mesabar-mfx_lisboa_OTS-2026-181163",
    "medical-affairs_lisboa_PTS-2025-168360",
    "operador-de-armazem-repositor-mfx_alverca_OTS-2026-188392",
-   "aml-specialist-mfx_lisboa_PTS-2026-188387"
+   "aml-specialist-mfx_lisboa_PTS-2026-188387",
+   "gestora-de-parcerias-setor-animal-mf-remoto-hibrido_lisboa_OTS-2026-188407",
+   "diretor-de-obra_lisboa_OTS-2025-188412",
+   "encarregado-de-obra_lisboa_OTS-2025-188415",
+   "preparador-de-obra_lisboa_OTS-2025-188406",
+   "administrativo-de-contencioso-de-cobranca-fmx_lisboa_PTS-2026-188397"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1689,7 +1702,8 @@
    "jurU1jc2TqPMrvBuTRHoc3",
    "tLgPoCoXE5Y5bdm1FkUHqh",
    "5QiSeAecCMv3igDfsrdgxQ",
-   "1DhES7tk2hFLewjrAEqqzT"
+   "1DhES7tk2hFLewjrAEqqzT",
+   "iVRudtCyGBtQTyrp3SRoaj"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2156,13 +2170,15 @@
   "f9ff299a2d1caa3e",
   "047ea24d8beed84c",
   "a2fbc398fb4326e6",
-  "ac9855326a5b6344"
+  "ac9855326a5b6344",
+  "0c81a17b18bad349",
+  "2085a03720a7d9e5"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 101,
-   "uyarildi": true
+   "bos": 0,
+   "uyarildi": false
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
    "ilk": true,
@@ -2223,7 +2239,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1273,
+  "elenen": 1285,
   "tekrar": 63
  }
 }
