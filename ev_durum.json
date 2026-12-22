@@ -3616,7 +3616,8 @@
    "comfortable-new-studio-in-ajuda-ID1jp6h",
    "apartamento-t3-para-arrendamento-ID1jp68",
    "apartamento-3-quartos-122-m2-terraco-ID9P5lnc",
-   "apartamento-t1-acolhedor-e-luminoso-em-alvalade-ID1jdVU"
+   "apartamento-t1-acolhedor-e-luminoso-em-alvalade-ID1jdVU",
+   "apartamento-4-quartos-100-m2-luminoso-ID9P5lnd"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -4961,7 +4962,9 @@
    "t2-1-para-arrendamento-na-parede-1-250-ms-IDJLNbv",
    "arrendamento-t2-em-alverca-IDJLNan",
    "arrenda-se-apartamento-t1-IDJLMm2",
-   "arrendo-t3-carcavelos-IDJLMj2"
+   "arrendo-t3-carcavelos-IDJLMj2",
+   "apartamento-t2-em-lisboa-IDJuFrT",
+   "aluga-se-t0-disponivel-30-janeiro-IDJLNpS"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6180,7 +6183,8 @@
    "apartments/1776721",
    "apartments/1470723",
    "apartments/1776610",
-   "apartments/1776768"
+   "apartments/1776768",
+   "apartments/1440724"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7227,7 +7231,9 @@
    "911400",
    "911397",
    "911396",
-   "911329"
+   "911329",
+   "835244",
+   "739795"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7805,8 +7811,8 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 2,
-   "uyarildi": false
+   "bos": 3,
+   "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
    "ilk": false,
@@ -7847,7 +7853,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 3,
+  "elenen": 8,
   "tekrar": 0
  },
  "imzalar": [
