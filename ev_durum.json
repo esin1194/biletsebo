@@ -3658,7 +3658,9 @@
    "apartamento-t1-acolhedor-na-penha-de-franca-lisboa-ID1jpxp",
    "apartamento-t1-em-olivais-lisboa-1-lugar-de-estacionamento-ID1jpvS",
    "t1-de-luxo-no-15o-piso-no-centro-de-lisboa-em-condominio-privado-ID1jpvo",
-   "apartamento-1-quartos-96-m2-garagem-ID9P5lnf"
+   "apartamento-1-quartos-96-m2-garagem-ID9P5lnf",
+   "arrenda-apartamento-t2-equipado-e-mobilado-no-alto-dos-moinhos-em-lis-ID1iXU3",
+   "apartamento-1-quartos-54-m2-luminoso-ID9P5lng"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5015,7 +5017,8 @@
    "t1-principe-real-IDJLS9c",
    "apartamento-com-vista-mar-totalmente-mobilado-para-arrendamento-temporrio-entre-3-e-11-meses-com-tv-e-internet-includas-na-renda-IDJLRPA",
    "t3-av-infante-santo-IDJzWsO",
-   "arrendamento-t1-sto-e-terrao-carcavelos-IDJLRnQ"
+   "arrendamento-t1-sto-e-terrao-carcavelos-IDJLRnQ",
+   "t2-jardim-da-estrela-IDJIGuU"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7867,13 +7870,14 @@
    "1825452983846741351",
    "1251660903569206708",
    "649113187157218006",
-   "1563017732631819798"
+   "1563017732631819798",
+   "1170481321518345946"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 5,
+   "bos": 6,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7915,8 +7919,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
-  "tekrar": 0
+  "elenen": 2,
+  "tekrar": 1
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9681,8 +9685,11 @@
   "811156caf87155b7",
   "5fb3f48e20811061",
   "4601a7af892ac80a",
-  "9f60b58a03eb8ac1"
+  "9f60b58a03eb8ac1",
+  "be20b76ae22cef85"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.900 €\n1900 € · Arrenda Apartamento T2 Equipado e Mobilado no Alto dos Moinhos em Lis · Rua João de Freitas Branco, Alto dos Moinhos, São Domingos de Benfica, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 82 m² · Andar · 1 andar · Destacado · CENTURY21 Lusíadas · Profissi…\nhttps://www.imovirtual.com/pt/anuncio/arrenda-apartamento-t2-equipado-e-mobilado-no-alto-dos-moinhos-em-lis-ID1iXU3"
+ ],
  "son_gonderim": "2026-12-22"
 }
