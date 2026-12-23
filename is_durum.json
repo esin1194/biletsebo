@@ -1079,7 +1079,12 @@
    "encarregado-de-obra_lisboa_OTS-2025-188415",
    "preparador-de-obra_lisboa_OTS-2025-188406",
    "administrativo-de-contencioso-de-cobranca-fmx_lisboa_PTS-2026-188397",
-   "regulatory-affairs-specialist-veterinaria-portugal-e-espanha_lisboa_PTS-2026-188063"
+   "regulatory-affairs-specialist-veterinaria-portugal-e-espanha_lisboa_PTS-2026-188063",
+   "operador-producao-06h-as-14h-mfx_azambuja_OTS-2026-188479",
+   "assistente-banca-telefonica-mfx_lisboa_OTS-2026-188481",
+   "encarregado-de-obra-mfx_lisboa_OTS-2026-188178",
+   "marketing-officer-french-speaker_lisboa_PTS-2026-185396",
+   "operador-de-armazem-e-reposicao-em-loja-mfx_alverca-salinas-park_OTS-2026-188452"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -2179,7 +2184,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 3,
+   "bos": 4,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2241,7 +2246,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1287,
-  "tekrar": 63
+  "elenen": 1291,
+  "tekrar": 64
  }
 }
