@@ -1078,7 +1078,8 @@
    "diretor-de-obra_lisboa_OTS-2025-188412",
    "encarregado-de-obra_lisboa_OTS-2025-188415",
    "preparador-de-obra_lisboa_OTS-2025-188406",
-   "administrativo-de-contencioso-de-cobranca-fmx_lisboa_PTS-2026-188397"
+   "administrativo-de-contencioso-de-cobranca-fmx_lisboa_PTS-2026-188397",
+   "regulatory-affairs-specialist-veterinaria-portugal-e-espanha_lisboa_PTS-2026-188063"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1703,7 +1704,8 @@
    "tLgPoCoXE5Y5bdm1FkUHqh",
    "5QiSeAecCMv3igDfsrdgxQ",
    "1DhES7tk2hFLewjrAEqqzT",
-   "iVRudtCyGBtQTyrp3SRoaj"
+   "iVRudtCyGBtQTyrp3SRoaj",
+   "4iufaECMtHrR2FxRf5hnj9"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2177,8 +2179,8 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 2,
-   "uyarildi": false
+   "bos": 3,
+   "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
    "ilk": true,
@@ -2239,7 +2241,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1285,
+  "elenen": 1287,
   "tekrar": 63
  }
 }
