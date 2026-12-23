@@ -1084,7 +1084,8 @@
    "assistente-banca-telefonica-mfx_lisboa_OTS-2026-188481",
    "encarregado-de-obra-mfx_lisboa_OTS-2026-188178",
    "marketing-officer-french-speaker_lisboa_PTS-2026-185396",
-   "operador-de-armazem-e-reposicao-em-loja-mfx_alverca-salinas-park_OTS-2026-188452"
+   "operador-de-armazem-e-reposicao-em-loja-mfx_alverca-salinas-park_OTS-2026-188452",
+   "coordenador-de-movimentacao-interna-mfx_azambuja_OTS-2026-188495"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -2184,7 +2185,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 4,
+   "bos": 5,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2246,7 +2247,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1291,
+  "elenen": 1292,
   "tekrar": 64
  }
 }
