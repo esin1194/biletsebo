@@ -3696,7 +3696,9 @@
    "t3-com-terraco-perto-do-mercado-de-arroios-ID1jpQu",
    "t3-com-terraco-em-frente-ao-mercado-de-arroios-ID1jpQm",
    "apartamento-t3-para-arrendamento-ID1jpQf",
-   "apartamento-4-quartos-123-m2-novo-ID9P5lni"
+   "apartamento-4-quartos-123-m2-novo-ID9P5lni",
+   "arrenda-se-t2-recuperado-e-cozinha-equipada-benfica-ID1jpX1",
+   "apartamento-3-quartos-117-m2-garagem-ID9P5lnj"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5058,7 +5060,12 @@
    "apartamento-t0-mobilado-em-cascais-IDJLTYk",
    "t3-com-terrao-em-frente-ao-mercado-de-arroios-IDJLWST",
    "apartamento-alto-parede-excelente-localizao-arrendar-IDJJa3W",
-   "apartamento-ventosa-IDJLWlW"
+   "apartamento-ventosa-IDJLWlW",
+   "arrendo-apartamento-t2-IDJLXi3",
+   "apartamento-t1-pao-de-arcos-marquise-ampla-adequada-para-animais-de-estimao-IDJFoCw",
+   "apartamento-t0-c-mezzanine-odivelas-IDJJbXR",
+   "t1-novo-em-moradia-80-m-com-estacionamento-pvoa-de-santo-adrio-IDJLX2P",
+   "arrendar-t3-remodelado-na-pvoa-de-santo-adrio-IDJLVZW"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7338,7 +7345,8 @@
    "836034",
    "911903",
    "911780",
-   "909734"
+   "909734",
+   "907834"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7922,13 +7930,14 @@
    "27874855",
    "12987434",
    "1833405275042724915",
-   "12123095"
+   "12123095",
+   "1660878871342491716"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 9,
+   "bos": 10,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7970,8 +7979,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
-  "tekrar": 0
+  "elenen": 4,
+  "tekrar": 1
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9743,8 +9752,17 @@
   "6347713eb9093311",
   "77b30aa10df1b9ed",
   "eb7d535585db6506",
-  "f5cbf87059005d20"
+  "f5cbf87059005d20",
+  "1e545811a9977149",
+  "6a05eac0d67c1838",
+  "a818c565fd79d8d0",
+  "e1160f7f022894ef"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nApartamento T1 - Paço de Arcos - Marquise ampla, adequada para animais de estimação · 900 € · Negociável · Oeiras E São Julião Da Barra, Paço De Arcos E Caxias - 23 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/apartamento-t1-pao-de-arcos-marquise-ampla-adequada-para-animais-de-estimao-IDJFoCw.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 700 €\nApartamento t0 c/ mezzanine odivelas · 700 € · Póvoa De Santo Adrião E Olival Basto - 23 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/apartamento-t0-c-mezzanine-odivelas-IDJJbXR.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nT1 novo em moradia, 80 m², com estacionamento – Póvoa de Santo Adrião · 1.100 € · Póvoa De Santo Adrião E Olival Basto - 23 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-novo-em-moradia-80-m-com-estacionamento-pvoa-de-santo-adrio-IDJLX2P.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.600 €\nArrendar T3 Remodelado na Póvoa de Santo Adrião · 1.600 € · Odivelas - 23 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrendar-t3-remodelado-na-pvoa-de-santo-adrio-IDJLVZW.html"
+ ],
  "son_gonderim": "2026-12-23"
 }
