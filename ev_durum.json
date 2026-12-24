@@ -3698,7 +3698,30 @@
    "apartamento-t3-para-arrendamento-ID1jpQf",
    "apartamento-4-quartos-123-m2-novo-ID9P5lni",
    "arrenda-se-t2-recuperado-e-cozinha-equipada-benfica-ID1jpX1",
-   "apartamento-3-quartos-117-m2-garagem-ID9P5lnj"
+   "apartamento-3-quartos-117-m2-garagem-ID9P5lnj",
+   "t1-1-principe-real-ID1jq33",
+   "single-balcony-deluxe-studio-areeiro-lisbon-ID1jq0S",
+   "1-bedroom-and-balcony-in-bairro-azul-ID1jq0A",
+   "1-bedroom-and-pool-in-areeiro-ID1jq0k",
+   "the-studio-residence-in-lisbon-ID1jq08",
+   "cozy-t1-apartment-in-ajuda-ID1jq04",
+   "2-bedroom-apartment-in-belem-lisboa-ID1jpZO",
+   "2-bedroom-apartment-in-ajuda-lisboa-ID1jpZL",
+   "charming-and-renovated-studio-in-principe-real-lisboa-ID1jpZ8",
+   "kalathos-house-4-apartment-ID1jpYZ",
+   "studio-apartment-in-marques-de-pombal-ID1jpYQ",
+   "loft-style-studio-apartment-in-marques-de-pombal-ID1jpYH",
+   "curry-apartment-alameda-lisbon-ID1jpYz",
+   "livon-blue-apartment-cais-do-sodre-lisbon-ID1jpYt",
+   "jambul-apartment-graca-lisbon-ID1jpYu",
+   "savory-sage-apartment-sete-rios-lisbon-ID1jpYr",
+   "gaida-apartment-avenida-liberdade-lisbon-ID1jpYs",
+   "apartamento-em-rua-doutor-alvaro-de-castro-lisboa-ID1jpYp",
+   "rosemary-apartment-campo-de-ourique-lisbon-ID1jpYk",
+   "cdoqp-intimate-duplex-studio-in-campo-de-ourique-ID1jpXX",
+   "studio-in-estrela-lisbon-ID1jpXV",
+   "rua-margarida-de-abreu-ID1jpXK",
+   "apartamento-3-quartos-132-m2-novo-ID9P5lnk"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5065,7 +5088,10 @@
    "apartamento-t1-pao-de-arcos-marquise-ampla-adequada-para-animais-de-estimao-IDJFoCw",
    "apartamento-t0-c-mezzanine-odivelas-IDJJbXR",
    "t1-novo-em-moradia-80-m-com-estacionamento-pvoa-de-santo-adrio-IDJLX2P",
-   "arrendar-t3-remodelado-na-pvoa-de-santo-adrio-IDJLVZW"
+   "arrendar-t3-remodelado-na-pvoa-de-santo-adrio-IDJLVZW",
+   "alugo-t1-queluz-IDJLXWm",
+   "t1-1-prncipe-real-IDJLYfW",
+   "cedncia-de-contrato-estdio-privado-livensa-living-marqus-de-pombal-lisboa-IDJJeGj"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7346,7 +7372,8 @@
    "911903",
    "911780",
    "909734",
-   "907834"
+   "907834",
+   "435649"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -7931,13 +7958,14 @@
    "12987434",
    "1833405275042724915",
    "12123095",
-   "1660878871342491716"
+   "1660878871342491716",
+   "1573256924924562726"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 11,
+   "bos": 12,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -7979,7 +8007,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 4,
+  "elenen": 29,
   "tekrar": 1
  },
  "imzalar": [
@@ -9756,13 +9784,19 @@
   "1e545811a9977149",
   "6a05eac0d67c1838",
   "a818c565fd79d8d0",
-  "e1160f7f022894ef"
+  "e1160f7f022894ef",
+  "9c01afc0098cc1da",
+  "71fc134fee32dad1",
+  "0dec755bac00139a"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nApartamento T1 - Paço de Arcos - Marquise ampla, adequada para animais de estimação · 900 € · Negociável · Oeiras E São Julião Da Barra, Paço De Arcos E Caxias - 23 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/apartamento-t1-pao-de-arcos-marquise-ampla-adequada-para-animais-de-estimao-IDJFoCw.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 700 €\nApartamento t0 c/ mezzanine odivelas · 700 € · Póvoa De Santo Adrião E Olival Basto - 23 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/apartamento-t0-c-mezzanine-odivelas-IDJJbXR.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nT1 novo em moradia, 80 m², com estacionamento – Póvoa de Santo Adrião · 1.100 € · Póvoa De Santo Adrião E Olival Basto - 23 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-novo-em-moradia-80-m-com-estacionamento-pvoa-de-santo-adrio-IDJLX2P.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.600 €\nArrendar T3 Remodelado na Póvoa de Santo Adrião · 1.600 € · Odivelas - 23 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrendar-t3-remodelado-na-pvoa-de-santo-adrio-IDJLVZW.html"
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.600 €\nArrendar T3 Remodelado na Póvoa de Santo Adrião · 1.600 € · Odivelas - 23 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrendar-t3-remodelado-na-pvoa-de-santo-adrio-IDJLVZW.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nAlugo t1 Queluz · 1.100 € · Queluz E Belas - Hoje às 11:05\nhttps://www.olx.pt/d/anuncio/alugo-t1-queluz-IDJLXWm.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.400 €\nT1 + 1 Príncipe Real · 1.400 € · Negociável · Estrela - Hoje às 13:52\nhttps://www.olx.pt/d/anuncio/t1-1-prncipe-real-IDJLYfW.html",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ Arroios · 4,83 de uma avaliação média de 5, 66 avaliações · 4,83 (66) · Blue Rossio Studio · 1 cama de casal · 1 banheiro · $ 1.963 USD · $ 1.431 USD · $ 1.431 USD mensal, preço original: $ 1.963 USD · mensal · Desconto mensal · Microcasa ⋅…\nhttps://www.airbnb.com/rooms/1573256924924562726"
  ],
  "son_gonderim": "2026-12-23"
 }
