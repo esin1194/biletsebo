@@ -3726,7 +3726,30 @@
    "apartamento-t2-para-arrendamento-ID1jq3l",
    "apartamento-3-quartos-26-m2-jardim-ID9P5lnl",
    "apartamento-t2-para-arrendamento-ID1jq5A",
-   "apartamento-3-quartos-46-m2-garagem-ID9P5lnm"
+   "apartamento-3-quartos-46-m2-garagem-ID9P5lnm",
+   "t3-mobilado-com-terraco-e-garagem-em-lisboa-ID1jq8D",
+   "loft-a-ID1jq8x",
+   "casa-dias-studio-d2-ID1jq8p",
+   "1-bedroom-apartment-in-saldanha-lisboa-ID1jq8m",
+   "studio-apartment-in-santos-ID1jq7F",
+   "cdoqo-comfy-duplex-studio-in-campo-de-ourique-ID1jq7A",
+   "apartment-t2-ocated-in-principe-real-ID1jq6Z",
+   "master-studio-for-rent-in-belem-lisbon-single-occupancy-ID1jq6S",
+   "apartamento-de-um-quarto-com-varanda-flat-v-ID1jq6R",
+   "apartamento-acolhedor-e-charmoso-campolide-ID1jq6K",
+   "clove-blue-apartment-anjos-lisbon-ID1jq6G",
+   "1-bedroom-apartment-in-areeiro-lisboa-ID1jq6A",
+   "savory-green-apartment-sete-rios-lisbon-ID1jq6z",
+   "savory-blue-apartment-sete-rios-lisbon-ID1jq6y",
+   "apartamento-em-rua-doutor-alvaro-de-castro-lisboa-ID1jq6u",
+   "2-bedrooms-and-balcony-in-campolide-ID1jq6q",
+   "apolonia-train-spot-ID1jq6c",
+   "apartamento-em-avenida-general-rocadas-lisboa-ID1jq64",
+   "apartamento-em-rua-da-ilha-do-grilo-lisboa-ID1jq63",
+   "kalathos-house-3-ID1jq5X",
+   "comfortable-new-studio-in-ajuda-ID1jq5V",
+   "cozy-t1-apartment-in-ajuda-ID1jq5Q",
+   "apartamento-4-quartos-44-m2-luminoso-ID9P5lnn"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5098,7 +5121,10 @@
    "t1-1-prncipe-real-IDJLYfW",
    "cedncia-de-contrato-estdio-privado-livensa-living-marqus-de-pombal-lisboa-IDJJeGj",
    "t3-bem-localizado-IDJLYRw",
-   "apartamento-t3-junto-ao-metro-IDJLYQm"
+   "apartamento-t3-junto-ao-metro-IDJLYQm",
+   "arrendamento-t3-totalmente-remodelado-IDJLZpR",
+   "arrendamento-t1-mobilado-lisboa-IDJrOt7",
+   "t1-reboleira-mobilado-e-equipado-IDJLZbD"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6323,7 +6349,9 @@
    "apartments/1777052",
    "apartments/1594670",
    "apartments/1777149",
-   "apartments/1772636"
+   "apartments/1772636",
+   "apartments/1657581",
+   "apartments/1538071"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7971,13 +7999,17 @@
    "1573256924924562726",
    "11181452",
    "973255633930324025",
-   "1685615832688777735"
+   "1685615832688777735",
+   "963112292022768097",
+   "16749522",
+   "36760626",
+   "41896862"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 15,
+   "bos": 16,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8019,8 +8051,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 2,
-  "tekrar": 2
+  "elenen": 26,
+  "tekrar": 6
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9801,10 +9833,16 @@
   "71fc134fee32dad1",
   "0dec755bac00139a",
   "4af024ad7a4a8b85",
-  "49a7736ce18c360d"
+  "49a7736ce18c360d",
+  "90f674993f5ab698",
+  "65af50b21f8f68f4",
+  "cfa116c5b15cd654"
  ],
  "kuyruk": [
-  "<b>🏠 Yeni ilan · Spotahome</b>\n💶 1.950 €\nAPARTMENT · FROM 02 JAN 27 · 2-bedroom apartment for rent in Campo de Ourique, Lisbon · 1950 €/month · DEPOSIT PROTECTED\nhttps://www.spotahome.com/lisbon/for-rent:apartments/1772636"
+  "<b>🏠 Yeni ilan · Spotahome</b>\n💶 1.950 €\nAPARTMENT · FROM 02 JAN 27 · 2-bedroom apartment for rent in Campo de Ourique, Lisbon · 1950 €/month · DEPOSIT PROTECTED\nhttps://www.spotahome.com/lisbon/for-rent:apartments/1772636",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.300 €\n1300 € · T3 mobilado com terraço e garagem em Lisboa · Laranjeiras, São Domingos de Benfica, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 72 m² · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t3-mobilado-com-terraco-e-garagem-em-lisboa-ID1jq8D",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.000 €\nArrendamento T1 mobilado Lisboa · 1.000 € · Penha De França - Hoje às 11:18\nhttps://www.olx.pt/d/anuncio/arrendamento-t1-mobilado-lisboa-IDJrOt7.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.250 €\nT1 Reboleira mobilado e equipado · 1.250 € · Águas Livres - Hoje às 09:36\nhttps://www.olx.pt/d/anuncio/t1-reboleira-mobilado-e-equipado-IDJLZbD.html"
  ],
  "son_gonderim": "2026-12-24"
 }
