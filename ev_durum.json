@@ -3724,7 +3724,9 @@
    "apartamento-3-quartos-132-m2-novo-ID9P5lnk",
    "apartamento-com-2-quartos-localizado-em-campo-de-ourique-lisbon-ID1jq55",
    "apartamento-t2-para-arrendamento-ID1jq3l",
-   "apartamento-3-quartos-26-m2-jardim-ID9P5lnl"
+   "apartamento-3-quartos-26-m2-jardim-ID9P5lnl",
+   "apartamento-t2-para-arrendamento-ID1jq5A",
+   "apartamento-3-quartos-46-m2-garagem-ID9P5lnm"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -6320,7 +6322,8 @@
    "apartments/1777024",
    "apartments/1777052",
    "apartments/1594670",
-   "apartments/1777149"
+   "apartments/1777149",
+   "apartments/1772636"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7972,7 +7975,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 13,
+   "bos": 14,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8014,7 +8017,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
+  "elenen": 2,
   "tekrar": 0
  },
  "imzalar": [
@@ -9795,8 +9798,11 @@
   "9c01afc0098cc1da",
   "71fc134fee32dad1",
   "0dec755bac00139a",
-  "4af024ad7a4a8b85"
+  "4af024ad7a4a8b85",
+  "49a7736ce18c360d"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Spotahome</b>\n💶 1.950 €\nAPARTMENT · FROM 02 JAN 27 · 2-bedroom apartment for rent in Campo de Ourique, Lisbon · 1950 €/month · DEPOSIT PROTECTED\nhttps://www.spotahome.com/lisbon/for-rent:apartments/1772636"
+ ],
  "son_gonderim": "2026-12-24"
 }
