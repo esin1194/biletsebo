@@ -7969,13 +7969,15 @@
    "12123095",
    "1660878871342491716",
    "1573256924924562726",
-   "11181452"
+   "11181452",
+   "973255633930324025",
+   "1685615832688777735"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 14,
+   "bos": 15,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8018,7 +8020,7 @@
   "tarih": "2026-09-17",
   "gonderilen": 75,
   "elenen": 2,
-  "tekrar": 0
+  "tekrar": 2
  },
  "imzalar": [
   "f6afeff342d106a9",
