@@ -3749,7 +3749,9 @@
    "kalathos-house-3-ID1jq5X",
    "comfortable-new-studio-in-ajuda-ID1jq5V",
    "cozy-t1-apartment-in-ajuda-ID1jq5Q",
-   "apartamento-4-quartos-44-m2-luminoso-ID9P5lnn"
+   "apartamento-4-quartos-44-m2-luminoso-ID9P5lnn",
+   "t-2-mobilado-equipado-centrolisboa-so-renda-caucao-pode-ter-pet-ID1jqdF",
+   "apartamento-4-quartos-74-m2-remodelado-ID9P5lno"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -6351,7 +6353,8 @@
    "apartments/1777149",
    "apartments/1772636",
    "apartments/1657581",
-   "apartments/1538071"
+   "apartments/1538071",
+   "apartments/1780346"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -8003,13 +8006,15 @@
    "963112292022768097",
    "16749522",
    "36760626",
-   "41896862"
+   "41896862",
+   "37994147",
+   "44953651"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 16,
+   "bos": 17,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8051,8 +8056,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 26,
-  "tekrar": 6
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9836,13 +9841,9 @@
   "49a7736ce18c360d",
   "90f674993f5ab698",
   "65af50b21f8f68f4",
-  "cfa116c5b15cd654"
+  "cfa116c5b15cd654",
+  "c9b4e11b78c70891"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · Spotahome</b>\n💶 1.950 €\nAPARTMENT · FROM 02 JAN 27 · 2-bedroom apartment for rent in Campo de Ourique, Lisbon · 1950 €/month · DEPOSIT PROTECTED\nhttps://www.spotahome.com/lisbon/for-rent:apartments/1772636",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.300 €\n1300 € · T3 mobilado com terraço e garagem em Lisboa · Laranjeiras, São Domingos de Benfica, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 72 m² · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t3-mobilado-com-terraco-e-garagem-em-lisboa-ID1jq8D",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.000 €\nArrendamento T1 mobilado Lisboa · 1.000 € · Penha De França - Hoje às 11:18\nhttps://www.olx.pt/d/anuncio/arrendamento-t1-mobilado-lisboa-IDJrOt7.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.250 €\nT1 Reboleira mobilado e equipado · 1.250 € · Águas Livres - Hoje às 09:36\nhttps://www.olx.pt/d/anuncio/t1-reboleira-mobilado-e-equipado-IDJLZbD.html"
- ],
- "son_gonderim": "2026-12-24"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-25"
 }
