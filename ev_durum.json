@@ -7457,7 +7457,12 @@
    "91831",
    "91833",
    "91832",
-   "91834"
+   "91834",
+   "518251",
+   "435623",
+   "1107",
+   "887015",
+   "759394"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8060,7 +8065,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 21,
+   "bos": 22,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8102,7 +8107,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
+  "elenen": 4,
   "tekrar": 0
  },
  "imzalar": [
