@@ -1907,7 +1907,7 @@
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=anglais&l=Annecy&d=20": {
    "ilk": false,
-   "bos": 18,
+   "bos": 19,
    "uyarildi": true
   },
   "https://www.welcometothejungle.com/fr/jobs?query=english&aroundQuery=Annecy%2C%20France": {
@@ -1917,12 +1917,12 @@
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=&l=Annecy&d=20": {
    "ilk": false,
-   "bos": 18,
+   "bos": 19,
    "uyarildi": true
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=english&l=Annecy&d=30": {
    "ilk": false,
-   "bos": 33,
+   "bos": 34,
    "uyarildi": true
   },
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=anglais&tri=1": {
