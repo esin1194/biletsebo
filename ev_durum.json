@@ -3751,7 +3751,9 @@
    "cozy-t1-apartment-in-ajuda-ID1jq5Q",
    "apartamento-4-quartos-44-m2-luminoso-ID9P5lnn",
    "t-2-mobilado-equipado-centrolisboa-so-renda-caucao-pode-ter-pet-ID1jqdF",
-   "apartamento-4-quartos-74-m2-remodelado-ID9P5lno"
+   "apartamento-4-quartos-74-m2-remodelado-ID9P5lno",
+   "t3-para-arrendar-em-campolide-ID1jqhJ",
+   "apartamento-1-quartos-54-m2-remodelado-ID9P5lnp"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5126,7 +5128,9 @@
    "apartamento-t3-junto-ao-metro-IDJLYQm",
    "arrendamento-t3-totalmente-remodelado-IDJLZpR",
    "arrendamento-t1-mobilado-lisboa-IDJrOt7",
-   "t1-reboleira-mobilado-e-equipado-IDJLZbD"
+   "t1-reboleira-mobilado-e-equipado-IDJLZbD",
+   "t3-para-arrendar-em-campolide-IDJM0w3",
+   "apartamento-t2-para-arrendar-em-algs-dafundo-IDJM0qN"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6354,7 +6358,8 @@
    "apartments/1772636",
    "apartments/1657581",
    "apartments/1538071",
-   "apartments/1780346"
+   "apartments/1780346",
+   "apartments/1439193"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -8008,13 +8013,15 @@
    "36760626",
    "41896862",
    "37994147",
-   "44953651"
+   "44953651",
+   "735281508023857971",
+   "928162188067716285"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 17,
+   "bos": 18,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8056,8 +8063,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
-  "tekrar": 0
+  "elenen": 5,
+  "tekrar": 1
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9842,8 +9849,11 @@
   "90f674993f5ab698",
   "65af50b21f8f68f4",
   "cfa116c5b15cd654",
-  "c9b4e11b78c70891"
+  "c9b4e11b78c70891",
+  "c6645746dcd74755"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Lisboa · Kwenge — 1 quarto e terraço nas Avenidas Novas · 1 quarto · 1 cama de casal · Sem banheiro · $ 2.324 USD · $ 2.209 USD · $ 2.209 USD mensal, preço original: $ 2.324 USD · mensal · Superhost · 4,82 de uma avaliação média de 5, 106 avaliações · …\nhttps://www.airbnb.com/rooms/735281508023857971"
+ ],
  "son_gonderim": "2026-12-25"
 }
