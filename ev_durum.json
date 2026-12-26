@@ -3753,7 +3753,28 @@
    "t-2-mobilado-equipado-centrolisboa-so-renda-caucao-pode-ter-pet-ID1jqdF",
    "apartamento-4-quartos-74-m2-remodelado-ID9P5lno",
    "t3-para-arrendar-em-campolide-ID1jqhJ",
-   "apartamento-1-quartos-54-m2-remodelado-ID9P5lnp"
+   "apartamento-1-quartos-54-m2-remodelado-ID9P5lnp",
+   "2-bedroom-apartment-in-alameda-lisboa-ID1jqkK",
+   "loft-b-ID1jqkM",
+   "casa-dias-studio-d3-ID1jqkp",
+   "avenida-townhouse-ID1jqko",
+   "chic-classy-lisboa-ID1jqk8",
+   "cdoql-stylish-duplex-studio-in-campo-de-ourique-ID1jqjS",
+   "studio-apartment-with-balcony-in-marques-de-pombal-ID1jqjt",
+   "1-bedroom-and-parking-in-santo-antonio-ID1jqjo",
+   "giestal-terrace-ID1jqjg",
+   "bright-and-renewed-penthouse-with-spacious-balcony-ID1jqja",
+   "cozy-new-studio-in-ajuda-ID1jqj5",
+   "2-bedroom-apartment-in-marques-de-pombal-lisboa-ID1jqj2",
+   "avocado-apartment-principe-real-lisbon-ID1jqiX",
+   "cilantro-apartment-sete-rios-lisbon-ID1jqiS",
+   "2-bedrooms-and-terrace-in-marques-pombal-ID1jqiN",
+   "3-bedrooms-with-balcony-in-alvalade-ID1jqiG",
+   "1-bedroom-in-avenidas-novas-ID1jqiF",
+   "vanilla-apartment-ajuda-lisbon-ID1jqiD",
+   "fabulous-t2-apartment-near-rossio-lisbon-sep-may-only-ID1jqio",
+   "prestige-ajuda-apartment-ID1jqid",
+   "apartamento-4-quartos-34-m2-varanda-ID9P5lnq"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5130,7 +5151,8 @@
    "arrendamento-t1-mobilado-lisboa-IDJrOt7",
    "t1-reboleira-mobilado-e-equipado-IDJLZbD",
    "t3-para-arrendar-em-campolide-IDJM0w3",
-   "apartamento-t2-para-arrendar-em-algs-dafundo-IDJM0qN"
+   "apartamento-t2-para-arrendar-em-algs-dafundo-IDJM0qN",
+   "apartamento-mobilado-e-equipado-na-amadora-IDJM1fO"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6359,7 +6381,9 @@
    "apartments/1657581",
    "apartments/1538071",
    "apartments/1780346",
-   "apartments/1439193"
+   "apartments/1439193",
+   "apartments/226936",
+   "apartments/753800"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7418,7 +7442,8 @@
    "909734",
    "907834",
    "435649",
-   "910015"
+   "910015",
+   "145868"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8021,7 +8046,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 19,
+   "bos": 20,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8063,7 +8088,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 5,
+  "elenen": 30,
   "tekrar": 1
  },
  "imzalar": [
