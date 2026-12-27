@@ -3780,7 +3780,29 @@
    "apartamento-4-quartos-74-m2-terraco-ID9P5lnr",
    "t2-para-arrendar-campolide-ID1jqoI",
    "apartamento-1-quartos-48-m2-jardim-ID9P5lns",
-   "estudio-t0-renovado-e-mobilado-em-alcntara-ID1jqoL"
+   "estudio-t0-renovado-e-mobilado-em-alcntara-ID1jqoL",
+   "t1-com-suite-mobilado-e-equipado-garagem-e-arrecadacao-ID1jpt4",
+   "t1-maravilhoso-na-costa-da-caparica-ID1jqsa",
+   "bright-1-bedroom-apartment-with-terrace-near-saldanha-lisbon-ID1jqrk",
+   "1-bedroom-and-parking-in-avenidas-novas-ID1jqrg",
+   "apartment-in-lisboa-ID1jqqS",
+   "studio-apartment-near-alameda-ID1jqqO",
+   "cosy-studio-near-bairro-alto-ID1jqqN",
+   "1-bedroom-apartment-in-saldanha-lisboa-ID1jqqx",
+   "1-bedroom-and-shared-pool-in-avenidas-novas-ID1jqqe",
+   "studio-apartment-in-marques-de-pombal-ID1jqqc",
+   "central-2-bedroom-apt-w-garden-and-pantheon-views-ID1jqpW",
+   "ruby-orange-apartment-campolide-lisbon-ID1jqpT",
+   "sapphire-apartment-anjos-lisbon-ID1jqpS",
+   "livon-green-apartment-cais-do-sodre-lisbon-ID1jqpP",
+   "carob-apartment-baixa-lisbon-ID1jqpN",
+   "single-standard-studio-areeiro-lisbon-ID1jqpJ",
+   "1-bedroom-and-pool-in-areeiro-ID1jqpI",
+   "sao-salvador-1-bedroom-apartment-ID1jqpu",
+   "t2-apartment-in-damaia-lisbon-sep-may-only-ID1jqpn",
+   "rua-margarida-de-abreu-ID1jqp9",
+   "t1-na-penha-de-franca-ID1jqlj",
+   "apartamento-3-quartos-111-m2-terraco-ID9P5lnt"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5162,7 +5184,10 @@
    "apartamento-t2-junto-escola-2-3-venda-do-pinheiro-IDJJr6L",
    "arrendo-to-t1-com-terraodamaia-benfica-IDJM2yW",
    "t1-para-arrendar-IDJM1PZ",
-   "t2-para-arrendar-campolide-IDJM3HW"
+   "t2-para-arrendar-campolide-IDJM3HW",
+   "apartamento-t2-com-box-para-2-carros-IDJM4BA",
+   "apartamento-t2-dafundo-IDJJFwX",
+   "t1-maravilhoso-na-costa-da-caparica-IDJM4mk"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7470,7 +7495,11 @@
    "759394",
    "408211",
    "270968",
-   "54164"
+   "54164",
+   "138575",
+   "757084",
+   "757042",
+   "757088"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8067,13 +8096,16 @@
    "37994147",
    "44953651",
    "735281508023857971",
-   "928162188067716285"
+   "928162188067716285",
+   "30231551",
+   "872967015211276126",
+   "1397865730563079191"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 24,
+   "bos": 25,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8115,8 +8147,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 12,
-  "tekrar": 0
+  "elenen": 38,
+  "tekrar": 3
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9903,8 +9935,15 @@
   "cfa116c5b15cd654",
   "c9b4e11b78c70891",
   "c6645746dcd74755",
-  "db2c2f6f6cb1923f"
+  "db2c2f6f6cb1923f",
+  "e99ca5b678c97b47",
+  "cb3b70b6eeffcc57",
+  "9b790080232c6336"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.150 €\n1150 € · T1 maravilhoso na Costa da Caparica! · Campo Pequeno, Avenidas Novas, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 45 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-maravilhoso-na-costa-da-caparica-ID1jqsa",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.150 €\nT1 maravilhoso na Costa da Caparica! · 1.150 € · Avenidas Novas - Hoje às 12:11\nhttps://www.olx.pt/d/anuncio/t1-maravilhoso-na-costa-da-caparica-IDJM4mk.html",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Graça · 4,83 de uma avaliação média de 5, 6 avaliações · 4,83 (6) · FLH Graça Apartment with View · 1 quarto · 1 cama de casal · 1 banheiro · $ 1.897 USD · $ 1.837 USD · $ 1.837 USD mensal, preço original: $ 1.897 USD · mensal · Condomínio ⋅ Lisboa · 4…\nhttps://www.airbnb.com/rooms/1397865730563079191"
+ ],
  "son_gonderim": "2026-12-26"
 }
