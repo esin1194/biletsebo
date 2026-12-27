@@ -3806,7 +3806,8 @@
    "t1-para-arrendamento-em-alvalade-ID1jqsR",
    "apartamento-t2-muito-centralizado-ID1jqsB",
    "t1-1-mobilado-em-campo-de-ourique-rua-maria-pia-ID1jqsw",
-   "apartamento-5-quartos-136-m2-terraco-ID9P5lnu"
+   "apartamento-5-quartos-136-m2-terraco-ID9P5lnu",
+   "apartamento-t2-para-arrendar-arroios-ID1jqwh"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5199,7 +5200,12 @@
    "t2-arrendamento-cacm-IDJM5fC",
    "apartamento-t2-muito-centralizado-IDJM5eA",
    "aluga-se-t2-na-amadora-com-terrao-e-varanda-IDJM4Qp",
-   "apartamento-t3-bem-localizado-IDJM5dB"
+   "apartamento-t3-bem-localizado-IDJM5dB",
+   "pequeno-apartamento-completamente-mobilado-e-equipado-com-gua-eletricidade-televiso-e-internet-includo-IDJM6ya",
+   "t1-para-arrendamento-oeiras-IDJM6x6",
+   "t2-em-linda-a-velha-IDJymuL",
+   "apartamento-t2-para-arrendar-arroios-IDJM6jZ",
+   "alugo-um-excelente-apartamento-t3-no-cacem-arrendamento-acessvel-IDJM68N"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7515,7 +7521,9 @@
    "24455",
    "144659",
    "699886",
-   "597063"
+   "597063",
+   "912434",
+   "872301"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8115,13 +8123,15 @@
    "928162188067716285",
    "30231551",
    "872967015211276126",
-   "1397865730563079191"
+   "1397865730563079191",
+   "11902225",
+   "27965162"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 26,
+   "bos": 27,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8163,8 +8173,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
-  "tekrar": 0
+  "elenen": 5,
+  "tekrar": 1
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9958,8 +9968,17 @@
   "e0ea46e620717970",
   "5a23699cb4a7cb1c",
   "b01b59c315fca9c8",
-  "e496f35d0ffc7eaa"
+  "e496f35d0ffc7eaa",
+  "92a9315fa8eccab6",
+  "071965700bdaf9bb",
+  "388eb621e2ecb288",
+  "38073299911d0e32"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nPequeno apartamento completamente mobilado e equipado com água, eletricidade, televisão e internet incluído · 750 € · Sobral de Monte Agraço - Hoje às 21:37\nhttps://www.olx.pt/d/anuncio/pequeno-apartamento-completamente-mobilado-e-equipado-com-gua-eletricidade-televiso-e-internet-includo-IDJM6ya.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nT1 para arrendamento Oeiras · 1.100 € · Algés, Linda-A-Velha E Cruz Quebrada-Dafundo - Hoje às 21:32\nhttps://www.olx.pt/d/anuncio/t1-para-arrendamento-oeiras-IDJM6x6.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.050 €\nAlugo um excelente apartamento T3 no Cacem (Arrendamento Acessível) · 1.050 € · Cacém E São Marcos - Hoje às 19:52\nhttps://www.olx.pt/d/anuncio/alugo-um-excelente-apartamento-t3-no-cacem-arrendamento-acessvel-IDJM68N.html",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Lisboa · 4,8 de uma avaliação média de 5, 20 avaliações · 4,8 (20) · Mourisca 35 Gracioso e Aconchegante · 1 quarto · 1 cama · 1 banheiro · $ 1.972 USD · $ 1.533 USD · $ 1.533 USD mensal, preço original: $ 1.972 USD · mensal · Desconto mensal · Preferi…\nhttps://www.airbnb.com/rooms/11902225"
+ ],
  "son_gonderim": "2026-12-27"
 }
