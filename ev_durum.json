@@ -3779,7 +3779,8 @@
    "t1-com-ar-condicionado-na-penha-de-franca-ID1jqlj",
    "apartamento-4-quartos-74-m2-terraco-ID9P5lnr",
    "t2-para-arrendar-campolide-ID1jqoI",
-   "apartamento-1-quartos-48-m2-jardim-ID9P5lns"
+   "apartamento-1-quartos-48-m2-jardim-ID9P5lns",
+   "estudio-t0-renovado-e-mobilado-em-alcntara-ID1jqoL"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -8072,7 +8073,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 23,
+   "bos": 24,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8114,7 +8115,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 11,
+  "elenen": 12,
   "tekrar": 0
  },
  "imzalar": [
