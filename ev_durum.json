@@ -3802,7 +3802,11 @@
    "t2-apartment-in-damaia-lisbon-sep-may-only-ID1jqpn",
    "rua-margarida-de-abreu-ID1jqp9",
    "t1-na-penha-de-franca-ID1jqlj",
-   "apartamento-3-quartos-111-m2-terraco-ID9P5lnt"
+   "apartamento-3-quartos-111-m2-terraco-ID9P5lnt",
+   "t1-para-arrendamento-em-alvalade-ID1jqsR",
+   "apartamento-t2-muito-centralizado-ID1jqsB",
+   "t1-1-mobilado-em-campo-de-ourique-rua-maria-pia-ID1jqsw",
+   "apartamento-5-quartos-136-m2-terraco-ID9P5lnu"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5187,7 +5191,15 @@
    "t2-para-arrendar-campolide-IDJM3HW",
    "apartamento-t2-com-box-para-2-carros-IDJM4BA",
    "apartamento-t2-dafundo-IDJJFwX",
-   "t1-maravilhoso-na-costa-da-caparica-IDJM4mk"
+   "t1-maravilhoso-na-costa-da-caparica-IDJM4mk",
+   "estudio-para-arrendar-IDJM5UN",
+   "apartamento-t2-mobilado-com-despesas-includas-santo-antnio-dos-cavaleiros-IDJM5Kb",
+   "t1-para-arrendamento-em-alvalade-IDJM5zL",
+   "t1-apartamento-freguesia-turcifal-IDJM5vG",
+   "t2-arrendamento-cacm-IDJM5fC",
+   "apartamento-t2-muito-centralizado-IDJM5eA",
+   "aluga-se-t2-na-amadora-com-terrao-e-varanda-IDJM4Qp",
+   "apartamento-t3-bem-localizado-IDJM5dB"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7499,7 +7511,11 @@
    "138575",
    "757084",
    "757042",
-   "757088"
+   "757088",
+   "24455",
+   "144659",
+   "699886",
+   "597063"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8105,7 +8121,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 25,
+   "bos": 26,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8147,8 +8163,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 38,
-  "tekrar": 3
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9938,12 +9954,12 @@
   "db2c2f6f6cb1923f",
   "e99ca5b678c97b47",
   "cb3b70b6eeffcc57",
-  "9b790080232c6336"
+  "9b790080232c6336",
+  "e0ea46e620717970",
+  "5a23699cb4a7cb1c",
+  "b01b59c315fca9c8",
+  "e496f35d0ffc7eaa"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.150 €\n1150 € · T1 maravilhoso na Costa da Caparica! · Campo Pequeno, Avenidas Novas, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 45 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-maravilhoso-na-costa-da-caparica-ID1jqsa",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.150 €\nT1 maravilhoso na Costa da Caparica! · 1.150 € · Avenidas Novas - Hoje às 12:11\nhttps://www.olx.pt/d/anuncio/t1-maravilhoso-na-costa-da-caparica-IDJM4mk.html",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Graça · 4,83 de uma avaliação média de 5, 6 avaliações · 4,83 (6) · FLH Graça Apartment with View · 1 quarto · 1 cama de casal · 1 banheiro · $ 1.897 USD · $ 1.837 USD · $ 1.837 USD mensal, preço original: $ 1.897 USD · mensal · Condomínio ⋅ Lisboa · 4…\nhttps://www.airbnb.com/rooms/1397865730563079191"
- ],
- "son_gonderim": "2026-12-26"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-27"
 }
