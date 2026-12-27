@@ -3777,7 +3777,9 @@
    "apartamento-4-quartos-34-m2-varanda-ID9P5lnq",
    "t3-com-varanda-na-penha-de-franca-ID1jqnQ",
    "t1-com-ar-condicionado-na-penha-de-franca-ID1jqlj",
-   "apartamento-4-quartos-74-m2-terraco-ID9P5lnr"
+   "apartamento-4-quartos-74-m2-terraco-ID9P5lnr",
+   "t2-para-arrendar-campolide-ID1jqoI",
+   "apartamento-1-quartos-48-m2-jardim-ID9P5lns"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5158,7 +5160,8 @@
    "apartamento-mobilado-e-equipado-na-amadora-IDJM1fO",
    "apartamento-t2-junto-escola-2-3-venda-do-pinheiro-IDJJr6L",
    "arrendo-to-t1-com-terraodamaia-benfica-IDJM2yW",
-   "t1-para-arrendar-IDJM1PZ"
+   "t1-para-arrendar-IDJM1PZ",
+   "t2-para-arrendar-campolide-IDJM3HW"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6389,7 +6392,8 @@
    "apartments/1780346",
    "apartments/1439193",
    "apartments/226936",
-   "apartments/753800"
+   "apartments/753800",
+   "apartments/1166044"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7462,7 +7466,10 @@
    "435623",
    "1107",
    "887015",
-   "759394"
+   "759394",
+   "408211",
+   "270968",
+   "54164"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8065,7 +8072,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 22,
+   "bos": 23,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8107,7 +8114,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 4,
+  "elenen": 11,
   "tekrar": 0
  },
  "imzalar": [
