@@ -3808,7 +3808,19 @@
    "t1-1-mobilado-em-campo-de-ourique-rua-maria-pia-ID1jqsw",
    "apartamento-5-quartos-136-m2-terraco-ID9P5lnu",
    "apartamento-t2-para-arrendar-arroios-ID1jqwh",
-   "apartamento-1-quartos-87-m2-jardim-ID9P5lnw"
+   "apartamento-1-quartos-87-m2-jardim-ID9P5lnw",
+   "apartamento-t3-para-arrendamento-ID1jqAp",
+   "apartamento-t2-para-arrendamento-ID1jqzm",
+   "cozy-1-bedroom-apartment-with-balcony-in-arroios-lisbon-ID1jqyI",
+   "casa-sanches-ap6-ID1jqyD",
+   "studio-in-arroios-lisboa-ID1jqy6",
+   "studio-apartment-in-marques-de-pombal-ID1jqxB",
+   "alvaro-castro-2c-apartment-in-lisbon-by-lisbeyond-ID1jqxn",
+   "single-standard-studio-in-lisbon-ID1jqvH",
+   "estudio-localizado-em-penha-lisbon-ID1jqvw",
+   "comfortable-t1-apartment-in-ajuda-ID1jqvo",
+   "apartamento-estudante-ID1jqwb",
+   "apartamento-3-quartos-76-m2-garagem-ID9P5lnv"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5206,7 +5218,10 @@
    "t1-para-arrendamento-oeiras-IDJM6x6",
    "t2-em-linda-a-velha-IDJymuL",
    "apartamento-t2-para-arrendar-arroios-IDJM6jZ",
-   "alugo-um-excelente-apartamento-t3-no-cacem-arrendamento-acessvel-IDJM68N"
+   "alugo-um-excelente-apartamento-t3-no-cacem-arrendamento-acessvel-IDJM68N",
+   "alfragide-t-1-com-muito-sol-IDJM7ER",
+   "arrenda-se-t1-em-queluz-IDJM7hw",
+   "apartamento-estudante-IDJM6g0"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7525,7 +7540,10 @@
    "699886",
    "597063",
    "912434",
-   "872301"
+   "872301",
+   "691278",
+   "76724",
+   "35168"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8127,13 +8145,15 @@
    "872967015211276126",
    "1397865730563079191",
    "11902225",
-   "27965162"
+   "27965162",
+   "847835555138407660",
+   "563815416678080856"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 28,
+   "bos": 29,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8175,8 +8195,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 7,
-  "tekrar": 1
+  "elenen": 19,
+  "tekrar": 3
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9974,13 +9994,23 @@
   "92a9315fa8eccab6",
   "071965700bdaf9bb",
   "388eb621e2ecb288",
-  "38073299911d0e32"
+  "38073299911d0e32",
+  "b1fdcf647f126285",
+  "1a086982e58011f0",
+  "ce102fd1e45972be",
+  "df4bcd17690064ff",
+  "ef45b0a925bed9bd"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nPequeno apartamento completamente mobilado e equipado com água, eletricidade, televisão e internet incluído · 750 € · Sobral de Monte Agraço - Hoje às 21:37\nhttps://www.olx.pt/d/anuncio/pequeno-apartamento-completamente-mobilado-e-equipado-com-gua-eletricidade-televiso-e-internet-includo-IDJM6ya.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nT1 para arrendamento Oeiras · 1.100 € · Algés, Linda-A-Velha E Cruz Quebrada-Dafundo - Hoje às 21:32\nhttps://www.olx.pt/d/anuncio/t1-para-arrendamento-oeiras-IDJM6x6.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.050 €\nAlugo um excelente apartamento T3 no Cacem (Arrendamento Acessível) · 1.050 € · Cacém E São Marcos - Hoje às 19:52\nhttps://www.olx.pt/d/anuncio/alugo-um-excelente-apartamento-t3-no-cacem-arrendamento-acessvel-IDJM68N.html",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Lisboa · 4,8 de uma avaliação média de 5, 20 avaliações · 4,8 (20) · Mourisca 35 Gracioso e Aconchegante · 1 quarto · 1 cama · 1 banheiro · $ 1.972 USD · $ 1.533 USD · $ 1.533 USD mensal, preço original: $ 1.972 USD · mensal · Desconto mensal · Preferi…\nhttps://www.airbnb.com/rooms/11902225"
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Lisboa · 4,8 de uma avaliação média de 5, 20 avaliações · 4,8 (20) · Mourisca 35 Gracioso e Aconchegante · 1 quarto · 1 cama · 1 banheiro · $ 1.972 USD · $ 1.533 USD · $ 1.533 USD mensal, preço original: $ 1.972 USD · mensal · Desconto mensal · Preferi…\nhttps://www.airbnb.com/rooms/11902225",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 975 €\n975 € · Apartamento estudante · São Vicente de Fora, São Vicente, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 50 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-estudante-ID1jqwb",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 920 €\nAlfragide T-1 com muito Sol · 920 € · Alfragide - Hoje às 11:07\nhttps://www.olx.pt/d/anuncio/alfragide-t-1-com-muito-sol-IDJM7ER.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nArrenda-se T1 em Queluz · 900 € · Queluz E Belas - Hoje às 09:04\nhttps://www.olx.pt/d/anuncio/arrenda-se-t1-em-queluz-IDJM7hw.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 975 €\nApartamento estudante · 975 € · Negociável · São Vicente - 27 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/apartamento-estudante-IDJM6g0.html",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ Lisboa · 4,78 de uma avaliação média de 5, 98 avaliações · 4,78 (98) · RIVER GROVE FLAT I · 1 quarto · 1 cama de casal · 1 banheiro · $ 3.156 USD · $ 1.694 USD · $ 1.694 USD mensal, preço original: $ 3.156 USD · mensal · Desconto mensal · E…\nhttps://www.airbnb.com/rooms/847835555138407660"
  ],
  "son_gonderim": "2026-12-27"
 }
