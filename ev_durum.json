@@ -3820,7 +3820,17 @@
    "estudio-localizado-em-penha-lisbon-ID1jqvw",
    "comfortable-t1-apartment-in-ajuda-ID1jqvo",
    "apartamento-estudante-ID1jqwb",
-   "apartamento-3-quartos-76-m2-garagem-ID9P5lnv"
+   "apartamento-3-quartos-76-m2-garagem-ID9P5lnv",
+   "t1-mobilado-com-varanda-e-garagem-em-lisboa-ID1jqM2",
+   "estudio-localizado-em-sao-sebastiao-lisbon-ID1jqLY",
+   "t1-mobilado-a-estrear-totalmente-equipado-a-c-alfama-ID1jqLX",
+   "apartamento-t2-campo-de-ourique-ID1jqLq",
+   "apartamento-t1-totalmente-remodelado-em-alcntara-vista-rio-tejo-ID1jqKh",
+   "t3-mobilado-na-rua-do-conde-redondo-excelente-localizacao-ID1jqJN",
+   "apartamento-t1-para-arrendamento-na-rua-de-sao-bento-em-lisboa-ID1jqIc",
+   "t1-mobilado-e-equipado-com-patio-madragoa-estrela-lisboa-ID1jqEB",
+   "t1-mobilado-rua-alto-moinhos-8-ID1jqCU",
+   "apartamento-4-quartos-45-m2-varanda-ID9P5lnx"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5221,7 +5231,15 @@
    "alugo-um-excelente-apartamento-t3-no-cacem-arrendamento-acessvel-IDJM68N",
    "alfragide-t-1-com-muito-sol-IDJM7ER",
    "arrenda-se-t1-em-queluz-IDJM7hw",
-   "apartamento-estudante-IDJM6g0"
+   "apartamento-estudante-IDJM6g0",
+   "t1-espaoso-e-acolhedor-na-pontinha-IDJMa0F",
+   "arrendo-apartamento-t2-IDJM9G4",
+   "apartamento-para-arrendar-em-belm-lisboa-IDJM9q1",
+   "t2-belas-arrendar-IDJM9aA",
+   "excelente-oportunidade-nos-jardins-da-parede-com-acesso-fcil-praia-IDJM8Ux",
+   "t2-so-marcos-remodelado-IDJM8Wo",
+   "t3-para-arrenda-em-oeiras-IDJM8K8",
+   "estudio-t0-alto-da-ajuda-lisboa-IDJvP7n"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7543,7 +7561,10 @@
    "872301",
    "691278",
    "76724",
-   "35168"
+   "35168",
+   "912565",
+   "744626",
+   "16733"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8147,13 +8168,16 @@
    "11902225",
    "27965162",
    "847835555138407660",
-   "563815416678080856"
+   "563815416678080856",
+   "31398351",
+   "1568641423674053691",
+   "1713870244388355129"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 29,
+   "bos": 30,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8195,8 +8219,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 19,
-  "tekrar": 3
+  "elenen": 28,
+  "tekrar": 6
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -9999,7 +10023,19 @@
   "1a086982e58011f0",
   "ce102fd1e45972be",
   "df4bcd17690064ff",
-  "ef45b0a925bed9bd"
+  "ef45b0a925bed9bd",
+  "59664c5f6b44883d",
+  "13f1367ba3d0a46a",
+  "2dc895d70de7ab67",
+  "59801101816792a6",
+  "ba92150e0072ac89",
+  "1788d688f0fca3ca",
+  "442c31729ac8a967",
+  "577c5b12a27a57e1",
+  "61735aa730026869",
+  "ec55897b5ec5b443",
+  "5cd06070fca5ccc7",
+  "16c9127c164d1b68"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nPequeno apartamento completamente mobilado e equipado com água, eletricidade, televisão e internet incluído · 750 € · Sobral de Monte Agraço - Hoje às 21:37\nhttps://www.olx.pt/d/anuncio/pequeno-apartamento-completamente-mobilado-e-equipado-com-gua-eletricidade-televiso-e-internet-includo-IDJM6ya.html",
@@ -10010,7 +10046,19 @@
   "<b>🏠 Yeni ilan · OLX</b>\n💶 920 €\nAlfragide T-1 com muito Sol · 920 € · Alfragide - Hoje às 11:07\nhttps://www.olx.pt/d/anuncio/alfragide-t-1-com-muito-sol-IDJM7ER.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 900 €\nArrenda-se T1 em Queluz · 900 € · Queluz E Belas - Hoje às 09:04\nhttps://www.olx.pt/d/anuncio/arrenda-se-t1-em-queluz-IDJM7hw.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 975 €\nApartamento estudante · 975 € · Negociável · São Vicente - 27 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/apartamento-estudante-IDJM6g0.html",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ Lisboa · 4,78 de uma avaliação média de 5, 98 avaliações · 4,78 (98) · RIVER GROVE FLAT I · 1 quarto · 1 cama de casal · 1 banheiro · $ 3.156 USD · $ 1.694 USD · $ 1.694 USD mensal, preço original: $ 3.156 USD · mensal · Desconto mensal · E…\nhttps://www.airbnb.com/rooms/847835555138407660"
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ Lisboa · 4,78 de uma avaliação média de 5, 98 avaliações · 4,78 (98) · RIVER GROVE FLAT I · 1 quarto · 1 cama de casal · 1 banheiro · $ 3.156 USD · $ 1.694 USD · $ 1.694 USD mensal, preço original: $ 3.156 USD · mensal · Desconto mensal · E…\nhttps://www.airbnb.com/rooms/847835555138407660",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 750 €\n750 € · T1 mobilado com varanda e garagem em Lisboa · Expo Sul, Parque das Nações, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 38 m² · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-com-varanda-e-garagem-em-lisboa-ID1jqM2",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.250 €\n1250 € · T1 Mobilado | A Estrear | Totalmente Equipado | A/C | Alfama · Alfama, Santa Maria Maior, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 30 m² · Andar · 1 andar · Destacado\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-a-estrear-totalmente-equipado-a-c-alfama-ID1jqLX",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.750 €\n1750 € · T3 Mobilado na Rua do Conde Redondo – Excelente Localização · Estefânia, Arroios, Lisboa, Lisboa · Tipologia · T3 · Preço por metro quadrado · 99 m² · Andar · 4 andar · Equipa Filipe Pereira - Remax Vantagem Metro · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t3-mobilado-na-rua-do-conde-redondo-excelente-localizacao-ID1jqJN",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 980 €\n980 € · Apartamento T1 para Arrendamento na Rua de São Bento em Lisboa · Rua de São Bento, Rato - Amoreiras, Santo António, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 30 m² · Andar · 2 andar · Imojoy Real Estate · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t1-para-arrendamento-na-rua-de-sao-bento-em-lisboa-ID1jqIc",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.400 €\n1400 € · T1 Mobilado e Equipado com Pátio | Madragoa – Estrela, Lisboa · Rua Vicente Borga, Santos-o-Velho - Madragoa, Estrela, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 40 m² · Andar · 1 andar · Zome Next · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-e-equipado-com-patio-madragoa-estrela-lisboa-ID1jqEB",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.300 €\n1300 € · T1 MOBILADO. RUA ALTO MOINHOS 8 · Estrada de Benfica, São Domingos de Benfica, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 60 m² · Homesmile Properties · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-mobilado-rua-alto-moinhos-8-ID1jqCU",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 750 €\n750 €T1 mobilado com varanda e garagem em LisboaExpo Sul, Parque das Nações, Lisboa, LisboaTipologiaT1Preço por metro quadrado38 m²Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/apartamento-4-quartos-45-m2-varanda-ID9P5lnx",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.500 €\nApartamento para Arrendar em Belém – Lisboa · 1.500 € · Negociável · Algés, Linda-A-Velha E Cruz Quebrada-Dafundo - Hoje às 17:35\nhttps://www.olx.pt/d/anuncio/apartamento-para-arrendar-em-belm-lisboa-IDJM9q1.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 2.000 €\nExcelente oportunidade nos Jardins da Parede com acesso fácil à Praia · 2.000 € · Carcavelos E Parede - Hoje às 15:48\nhttps://www.olx.pt/d/anuncio/excelente-oportunidade-nos-jardins-da-parede-com-acesso-fcil-praia-IDJM8Ux.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.200 €\nT2 - São marcos ( Remodelado ) · 1.200 € · Cacém E São Marcos - Hoje às 15:52\nhttps://www.olx.pt/d/anuncio/t2-so-marcos-remodelado-IDJM8Wo.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.750 €\nT3 para arrenda em Oeiras · 1.750 € · Oeiras E São Julião Da Barra, Paço De Arcos E Caxias - Hoje às 15:13\nhttps://www.olx.pt/d/anuncio/t3-para-arrenda-em-oeiras-IDJM8K8.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 500 €\nEstudio/T0 Alto da Ajuda, Lisboa · 500 € · Ajuda - Hoje às 13:44\nhttps://www.olx.pt/d/anuncio/estudio-t0-alto-da-ajuda-lisboa-IDJvP7n.html"
  ],
  "son_gonderim": "2026-12-27"
 }
