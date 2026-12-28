@@ -1085,7 +1085,16 @@
    "encarregado-de-obra-mfx_lisboa_OTS-2026-188178",
    "marketing-officer-french-speaker_lisboa_PTS-2026-185396",
    "operador-de-armazem-e-reposicao-em-loja-mfx_alverca-salinas-park_OTS-2026-188452",
-   "coordenador-de-movimentacao-interna-mfx_azambuja_OTS-2026-188495"
+   "coordenador-de-movimentacao-interna-mfx_azambuja_OTS-2026-188495",
+   "lider-de-equipa-mfx-retencao-de-clientes_lisboa-lambert_OTS-2026-188552",
+   "enfermeiroa-do-trabalho-mfx_azambuja_PTS-2026-188532",
+   "assistente-de-apoio-ao-cliente-banca-mfx_lisboa_OTS-2026-188524",
+   "administrativo-de-logistica-das-00h-as-08h30_carregado_OTS-2026-188130",
+   "operador-de-etar-00h-as-09h-mfx_azambuja_OTS-2026-188527",
+   "tecnico-de-manutencao-mfx_azambuja_OTS-2026-188523",
+   "assistente-de-suporte-tecnico-parttime-mfx_lisboa_OTS-2026-188326",
+   "coordenador-para-a-area-do-abate-02h-as-11h-mfx_azambuja_OTS-2026-188520",
+   "assistente-de-relacionamento-ao-clientemfx_lisboa_OTS-2026-188515"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1730,7 +1739,8 @@
    "rNPfqGpEQL5MB4iTRGAf3a",
    "bqgokHoiWeeiwimHgQNRPJ",
    "n5D1C714SgVpf99ECWJkR6",
-   "1twwVd2vr8LRRbU1n7U6BS"
+   "1twwVd2vr8LRRbU1n7U6BS",
+   "kHhWywSRip9qbqUAc4aM4N"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2201,12 +2211,13 @@
   "0c81a17b18bad349",
   "2085a03720a7d9e5",
   "f29639523afc56b1",
-  "e3fab2daa20452e8"
+  "e3fab2daa20452e8",
+  "2ad94086fe581578"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 24,
+   "bos": 25,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2268,7 +2279,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1309,
-  "tekrar": 64
+  "elenen": 1316,
+  "tekrar": 66
  }
 }
