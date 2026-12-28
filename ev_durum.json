@@ -3807,7 +3807,8 @@
    "apartamento-t2-muito-centralizado-ID1jqsB",
    "t1-1-mobilado-em-campo-de-ourique-rua-maria-pia-ID1jqsw",
    "apartamento-5-quartos-136-m2-terraco-ID9P5lnu",
-   "apartamento-t2-para-arrendar-arroios-ID1jqwh"
+   "apartamento-t2-para-arrendar-arroios-ID1jqwh",
+   "apartamento-1-quartos-87-m2-jardim-ID9P5lnw"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -6437,7 +6438,8 @@
    "apartments/1439193",
    "apartments/226936",
    "apartments/753800",
-   "apartments/1166044"
+   "apartments/1166044",
+   "apartments/1084910"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -8131,7 +8133,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 27,
+   "bos": 28,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8173,7 +8175,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 5,
+  "elenen": 7,
   "tekrar": 1
  },
  "imzalar": [
