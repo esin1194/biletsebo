@@ -3832,7 +3832,28 @@
    "t1-mobilado-rua-alto-moinhos-8-ID1jqCU",
    "apartamento-4-quartos-45-m2-varanda-ID9P5lnx",
    "t1-mobilado-e-equipado-fully-furnished-apartment-chiado-carmo-60-m-ID1jqN0",
-   "apartamento-4-quartos-59-m2-luminoso-ID9P5lny"
+   "apartamento-4-quartos-59-m2-luminoso-ID9P5lny",
+   "t0-mobilado-com-ar-condicionado-em-entrecampos-ID1jqNg",
+   "apartamento-t2-para-arrendamento-ID1jqXh",
+   "apartamento-t1-para-arrendamento-ID1jqXb",
+   "apartamento-t2-em-belem-lisboa-ID1jqX5",
+   "apartamento-t1-em-campo-de-ourique-lisboa-terraco-de-25-m-ID1jqVT",
+   "loft-c-ID1jqR5",
+   "1-bedroom-in-principe-real-ID1jqQO",
+   "cozy-new-flat-in-alameda-flat-z-ID1jqQ7",
+   "2-bedrooms-in-alvalade-ID1jqPW",
+   "modern-studio-apartment-with-a-c-near-alameda-lisbon-ID1jqPx",
+   "apartment-in-santos-ID1jqPo",
+   "masala-duplex-apartment-penha-de-franca-lisbon-ID1jqOW",
+   "daikon-apartment-amoreiras-lisbon-ID1jqOT",
+   "beryl-apartment-belem-lisboa-ID1jqOR",
+   "currant-apartment-rato-lisbon-ID1jqOJ",
+   "1-bedroom-and-parking-in-alvalade-ID1jqOA",
+   "mint-apartment-anjos-lisboa-ID1jqOy",
+   "single-deluxe-studio-in-lisbon-ID1jqOa",
+   "luminous-t1-apartment-in-ajuda-ID1jqNG",
+   "t1-mobilado-e-equipado-no-chiado-carmo-60-m-despesas-incluidas-ID1jqNi",
+   "apartamento-4-quartos-85-m2-novo-ID9P5lnz"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5243,7 +5264,12 @@
    "t3-para-arrenda-em-oeiras-IDJM8K8",
    "estudio-t0-alto-da-ajuda-lisboa-IDJvP7n",
    "apartamento-t2-3-andar-na-pvoa-de-santa-iria-999-ms-contacto-966-376-580-968-717-244-IDJMaV9",
-   "alugo-t2-em-paies-junto-ao-cacm-linha-de-sintra-IDJMaxU"
+   "alugo-t2-em-paies-junto-ao-cacm-linha-de-sintra-IDJMaxU",
+   "t2-renovado-com-varanda-e-vista-rio-bobadela-IDJJVG5",
+   "t2-mobilado-para-arrendar-em-sacavem-IDJMbAs",
+   "arrendo-apartamento-t2-IDJMbuQ",
+   "t2-renovado-na-graa-com-vista-de-mar-1-500-ms-IDJJY1X",
+   "t1-mobilado-e-equipado-no-chiado-carmo-60-m-despesas-includas-IDJMaV2"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6590,7 +6616,8 @@
    "ut1759563",
    "ut1756343",
    "ut1756085",
-   "ut1708775"
+   "ut1708775",
+   "ut1671346"
   ],
   "uniplaces.com": [
    "890027",
@@ -7570,7 +7597,13 @@
    "912565",
    "744626",
    "16733",
-   "891880"
+   "891880",
+   "912727",
+   "912724",
+   "912722",
+   "912723",
+   "689650",
+   "319727"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8178,13 +8211,14 @@
    "31398351",
    "1568641423674053691",
    "1713870244388355129",
-   "3929819"
+   "3929819",
+   "1192902666811057898"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 31,
+   "bos": 32,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8226,8 +8260,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 33,
-  "tekrar": 7
+  "elenen": 65,
+  "tekrar": 8
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -10043,7 +10077,8 @@
   "ec55897b5ec5b443",
   "5cd06070fca5ccc7",
   "16c9127c164d1b68",
-  "cd52c8a0354932e1"
+  "cd52c8a0354932e1",
+  "98de4bf4f0717b32"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nPequeno apartamento completamente mobilado e equipado com água, eletricidade, televisão e internet incluído · 750 € · Sobral de Monte Agraço - Hoje às 21:37\nhttps://www.olx.pt/d/anuncio/pequeno-apartamento-completamente-mobilado-e-equipado-com-gua-eletricidade-televiso-e-internet-includo-IDJM6ya.html",
@@ -10067,7 +10102,8 @@
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.200 €\nT2 - São marcos ( Remodelado ) · 1.200 € · Cacém E São Marcos - Hoje às 15:52\nhttps://www.olx.pt/d/anuncio/t2-so-marcos-remodelado-IDJM8Wo.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.750 €\nT3 para arrenda em Oeiras · 1.750 € · Oeiras E São Julião Da Barra, Paço De Arcos E Caxias - Hoje às 15:13\nhttps://www.olx.pt/d/anuncio/t3-para-arrenda-em-oeiras-IDJM8K8.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 500 €\nEstudio/T0 Alto da Ajuda, Lisboa · 500 € · Ajuda - Hoje às 13:44\nhttps://www.olx.pt/d/anuncio/estudio-t0-alto-da-ajuda-lisboa-IDJvP7n.html",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.400 €\n1400 €T1 Mobilado e Equipado (Fully Furnished Apartment) Chiado/Carmo, 60 m²Rua Oliveira ao Carmo, Chiado, Santa Maria Maior, Lisboa, LisboaTipologiaT1Preço por metro quadrado60 m²Andarrés do chãoDestacado\nhttps://www.imovirtual.com/pt/anuncio/apartamento-4-quartos-59-m2-luminoso-ID9P5lny"
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.400 €\n1400 €T1 Mobilado e Equipado (Fully Furnished Apartment) Chiado/Carmo, 60 m²Rua Oliveira ao Carmo, Chiado, Santa Maria Maior, Lisboa, LisboaTipologiaT1Preço por metro quadrado60 m²Andarrés do chãoDestacado\nhttps://www.imovirtual.com/pt/anuncio/apartamento-4-quartos-59-m2-luminoso-ID9P5lny",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 630 €\n630 € · T0 mobilado com ar condicionado em Entrecampos · Entrecampos, Avenidas Novas, Lisboa, Lisboa · Tipologia · T0 · Preço por metro quadrado · 32 m² · Destacado · Oferta privada\nhttps://www.imovirtual.com/pt/anuncio/t0-mobilado-com-ar-condicionado-em-entrecampos-ID1jqNg"
  ],
  "son_gonderim": "2026-12-27"
 }
