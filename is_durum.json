@@ -1097,7 +1097,12 @@
    "assistente-de-relacionamento-ao-clientemfx_lisboa_OTS-2026-188515",
    "gestor-de-cafetaria-mfx_mafra_OTS-2026-188564",
    "gestor-de-cafetaria-mfx_malveira_OTS-2026-188562",
-   "operador-logistico-mfx-parttime-manha_odivelas-famoes_OTS-2026-188561"
+   "operador-logistico-mfx-parttime-manha_odivelas-famoes_OTS-2026-188561",
+   "tecnico-de-cobrancas-mxf_lisboa_OTS-2026-188611",
+   "promotor-telecomunicacoes-fulltime-amigovodafone_ubbo_OTS-2026-188606",
+   "assistente-apoio-ao-cliente-seguros-regime-presencial-mfx_miraflores_OTS-2026-188601",
+   "assistente-tecnico-administrativo_lisboa_OTS-2026-188592",
+   "tecnico-especialista-de-transportes-e-logistica-mfx_castanheira-do-ribatejo_PTS-2026-187997"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1745,7 +1750,11 @@
    "1twwVd2vr8LRRbU1n7U6BS",
    "kHhWywSRip9qbqUAc4aM4N",
    "eDFPyBRNAGKKXzmNZfXB5X",
-   "juF4zPh3jLimhQQxP6kGEQ"
+   "juF4zPh3jLimhQQxP6kGEQ",
+   "rJm1V2vBLJHW78jy2mH31t",
+   "4ANJnX4VXg1eXX7yyhokvZ",
+   "jF1upcbk1YrGyDxDk7nGUa",
+   "kC26HW6Rhu8n9kv2UmCHzh"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2222,7 +2231,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 27,
+   "bos": 28,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2284,7 +2293,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1321,
-  "tekrar": 66
+  "elenen": 1329,
+  "tekrar": 67
  }
 }
