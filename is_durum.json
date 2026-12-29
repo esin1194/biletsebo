@@ -1094,7 +1094,10 @@
    "tecnico-de-manutencao-mfx_azambuja_OTS-2026-188523",
    "assistente-de-suporte-tecnico-parttime-mfx_lisboa_OTS-2026-188326",
    "coordenador-para-a-area-do-abate-02h-as-11h-mfx_azambuja_OTS-2026-188520",
-   "assistente-de-relacionamento-ao-clientemfx_lisboa_OTS-2026-188515"
+   "assistente-de-relacionamento-ao-clientemfx_lisboa_OTS-2026-188515",
+   "gestor-de-cafetaria-mfx_mafra_OTS-2026-188564",
+   "gestor-de-cafetaria-mfx_malveira_OTS-2026-188562",
+   "operador-logistico-mfx-parttime-manha_odivelas-famoes_OTS-2026-188561"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1740,7 +1743,9 @@
    "bqgokHoiWeeiwimHgQNRPJ",
    "n5D1C714SgVpf99ECWJkR6",
    "1twwVd2vr8LRRbU1n7U6BS",
-   "kHhWywSRip9qbqUAc4aM4N"
+   "kHhWywSRip9qbqUAc4aM4N",
+   "eDFPyBRNAGKKXzmNZfXB5X",
+   "juF4zPh3jLimhQQxP6kGEQ"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2217,7 +2222,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 26,
+   "bos": 27,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2279,7 +2284,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1316,
+  "elenen": 1321,
   "tekrar": 66
  }
 }
