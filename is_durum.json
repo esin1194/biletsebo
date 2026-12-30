@@ -1105,7 +1105,9 @@
    "tecnico-especialista-de-transportes-e-logistica-mfx_castanheira-do-ribatejo_PTS-2026-187997",
    "tecnicoa-eletrodomesticos_carnaxide-lisboa_OTS-2026-185283",
    "operador-de-faturacao-expedicao-mfx_azambuja_OTS-2026-188521",
-   "repositor-mfx_lisboa_OTS-2026-188634"
+   "repositor-mfx_lisboa_OTS-2026-188634",
+   "architect-net-core-remote-portugal_remoto_DTS-2025-170590",
+   "motorista-de-ligeiros-distribuidor-de-mercadorias_alverca_OTS-2026-188665"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1765,7 +1767,10 @@
    "qNkwoyTbZ2gWMedYcPYeod",
    "ca2PQJrne8UTTsNEiETvxr",
    "7LQhpThkdjTwV95JQK9pGr",
-   "hYxN4LjYAt4nTDfyxnYDgV"
+   "hYxN4LjYAt4nTDfyxnYDgV",
+   "7qjqx9pL6q1PvoNxRCAxqA",
+   "q5ogDpn2jLe31y9NuEyJQs",
+   "nhxvDdDH1yknpy3bFmW6dX"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2238,12 +2243,13 @@
   "f29639523afc56b1",
   "e3fab2daa20452e8",
   "2ad94086fe581578",
-  "b8284c0855ce35b9"
+  "b8284c0855ce35b9",
+  "cc52c6405fc710f3"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 31,
+   "bos": 32,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2305,7 +2311,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1339,
+  "elenen": 1343,
   "tekrar": 67
  }
 }
