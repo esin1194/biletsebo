@@ -1102,7 +1102,10 @@
    "promotor-telecomunicacoes-fulltime-amigovodafone_ubbo_OTS-2026-188606",
    "assistente-apoio-ao-cliente-seguros-regime-presencial-mfx_miraflores_OTS-2026-188601",
    "assistente-tecnico-administrativo_lisboa_OTS-2026-188592",
-   "tecnico-especialista-de-transportes-e-logistica-mfx_castanheira-do-ribatejo_PTS-2026-187997"
+   "tecnico-especialista-de-transportes-e-logistica-mfx_castanheira-do-ribatejo_PTS-2026-187997",
+   "tecnicoa-eletrodomesticos_carnaxide-lisboa_OTS-2026-185283",
+   "operador-de-faturacao-expedicao-mfx_azambuja_OTS-2026-188521",
+   "repositor-mfx_lisboa_OTS-2026-188634"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -1754,7 +1757,15 @@
    "rJm1V2vBLJHW78jy2mH31t",
    "4ANJnX4VXg1eXX7yyhokvZ",
    "jF1upcbk1YrGyDxDk7nGUa",
-   "kC26HW6Rhu8n9kv2UmCHzh"
+   "kC26HW6Rhu8n9kv2UmCHzh",
+   "4UpQaiARxJDM9KnFZwrnxx",
+   "qTbozz3FjF7zEtKC6TjyEx",
+   "j5Hvdox23LZKoMvZggMQXa",
+   "11kXCJiTQSDi88EjrFgbEH",
+   "qNkwoyTbZ2gWMedYcPYeod",
+   "ca2PQJrne8UTTsNEiETvxr",
+   "7LQhpThkdjTwV95JQK9pGr",
+   "hYxN4LjYAt4nTDfyxnYDgV"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2226,12 +2237,13 @@
   "2085a03720a7d9e5",
   "f29639523afc56b1",
   "e3fab2daa20452e8",
-  "2ad94086fe581578"
+  "2ad94086fe581578",
+  "b8284c0855ce35b9"
  ],
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 30,
+   "bos": 31,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2293,7 +2305,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1329,
+  "elenen": 1339,
   "tekrar": 67
  }
 }
