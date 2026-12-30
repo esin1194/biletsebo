@@ -3870,7 +3870,39 @@
    "apartamento-5-quartos-70-m2-luminoso-ID9P5lnA",
    "apartamento-com-1-quartos-localizado-em-alfama-lisbon-ID1jr7t",
    "apartamento-4-quartos-88-m2-jardim-ID9P5lnB",
-   "apartamento-1-quartos-32-m2-jardim-ID9P5lnC"
+   "apartamento-1-quartos-32-m2-jardim-ID9P5lnC",
+   "apartamento-t1-em-belem-lisboa-varanda-ID1jrkz",
+   "apartamento-t3-para-arrendamento-ID1jrke",
+   "apartamento-t1-para-arrendamento-ID1jrkc",
+   "t3-em-benfica-145m2-com-garagem-arrendamento-ID1jrk4",
+   "apartamento-t2-santa-clara-lisboa-arrendar-ID1jrjU",
+   "apartamento-t2-para-arrendamento-ID1jrih",
+   "apartamento-t2-para-arrendamento-ID1jrie",
+   "apartamento-t2-para-arrendamento-ID1jrgM",
+   "arrenda-t3-com-garagem-ID1jrdi",
+   "2-bedroom-apartment-in-lisboa-ID1jrbt",
+   "1-bedroom-apartment-in-saldanha-lisboa-ID1jrbg",
+   "apartamento-aconchegante-de-2-quartos-arroios-ID1jraN",
+   "vibrant-and-modern-apartment-in-rossio-ID1jraq",
+   "rua-margarida-de-abreu-ID1jras",
+   "modern-furnished-studio-in-arroios-lisbon-ID1jrae",
+   "studio-apartment-in-marques-de-pombal-ID1jra4",
+   "studio-apartment-in-marques-de-pombal-ID1jr9X",
+   "apartamento-t1-para-arrendamento-ID1jr9L",
+   "maple-apartment-campo-de-ourique-lisbon-ID1jr9J",
+   "licorice-black-apartment-graca-lisboa-ID1jr9I",
+   "keluak-apartment-benfica-lisboa-ID1jr9H",
+   "savory-silver-apartment-sete-rios-lisboa-ID1jr9G",
+   "genip-apartment-anjos-lisbon-ID1jr9E",
+   "poppy-apartment-saldanha-lisbon-ID1jr9y",
+   "savory-white-apartment-sete-rios-lisbon-ID1jr9v",
+   "1-bedroom-and-parking-in-estrela-ID1jr9o",
+   "2-bedrooms-in-santo-antonio-ID1jr9n",
+   "3-bedrooms-in-parque-das-nacoes-ID1jr9m",
+   "1-bedroom-and-terrace-in-santos-ID1jr9l",
+   "rua-margarida-de-abreu-ID1jr8T",
+   "kalathos-house-1-with-terrace-ID1jr8S",
+   "apartamento-4-quartos-101-m2-luminoso-ID9P5lnD"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5292,7 +5324,12 @@
    "apartamento-casa-para-arrendar-em-santa-cruz-temporrio-IDJBPiA",
    "t1-totalmente-remodelado-e-mobilado-para-aluguel-prximo-estao-de-metro-senhor-roubado-IDJMebN",
    "arrenda-se-t1-no-areeiro-IDJMe8i",
-   "arrenda-se-estudio-alenquer-consumos-incluidos-IDIA3JS"
+   "arrenda-se-estudio-alenquer-consumos-incluidos-IDIA3JS",
+   "arrendo-apartamento-t1-IDJMgXu",
+   "apartamento-t2-santa-clara-lisboa-arrendar-IDJMgXG",
+   "t3para-arrendar-em-mafra-IDJMgUP",
+   "t1-junto-a-rotunda-do-bombeiro-em-barcarena-IDJK3Hy",
+   "arrenda-se-casa-t2-1-950-IDJMfSI"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6528,7 +6565,8 @@
    "apartments/1084910",
    "apartments/607344",
    "apartments/767529",
-   "apartments/1780637"
+   "apartments/1780637",
+   "apartments/595127"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7631,7 +7669,13 @@
    "319727",
    "912813",
    "902958",
-   "276583"
+   "276583",
+   "913026",
+   "912922",
+   "912918",
+   "912903",
+   "912891",
+   "2124"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8243,13 +8287,17 @@
    "1192902666811057898",
    "28951665",
    "21396961",
-   "7980815"
+   "7980815",
+   "1223243588427290354",
+   "12062146",
+   "1829187473459571897",
+   "1432718019463868199"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 35,
+   "bos": 36,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8291,8 +8339,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 6,
-  "tekrar": 1
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -10120,11 +10168,10 @@
   "fc682a0a01e5a079",
   "5495e598e77ef163",
   "b254d407a246260c",
-  "65ed6dff61f952b3"
+  "65ed6dff61f952b3",
+  "6e18482ad2206d64",
+  "9e71a89e9d370dab"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nT1 totalmente remodelado e mobilado para aluguel próximo à estação de Metro Senhor Roubado · 750 € · Odivelas - 29 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-totalmente-remodelado-e-mobilado-para-aluguel-prximo-estao-de-metro-senhor-roubado-IDJMebN.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 650 €\nArrenda-se Estudio Alenquer Consumos Incluidos · 650 € · Alenquer (Santo Estêvão E Triana) - 29 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/arrenda-se-estudio-alenquer-consumos-incluidos-IDIA3JS.html"
- ],
- "son_gonderim": "2026-12-29"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-30"
 }
