@@ -3869,7 +3869,8 @@
    "t1-belem-com-jardim-ID1jqZr",
    "apartamento-5-quartos-70-m2-luminoso-ID9P5lnA",
    "apartamento-com-1-quartos-localizado-em-alfama-lisbon-ID1jr7t",
-   "apartamento-4-quartos-88-m2-jardim-ID9P5lnB"
+   "apartamento-4-quartos-88-m2-jardim-ID9P5lnB",
+   "apartamento-1-quartos-32-m2-jardim-ID9P5lnC"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -7629,7 +7630,8 @@
    "689650",
    "319727",
    "912813",
-   "902958"
+   "902958",
+   "276583"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8247,7 +8249,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 34,
+   "bos": 35,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8289,7 +8291,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 4,
+  "elenen": 6,
   "tekrar": 1
  },
  "imzalar": [
