@@ -1771,7 +1771,10 @@
    "7qjqx9pL6q1PvoNxRCAxqA",
    "q5ogDpn2jLe31y9NuEyJQs",
    "nhxvDdDH1yknpy3bFmW6dX",
-   "vNXK6Dw6Vvx4jZRcDVSWrn"
+   "vNXK6Dw6Vvx4jZRcDVSWrn",
+   "oyhEsSSZH8S4i4VEg2D5A9",
+   "exrwrsKRnjcH5iFdM2bsNU",
+   "3SBVoA9XqbTcPrA6sM6Z8J"
   ],
   "remoteok.com": [
    "remote-customer-support-success-specialist-warehance-1137302",
@@ -2251,7 +2254,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 34,
+   "bos": 35,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2313,7 +2316,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1343,
+  "elenen": 1346,
   "tekrar": 67
  }
 }
