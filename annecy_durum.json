@@ -418,7 +418,8 @@
    "218BSJV",
    "218CBFL",
    "218CPCN",
-   "218CPDP"
+   "218CPDP",
+   "218CYHH"
   ],
   "hellowork.com": [
    "83399370",
@@ -1890,7 +1891,8 @@
   "c18d9bff3f6fb895",
   "ce536ed78df58466",
   "d554d0baac90e5c1",
-  "c859af7d247c0545"
+  "c859af7d247c0545",
+  "00597e92c1de94c4"
  ],
  "kaynaklar": {
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=&tri=1": {
@@ -1920,7 +1922,7 @@
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=anglais&l=Annecy&d=20": {
    "ilk": false,
-   "bos": 39,
+   "bos": 40,
    "uyarildi": true
   },
   "https://www.welcometothejungle.com/fr/jobs?query=english&aroundQuery=Annecy%2C%20France": {
@@ -1930,12 +1932,12 @@
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=&l=Annecy&d=20": {
    "ilk": false,
-   "bos": 39,
+   "bos": 40,
    "uyarildi": true
   },
   "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=english&l=Annecy&d=30": {
    "ilk": false,
-   "bos": 54,
+   "bos": 55,
    "uyarildi": true
   },
   "https://candidat.francetravail.fr/offres/recherche?lieux=74010&motsCles=anglais&tri=1": {
