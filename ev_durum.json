@@ -3904,7 +3904,9 @@
    "kalathos-house-1-with-terrace-ID1jr8S",
    "apartamento-4-quartos-101-m2-luminoso-ID9P5lnD",
    "apartamento-t2-em-santa-maria-maior-lisboa-varanda-ID1jroH",
-   "t2-duplex-bairro-das-estacas-junto-a-av-de-roma-ID1jrl1"
+   "t2-duplex-bairro-das-estacas-junto-a-av-de-roma-ID1jrl1",
+   "t2-alvalade-junto-av-igreja-campo-grande-renovado-e-equipado-ID1jrpN",
+   "apartamento-3-quartos-129-m2-garagem-ID9P5lnE"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5335,7 +5337,8 @@
    "apartamento-t1-alverca-disponivel-a-partir-do-dia-7-de-janeiro-IDJMiMQ",
    "t3-pvoa-de-santa-iria-IDJMine",
    "apartamento-r-cho-c-2-quartos-em-men-martins-c-69m2-atrs-das-antigas-finanas-cozinha-c-fogo-forno-exaustor-IDJMi2a",
-   "t2-duplex-bairro-das-estacas-junto-av-de-roma-IDJMhmh"
+   "t2-duplex-bairro-das-estacas-junto-av-de-roma-IDJMhmh",
+   "t2-alvalade-junto-av-igreja-campo-grande-renovado-e-equipado-IDJMjoI"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7683,7 +7686,8 @@
    "912891",
    "2124",
    "430412",
-   "904484"
+   "904484",
+   "890749"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8306,7 +8310,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 37,
+   "bos": 38,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8348,7 +8352,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 4,
+  "elenen": 8,
   "tekrar": 0
  },
  "imzalar": [
