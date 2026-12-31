@@ -3930,7 +3930,16 @@
    "2-bedrooms-and-terrace-in-lapa-ID1jrre",
    "deluxe-studio-for-rent-in-belem-lisbon-single-occupancy-ID1jrqI",
    "cozy-t1-apartment-in-ajuda-ID1jrqA",
-   "apartamento-1-quartos-51-m2-novo-ID9P5lnF"
+   "apartamento-1-quartos-51-m2-novo-ID9P5lnF",
+   "apartamento-t3-para-arrendamento-ID1jrzx",
+   "apartamento-t1-para-arrendamento-ID1jryn",
+   "apartamento-t2-para-arrendamento-ID1jrxY",
+   "apartamento-t1-no-zen-telheiras-lisboa-ID1jrv0",
+   "apartamento-com-2-quartos-localizado-em-lumiar-lisbon-ID1jrwQ",
+   "apartamento-t1-para-arrendamento-ID1jrwj",
+   "t1-para-arrendamento-lapa-ID1jrw7",
+   "apartamento-t3-em-santa-clara-com-2-estacionamentos-para-arrendar-ID1jrw6",
+   "apartamento-2-quartos-61-m2-luminoso-ID9P5lnG"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5364,7 +5373,9 @@
    "t2-duplex-bairro-das-estacas-junto-av-de-roma-IDJMhmh",
    "t2-alvalade-junto-av-igreja-campo-grande-renovado-e-equipado-IDJMjoI",
    "arrendamento-apartamento-t1-remodelado-na-avenida-pedro-lvares-cabral-6-rio-de-mouro-IDJMjKf",
-   "t2-aluguer-longa-durao-IDJMjCl"
+   "t2-aluguer-longa-durao-IDJMjCl",
+   "apartamento-algs-miraflores-IDJMkKZ",
+   "aluga-se-t0-no-pai-do-vento-cascais-IDJMkC6"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7718,7 +7729,8 @@
    "407887",
    "913135",
    "913132",
-   "233851"
+   "233851",
+   "913202"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8343,7 +8355,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 39,
+   "bos": 40,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8385,8 +8397,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 38,
-  "tekrar": 2
+  "elenen": 0,
+  "tekrar": 0
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -10222,15 +10234,10 @@
   "f2b27d934c92c779",
   "fdb6d2c80456613e",
   "3238f770dc1679e8",
-  "0eccbcc2aa4d4dfa"
+  "0eccbcc2aa4d4dfa",
+  "464bc1b6c2ae296f",
+  "aa7042156bb55005"
  ],
- "kuyruk": [
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 2.000 €\n2000 € · Apartamento T2 em Santa Maria Maior, Lisboa: varanda · Rua do Barão, Sé, Santa Maria Maior, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 73 m² · Andar · 4 andar · Century 21 CasaBela · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t2-em-santa-maria-maior-lisboa-varanda-ID1jroH",
-  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.750 €\n1750 € · T2 duplex Bairro das Estacas (junto à Av. de Roma) · Alvalade, Alvalade, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 100 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t2-duplex-bairro-das-estacas-junto-a-av-de-roma-ID1jrl1",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.300 €\nT3 Póvoa de Santa Iria · 1.300 € · Póvoa De Santa Iria E Forte Da Casa - Hoje às 18:57\nhttps://www.olx.pt/d/anuncio/t3-pvoa-de-santa-iria-IDJMine.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.750 €\nT2 duplex Bairro das Estacas (junto à Av. de Roma) · 1.750 € · Negociável · Areeiro - Hoje às 16:39\nhttps://www.olx.pt/d/anuncio/t2-duplex-bairro-das-estacas-junto-av-de-roma-IDJMhmh.html",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Apartamento ⋅ Graça · 4,86 de uma avaliação média de 5, 7 avaliações · 4,86 (7) · FLH Graça Apartment with View · 1 quarto · 1 cama de casal · 1 banheiro · $ 1.880 USD · $ 1.821 USD · $ 1.821 USD mensal, preço original: $ 1.880 USD · mensal · Apartamento ⋅ Lisboa · …\nhttps://www.airbnb.com/rooms/1791650599275610363",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 950 €\nArrendamento Apartamento T1 remodelado na Avenida Pedro Álvares Cabral,6, Rio de Mouro · 950 € · Rio de Mouro - Hoje às 09:09\nhttps://www.olx.pt/d/anuncio/arrendamento-apartamento-t1-remodelado-na-avenida-pedro-lvares-cabral-6-rio-de-mouro-IDJMjKf.html"
- ],
- "son_gonderim": "2026-12-30"
+ "kuyruk": [],
+ "son_gonderim": "2026-12-31"
 }
