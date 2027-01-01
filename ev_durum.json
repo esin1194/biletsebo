@@ -3943,7 +3943,26 @@
    "t1-para-arrendamento-rua-possidonio-da-silva-ID1jrAe",
    "apartamento-t4-para-arrendamento-ID1jrzQ",
    "t-1-mobilado-equipado-no-centro-lisboa-entrada-imediata-ID1jrzN",
-   "apartamento-4-quartos-69-m2-remodelado-ID9P5lnH"
+   "apartamento-4-quartos-69-m2-remodelado-ID9P5lnH",
+   "apartamento-t2-1-com-mezzanine-e-terraco-junto-a-avenida-da-liberdade-ID1jlra",
+   "arrendamento-de-apartamento-t2-na-rua-actriz-maria-matos-benfica-ID1jrFg",
+   "apartamento-t2-para-arrendamento-ID1jrF7",
+   "1-bedroom-apartment-in-saldanha-lisboa-ID1jrDW",
+   "studio-apartment-in-saldanha-ID1jrDd",
+   "alvaro-castro-1c-studio-in-lisbon-by-lisbeyond-ID1jrD7",
+   "lovely-and-modern-apartment-in-rossio-ID1jrCR",
+   "cozy-studio-in-rua-almeida-e-sousa-lisboa-ID1jrCy",
+   "1-bedroom-apartment-in-cais-do-sodre-lisboa-ID1jrCo",
+   "cozy-t1-apartment-in-ajuda-ajuda-6-1e-611-ID1jrCm",
+   "apartamento-de-2-quartos-com-vista-unica-para-monsanto-campolide-ID1jrBF",
+   "single-deluxe-studio-areeiro-lisbon-ID1jrBh",
+   "1-bedroom-and-parking-in-alvalade-ID1jrBg",
+   "fully-furnished-interior-studio-in-arroios-lisbon-ID1jrBf",
+   "bayleaf-apartment-benfica-lisbon-ID1jrBd",
+   "1-bedroom-flat-in-estrela-lisbon-ID1jrAR",
+   "almirante-reis-2-bedrooms-ID1jrAH",
+   "studio-para-pequenas-estadias-ID1jrAx",
+   "apartamento-2-quartos-122-m2-terraco-ID9P5lnI"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5385,7 +5404,8 @@
    "arrenda-se-apartamento-t2-localizado-na-localidade-de-apelao-loures-IDJMllH",
    "t-1-mobilado-equipado-no-centro-lisboa-entrada-imediata-IDJMlf0",
    "alugo-t1-queluz-monte-abrao-IDJLXWm",
-   "t2-vialonga-perto-do-continente-arrendamento-IDJIryC"
+   "t2-vialonga-perto-do-continente-arrendamento-IDJIryC",
+   "t1-condomnio-com-parqueamento-e-piscina-IDJKiwk"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -7749,7 +7769,10 @@
    "913138",
    "336442",
    "238051",
-   "757043"
+   "757043",
+   "236518",
+   "435538",
+   "251131"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8378,13 +8401,19 @@
    "1416544454652579044",
    "1676798106992410783",
    "1714699936743314938",
-   "1425271350840971684"
+   "1425271350840971684",
+   "1525930702464568076",
+   "35213255",
+   "937792358816476055",
+   "1837063894310418189",
+   "21761954",
+   "12002439"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 42,
+   "bos": 43,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8426,8 +8455,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 15,
-  "tekrar": 8
+  "elenen": 38,
+  "tekrar": 12
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -10271,7 +10300,9 @@
   "eacaa18c436bf80b",
   "bd8cf8b9207e2e80",
   "f1291a5af959a3ef",
-  "59e6c410779220c4"
+  "59e6c410779220c4",
+  "e7d103276964dadf",
+  "cf4f02d398080d8f"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.900 €\n1900 € · Apartamento T4 para arrendamento · Rua Engenheiro Nobre Guedes, Bairro de Santa Cruz, Benfica, Lisboa, Lisboa · Tipologia · T4 · Preço por metro quadrado · 130 m² · Andar · 2 andar · RE/MAX + Grupo Vantagem · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t4-para-arrendamento-ID1jrzQ",
@@ -10279,7 +10310,9 @@
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.000 €\nT-1 mobilado &amp; equipado no CENTRO Lisboa. Entrada imediata · 1.000 € · Santa Maria Maior - 31 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t-1-mobilado-equipado-no-centro-lisboa-entrada-imediata-IDJMlf0.html",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nAlugo t1 Queluz monte abraão · 1.100 € · Queluz E Belas - Para o topo a 31 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/alugo-t1-queluz-monte-abrao-IDJLXWm.html",
   "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ Graça · 4,81 de uma avaliação média de 5, 200 avaliações · 4,81 (200) · Casa da senhora na Graça · 1 quarto · 1 cama de casal · 1 banheiro · $ 2.388 USD · $ 1.370 USD · $ 1.370 USD mensal, preço original: $ 2.388 USD · mensal · Desconto men…\nhttps://www.airbnb.com/rooms/1428347022199509050",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 2 de fev.  a  1 de mai. · 2 de fev. – 1 de mai. · Apartamento ⋅ Lisboa · 4,91 de uma avaliação média de 5, 44 avaliações · 4,91 (44) · Estúdio incrível em Vila Silva, Campolide 202 · 1 quarto · 1 banheiro · $ 2.111 USD · $ 1.742 USD · $ 1.742 USD mensal, preço or…\nhttps://www.airbnb.com/rooms/1107063169938151381"
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 2 de fev.  a  1 de mai. · 2 de fev. – 1 de mai. · Apartamento ⋅ Lisboa · 4,91 de uma avaliação média de 5, 44 avaliações · 4,91 (44) · Estúdio incrível em Vila Silva, Campolide 202 · 1 quarto · 1 banheiro · $ 2.111 USD · $ 1.742 USD · $ 1.742 USD mensal, preço or…\nhttps://www.airbnb.com/rooms/1107063169938151381",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ Lisboa · 4,81 de uma avaliação média de 5, 200 avaliações · 4,81 (200) · Casa da senhora na Graça · 1 quarto · 1 cama de casal · 1 banheiro · $ 2.388 USD · $ 1.370 USD · $ 1.370 USD mensal, preço original: $ 2.388 USD · mensal · Desconto me…\nhttps://www.airbnb.com/rooms/1525930702464568076",
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 2 de fev.  a  3 de mai. · 2 de fev. – 3 de mai. · Apartamento ⋅ Lisboa · 4,86 de uma avaliação média de 5, 37 avaliações · 4,86 (37) · Um apartamento encantador no de Campo de Ourique · 1 quarto · 1 cama king · 1 banheiro · $ 2.297 USD · $ 1.449 USD · $ 1.449 USD…\nhttps://www.airbnb.com/rooms/35213255"
  ],
  "son_gonderim": "2026-12-31"
 }
