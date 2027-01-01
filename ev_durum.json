@@ -3939,7 +3939,11 @@
    "apartamento-t1-para-arrendamento-ID1jrwj",
    "t1-para-arrendamento-lapa-ID1jrw7",
    "apartamento-t3-em-santa-clara-com-2-estacionamentos-para-arrendar-ID1jrw6",
-   "apartamento-2-quartos-61-m2-luminoso-ID9P5lnG"
+   "apartamento-2-quartos-61-m2-luminoso-ID9P5lnG",
+   "t1-para-arrendamento-rua-possidonio-da-silva-ID1jrAe",
+   "apartamento-t4-para-arrendamento-ID1jrzQ",
+   "t-1-mobilado-equipado-no-centro-lisboa-entrada-imediata-ID1jrzN",
+   "apartamento-4-quartos-69-m2-remodelado-ID9P5lnH"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5375,7 +5379,12 @@
    "arrendamento-apartamento-t1-remodelado-na-avenida-pedro-lvares-cabral-6-rio-de-mouro-IDJMjKf",
    "t2-aluguer-longa-durao-IDJMjCl",
    "apartamento-algs-miraflores-IDJMkKZ",
-   "aluga-se-t0-no-pai-do-vento-cascais-IDJMkC6"
+   "aluga-se-t0-no-pai-do-vento-cascais-IDJMkC6",
+   "t1-para-arrendamento-rua-possidnio-da-silva-IDJMlri",
+   "arrenda-se-apartamento-t3-alges-miraflores-IDJJX3z",
+   "arrenda-se-apartamento-t2-localizado-na-localidade-de-apelao-loures-IDJMllH",
+   "t-1-mobilado-equipado-no-centro-lisboa-entrada-imediata-IDJMlf0",
+   "alugo-t1-queluz-monte-abrao-IDJLXWm"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6613,7 +6622,8 @@
    "apartments/767529",
    "apartments/1780637",
    "apartments/595127",
-   "apartments/1652840"
+   "apartments/1652840",
+   "apartments/1500724"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -6727,7 +6737,8 @@
    "ut1756343",
    "ut1756085",
    "ut1708775",
-   "ut1671346"
+   "ut1671346",
+   "ut1710454"
   ],
   "uniplaces.com": [
    "890027",
@@ -7730,7 +7741,11 @@
    "913135",
    "913132",
    "233851",
-   "913202"
+   "913202",
+   "913138",
+   "336442",
+   "238051",
+   "757043"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8349,13 +8364,16 @@
    "1432718019463868199",
    "1791650599275610363",
    "16912042",
-   "3567606"
+   "3567606",
+   "1852384224626836797",
+   "1608063573689795999",
+   "1848710516453908548"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 40,
+   "bos": 41,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8397,8 +8415,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 0,
-  "tekrar": 0
+  "elenen": 11,
+  "tekrar": 3
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -10236,8 +10254,17 @@
   "3238f770dc1679e8",
   "0eccbcc2aa4d4dfa",
   "464bc1b6c2ae296f",
-  "aa7042156bb55005"
+  "aa7042156bb55005",
+  "f0c3df3a6e512f7e",
+  "ce258c48957637b1",
+  "eacaa18c436bf80b",
+  "bd8cf8b9207e2e80"
  ],
- "kuyruk": [],
+ "kuyruk": [
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.900 €\n1900 € · Apartamento T4 para arrendamento · Rua Engenheiro Nobre Guedes, Bairro de Santa Cruz, Benfica, Lisboa, Lisboa · Tipologia · T4 · Preço por metro quadrado · 130 m² · Andar · 2 andar · RE/MAX + Grupo Vantagem · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t4-para-arrendamento-ID1jrzQ",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 550 €\nT1 para Arrendamento — Rua Possidónio da Silva · 550 € · Campo De Ourique - 31 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t1-para-arrendamento-rua-possidnio-da-silva-IDJMlri.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.000 €\nT-1 mobilado &amp; equipado no CENTRO Lisboa. Entrada imediata · 1.000 € · Santa Maria Maior - 31 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/t-1-mobilado-equipado-no-centro-lisboa-entrada-imediata-IDJMlf0.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.100 €\nAlugo t1 Queluz monte abraão · 1.100 € · Queluz E Belas - Para o topo a 31 de dezembro de 2026\nhttps://www.olx.pt/d/anuncio/alugo-t1-queluz-monte-abrao-IDJLXWm.html"
+ ],
  "son_gonderim": "2026-12-31"
 }
