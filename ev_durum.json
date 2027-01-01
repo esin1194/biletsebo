@@ -3962,7 +3962,8 @@
    "1-bedroom-flat-in-estrela-lisbon-ID1jrAR",
    "almirante-reis-2-bedrooms-ID1jrAH",
    "studio-para-pequenas-estadias-ID1jrAx",
-   "apartamento-2-quartos-122-m2-terraco-ID9P5lnI"
+   "apartamento-2-quartos-122-m2-terraco-ID9P5lnI",
+   "apartamento-3-quartos-71-m2-remodelado-ID9P5lnJ"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5405,7 +5406,12 @@
    "t-1-mobilado-equipado-no-centro-lisboa-entrada-imediata-IDJMlf0",
    "alugo-t1-queluz-monte-abrao-IDJLXWm",
    "t2-vialonga-perto-do-continente-arrendamento-IDJIryC",
-   "t1-condomnio-com-parqueamento-e-piscina-IDJKiwk"
+   "t1-condomnio-com-parqueamento-e-piscina-IDJKiwk",
+   "apartamento-sacavm-com-terrao-vista-rio-IDJw0Hg",
+   "arrendo-duplex-algueiro-IDJMnoZ",
+   "apartamento-t3-no-carregado-IDJMnmS",
+   "t1-agualva-cacm-IDJsUyl",
+   "t3-para-arrendamento-curto-na-beloura-IDJMmHo"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6647,7 +6653,8 @@
    "apartments/1500724",
    "apartments/1528087",
    "apartments/436667",
-   "apartments/1594644"
+   "apartments/1594644",
+   "apartments/1009338"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -8407,13 +8414,21 @@
    "937792358816476055",
    "1837063894310418189",
    "21761954",
-   "12002439"
+   "12002439",
+   "1024617803071266183",
+   "1787711839960014678",
+   "1623137791144395612",
+   "1291329526278297035",
+   "834564826714797932",
+   "52407039",
+   "1504953943264746826",
+   "22958758"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 43,
+   "bos": 44,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8455,8 +8470,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 38,
-  "tekrar": 12
+  "elenen": 42,
+  "tekrar": 20
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -10302,7 +10317,9 @@
   "f1291a5af959a3ef",
   "59e6c410779220c4",
   "e7d103276964dadf",
-  "cf4f02d398080d8f"
+  "cf4f02d398080d8f",
+  "0d3aaee8c5cfbaf9",
+  "229aab99a0c0d3c3"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.900 €\n1900 € · Apartamento T4 para arrendamento · Rua Engenheiro Nobre Guedes, Bairro de Santa Cruz, Benfica, Lisboa, Lisboa · Tipologia · T4 · Preço por metro quadrado · 130 m² · Andar · 2 andar · RE/MAX + Grupo Vantagem · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t4-para-arrendamento-ID1jrzQ",
@@ -10312,7 +10329,9 @@
   "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ Graça · 4,81 de uma avaliação média de 5, 200 avaliações · 4,81 (200) · Casa da senhora na Graça · 1 quarto · 1 cama de casal · 1 banheiro · $ 2.388 USD · $ 1.370 USD · $ 1.370 USD mensal, preço original: $ 2.388 USD · mensal · Desconto men…\nhttps://www.airbnb.com/rooms/1428347022199509050",
   "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 2 de fev.  a  1 de mai. · 2 de fev. – 1 de mai. · Apartamento ⋅ Lisboa · 4,91 de uma avaliação média de 5, 44 avaliações · 4,91 (44) · Estúdio incrível em Vila Silva, Campolide 202 · 1 quarto · 1 banheiro · $ 2.111 USD · $ 1.742 USD · $ 1.742 USD mensal, preço or…\nhttps://www.airbnb.com/rooms/1107063169938151381",
   "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ Lisboa · 4,81 de uma avaliação média de 5, 200 avaliações · 4,81 (200) · Casa da senhora na Graça · 1 quarto · 1 cama de casal · 1 banheiro · $ 2.388 USD · $ 1.370 USD · $ 1.370 USD mensal, preço original: $ 2.388 USD · mensal · Desconto me…\nhttps://www.airbnb.com/rooms/1525930702464568076",
-  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 2 de fev.  a  3 de mai. · 2 de fev. – 3 de mai. · Apartamento ⋅ Lisboa · 4,86 de uma avaliação média de 5, 37 avaliações · 4,86 (37) · Um apartamento encantador no de Campo de Ourique · 1 quarto · 1 cama king · 1 banheiro · $ 2.297 USD · $ 1.449 USD · $ 1.449 USD…\nhttps://www.airbnb.com/rooms/35213255"
+  "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 2 de fev.  a  3 de mai. · 2 de fev. – 3 de mai. · Apartamento ⋅ Lisboa · 4,86 de uma avaliação média de 5, 37 avaliações · 4,86 (37) · Um apartamento encantador no de Campo de Ourique · 1 quarto · 1 cama king · 1 banheiro · $ 2.297 USD · $ 1.449 USD · $ 1.449 USD…\nhttps://www.airbnb.com/rooms/35213255",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nApartamento Sacavém com terraço - vista rio · 750 € · Loures - Hoje às 20:29\nhttps://www.olx.pt/d/anuncio/apartamento-sacavm-com-terrao-vista-rio-IDJw0Hg.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 2.000 €\nT3 para arrendamento curto na Beloura · 2.000 € · Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim) - Hoje às 16:24\nhttps://www.olx.pt/d/anuncio/t3-para-arrendamento-curto-na-beloura-IDJMmHo.html"
  ],
  "son_gonderim": "2026-12-31"
 }
