@@ -3963,7 +3963,10 @@
    "almirante-reis-2-bedrooms-ID1jrAH",
    "studio-para-pequenas-estadias-ID1jrAx",
    "apartamento-2-quartos-122-m2-terraco-ID9P5lnI",
-   "apartamento-3-quartos-71-m2-remodelado-ID9P5lnJ"
+   "apartamento-3-quartos-71-m2-remodelado-ID9P5lnJ",
+   "t1-na-penha-de-franca-ID1jrGs",
+   "arrendo-t2-em-benfica-renovado-e-mobilado-ID1jrGp",
+   "apartamento-1-quartos-57-m2-varanda-ID9P5lnK"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5411,7 +5414,11 @@
    "arrendo-duplex-algueiro-IDJMnoZ",
    "apartamento-t3-no-carregado-IDJMnmS",
    "t1-agualva-cacm-IDJsUyl",
-   "t3-para-arrendamento-curto-na-beloura-IDJMmHo"
+   "t3-para-arrendamento-curto-na-beloura-IDJMmHo",
+   "arrenda-se-apartamento-t2-centro-camarate-IDJMnZh",
+   "t2-so-domingos-de-rana-arrendamento-IDJMnRQ",
+   "arrendo-t2-em-benfica-renovado-e-mobilado-IDJMnNN",
+   "t1-em-alfama-viva-no-corao-de-lisboa-mobilado-e-equipado-tudo-includo-IDJKlin"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -8422,13 +8429,14 @@
    "834564826714797932",
    "52407039",
    "1504953943264746826",
-   "22958758"
+   "22958758",
+   "1546282412396690603"
   ]
  },
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 44,
+   "bos": 45,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8470,8 +8478,8 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 42,
-  "tekrar": 20
+  "elenen": 45,
+  "tekrar": 21
  },
  "imzalar": [
   "f6afeff342d106a9",
@@ -10319,7 +10327,11 @@
   "e7d103276964dadf",
   "cf4f02d398080d8f",
   "0d3aaee8c5cfbaf9",
-  "229aab99a0c0d3c3"
+  "229aab99a0c0d3c3",
+  "cec76ca4a601eaeb",
+  "77a3487a38d5cd1d",
+  "5443b3e01e68cfc0",
+  "246492b4a6f33eb0"
  ],
  "kuyruk": [
   "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.900 €\n1900 € · Apartamento T4 para arrendamento · Rua Engenheiro Nobre Guedes, Bairro de Santa Cruz, Benfica, Lisboa, Lisboa · Tipologia · T4 · Preço por metro quadrado · 130 m² · Andar · 2 andar · RE/MAX + Grupo Vantagem · Profissional\nhttps://www.imovirtual.com/pt/anuncio/apartamento-t4-para-arrendamento-ID1jrzQ",
@@ -10331,7 +10343,11 @@
   "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · Superhost · Apartamento ⋅ Lisboa · 4,81 de uma avaliação média de 5, 200 avaliações · 4,81 (200) · Casa da senhora na Graça · 1 quarto · 1 cama de casal · 1 banheiro · $ 2.388 USD · $ 1.370 USD · $ 1.370 USD mensal, preço original: $ 2.388 USD · mensal · Desconto me…\nhttps://www.airbnb.com/rooms/1525930702464568076",
   "<b>🏠 Yeni ilan · Airbnb</b>\nFoto 1 de 6 · De 2 de fev.  a  3 de mai. · 2 de fev. – 3 de mai. · Apartamento ⋅ Lisboa · 4,86 de uma avaliação média de 5, 37 avaliações · 4,86 (37) · Um apartamento encantador no de Campo de Ourique · 1 quarto · 1 cama king · 1 banheiro · $ 2.297 USD · $ 1.449 USD · $ 1.449 USD…\nhttps://www.airbnb.com/rooms/35213255",
   "<b>🏠 Yeni ilan · OLX</b>\n💶 750 €\nApartamento Sacavém com terraço - vista rio · 750 € · Loures - Hoje às 20:29\nhttps://www.olx.pt/d/anuncio/apartamento-sacavm-com-terrao-vista-rio-IDJw0Hg.html",
-  "<b>🏠 Yeni ilan · OLX</b>\n💶 2.000 €\nT3 para arrendamento curto na Beloura · 2.000 € · Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim) - Hoje às 16:24\nhttps://www.olx.pt/d/anuncio/t3-para-arrendamento-curto-na-beloura-IDJMmHo.html"
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 2.000 €\nT3 para arrendamento curto na Beloura · 2.000 € · Sintra (Santa Maria E São Miguel, São Martinho E São Pedro De Penaferrim) - Hoje às 16:24\nhttps://www.olx.pt/d/anuncio/t3-para-arrendamento-curto-na-beloura-IDJMmHo.html",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 870 €\n870 € · T1 na Penha de França · Rua Henrique Barrilaro Ruas, Alto de São João - Alto do Varejão, Penha de França, Lisboa, Lisboa · Tipologia · T1 · Preço por metro quadrado · 35 m² · COOLINAS · Profissional\nhttps://www.imovirtual.com/pt/anuncio/t1-na-penha-de-franca-ID1jrGs",
+  "<b>🏠 Yeni ilan · Imovirtual</b>\n💶 1.300 €\n1300 € · Arrendo T2 em Benfica renovado e mobilado · Alto dos Moinhos, São Domingos de Benfica, Lisboa, Lisboa · Tipologia · T2 · Preço por metro quadrado · 60 m² · OLX · Profissional\nhttps://www.imovirtual.com/pt/anuncio/arrendo-t2-em-benfica-renovado-e-mobilado-ID1jrGp",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.350 €\nT2 São Domingos de Rana - Arrendamento · 1.350 € · Negociável · São Domingos de Rana - 01 de janeiro de 2027\nhttps://www.olx.pt/d/anuncio/t2-so-domingos-de-rana-arrendamento-IDJMnRQ.html",
+  "<b>🏠 Yeni ilan · OLX</b>\n💶 1.500 €\nT1 em Alfama | Viva no Coração de Lisboa, Mobilado e Equipado, Tudo Incluído · 1.500 € · Lisboa - 01 de janeiro de 2027\nhttps://www.olx.pt/d/anuncio/t1-em-alfama-viva-no-corao-de-lisboa-mobilado-e-equipado-tudo-includo-IDJKlin.html"
  ],
  "son_gonderim": "2026-12-31"
 }
