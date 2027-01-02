@@ -3966,7 +3966,10 @@
    "apartamento-3-quartos-71-m2-remodelado-ID9P5lnJ",
    "t1-na-penha-de-franca-ID1jrGs",
    "arrendo-t2-em-benfica-renovado-e-mobilado-ID1jrGp",
-   "apartamento-1-quartos-57-m2-varanda-ID9P5lnK"
+   "apartamento-1-quartos-57-m2-varanda-ID9P5lnK",
+   "rua-margarida-de-abreu-ID1jrH5",
+   "alcantara-terrace-apartment-ID1jrH4",
+   "apartamento-4-quartos-112-m2-jardim-ID9P5lnL"
   ],
   "olx.pt": [
    "alugo-t2-em-camarate-IDJykEE",
@@ -5418,7 +5421,9 @@
    "arrenda-se-apartamento-t2-centro-camarate-IDJMnZh",
    "t2-so-domingos-de-rana-arrendamento-IDJMnRQ",
    "arrendo-t2-em-benfica-renovado-e-mobilado-IDJMnNN",
-   "t1-em-alfama-viva-no-corao-de-lisboa-mobilado-e-equipado-tudo-includo-IDJKlin"
+   "t1-em-alfama-viva-no-corao-de-lisboa-mobilado-e-equipado-tudo-includo-IDJKlin",
+   "apartamento-t2-novo-com-quintal-99m2-em-alcoentre-IDJMo8K",
+   "t1-monte-abrao-IDJMnmh"
   ],
   "spotahome.com": [
    "apartments/1687654",
@@ -6661,7 +6666,8 @@
    "apartments/1528087",
    "apartments/436667",
    "apartments/1594644",
-   "apartments/1009338"
+   "apartments/1009338",
+   "apartments/1781423"
   ],
   "housinganywhere.com": [
    "ut1734936",
@@ -7786,7 +7792,8 @@
    "757043",
    "236518",
    "435538",
-   "251131"
+   "251131",
+   "561948"
   ],
   "airbnb.": [
    "868041793415568119",
@@ -8436,7 +8443,7 @@
  "kaynaklar": {
   "https://www.idealista.pt/arrendar-casas/lisboa/com-preco-max_2000,arrendamento-temporario/?ordem=atualizado-desc": {
    "ilk": false,
-   "bos": 45,
+   "bos": 46,
    "uyarildi": true
   },
   "https://www.imovirtual.com/pt/resultados/arrendar/apartamento/lisboa/lisboa?priceMax=2000&by=LATEST&direction=DESC": {
@@ -8478,7 +8485,7 @@
  "gunluk": {
   "tarih": "2026-09-17",
   "gonderilen": 75,
-  "elenen": 45,
+  "elenen": 52,
   "tekrar": 21
  },
  "imzalar": [
