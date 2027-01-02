@@ -1107,7 +1107,8 @@
    "operador-de-faturacao-expedicao-mfx_azambuja_OTS-2026-188521",
    "repositor-mfx_lisboa_OTS-2026-188634",
    "architect-net-core-remote-portugal_remoto_DTS-2025-170590",
-   "motorista-de-ligeiros-distribuidor-de-mercadorias_alverca_OTS-2026-188665"
+   "motorista-de-ligeiros-distribuidor-de-mercadorias_alverca_OTS-2026-188665",
+   "servente-expedicoes_carregado_OTS-2027-188677"
   ],
   "landing.jobs": [],
   "workable.com": [
@@ -2257,7 +2258,7 @@
  "kaynaklar": {
   "https://www.net-empregos.com/pesquisa_rapida.asp?chaves=english&zona=3": {
    "ilk": false,
-   "bos": 41,
+   "bos": 42,
    "uyarildi": true
   },
   "https://emprego.sapo.pt/ofertas-emprego?q=english&local=lisboa": {
@@ -2319,7 +2320,7 @@
  "kuyruk": [],
  "son_gonderim": "",
  "sayaclar": {
-  "elenen": 1347,
+  "elenen": 1348,
   "tekrar": 67
  }
 }
